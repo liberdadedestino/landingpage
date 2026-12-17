@@ -76,3 +76,15 @@ Portal de Turismo de Penha. Esses sites não expõem RSS estável
 `/feed/` no teste de 17/12/2026), então a coleta usa o Google News restrito
 ao domínio oficial, com a fonte identificada como "(oficial)" nos cards.
 Descubra SC ficou de fora por não ter feed nem página raspável estável.
+
+## Visual v3 (17/12/2026)
+- Identidade vermelho e branco premium (cores da logo do Guia SC): hero
+  grande com foto real de Balneário Camboriú e overlay vermelho, faixa de
+  4 destinos, cards com foto, sombra suave e cantos arredondados.
+- 14 destinos com fotos reais do Wikimedia Commons (crédito em cada card,
+  lazy loading). Cards de notícia usam a imagem do feed quando ela existe
+  (campo `imagem` no dados.json, extraído pelo scraper de
+  media:content/enclosure/<img>); sem imagem no feed, foto temática real
+  da região/categoria, também com crédito.
+- Seção "SC em vídeo" com embed do YouTube do canal oficial do Governo de
+  Santa Catarina (Descubra SC).

@@ -143,6 +143,31 @@ def campo(item, tag):
     return (el.text or "").strip() if el is not None and el.text else ""
 
 
+def extrair_imagem(item, descricao_bruta=""):
+    """Imagem real do item RSS: media:content/thumbnail, enclosure ou <img>."""
+    candidatos = []
+    for el in item.iter():
+        tag = el.tag.rsplit("}", 1)[-1].lower()
+        if tag in ("content", "thumbnail") and el.get("url"):
+            tipo = (el.get("type") or el.get("medium") or "").lower()
+            if not tipo or "image" in tipo:
+                candidatos.append(el.get("url"))
+        elif tag == "enclosure" and el.get("url"):
+            if "image" in (el.get("type") or "").lower():
+                candidatos.append(el.get("url"))
+    if not candidatos and descricao_bruta:
+        m = re.search(r"<img[^>]+src=[\"\']([^\"\']+)[\"\']", descricao_bruta, re.I)
+        if m:
+            candidatos.append(html.unescape(m.group(1)))
+    for url in candidatos:
+        url = (url or "").strip()
+        if url.startswith(("http://", "https://")) and not re.search(
+            r"(1x1|pixel|tracking|spacer|logo|icon)", url, re.I
+        ):
+            return url
+    return ""
+
+
 def contem_palavra(texto, palavras):
     return any(re.search(r"\b" + re.escape(p) + r"\b", texto) for p in palavras)
 
@@ -188,7 +213,9 @@ def coletar():
         for item in raiz.findall(".//item"):
             titulo = limpar_texto(campo(item, "title"), limite=200)
             link = campo(item, "link")
-            resumo = limpar_texto(campo(item, "description"))
+            descricao_bruta = campo(item, "description")
+            resumo = limpar_texto(descricao_bruta)
+            imagem = extrair_imagem(item, descricao_bruta)
             if not titulo or not link.startswith(("http://", "https://")):
                 continue
             fonte_el = item.find("source")
@@ -234,6 +261,7 @@ def coletar():
                 "titulo": titulo,
                 "resumo": resumo or "Leia a matéria completa na fonte.",
                 "link": link,
+                "imagem": imagem,
                 "data": data_fmt,
                 "relevancia": "Alta" if oficial or contem_palavra(
                     titulo_baixo, ["turismo", "turista", "turistas", "festival", "oktoberfest", "inaugura", "recorde"]

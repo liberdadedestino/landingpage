@@ -4,68 +4,110 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Guia SC Turismo — Santa Catarina em roteiros prontos</title>
-<meta name="description" content="Turismo, eventos, natureza e qualidade de vida em Santa Catarina: novidades do dia, destinos e roteiros prontos. Conectando pessoas a destinos!">
+<meta name="description" content="Turismo, eventos, natureza e qualidade de vida em Santa Catarina: novidades do dia, destinos, fotos e roteiros prontos. Conectando pessoas a destinos!">
 <style>
-:root{--azul:#073b4c;--verde:#0a7c66;--areia:#fdf6ec;--coral:#ef6f53;--texto:#1d2a30;--muted:#5c6b72;--borda:#e6ddcf}
-*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--areia);color:var(--texto);line-height:1.5}
-a{color:var(--verde)}img{max-width:100%;display:block}
-header{background:linear-gradient(160deg,var(--azul),var(--verde));color:#fff;padding:1rem}
-.topo{max-width:1100px;margin:auto;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between}
-.logo{font-weight:800;font-size:1.35rem}.logo span{color:#ffd166}
-nav a{color:#fff;text-decoration:none;margin-left:1rem;font-size:.95rem}
-.hero{max-width:1100px;margin:auto;padding:2rem 1rem 1.4rem}
-.hero h1{font-size:clamp(1.7rem,5vw,2.7rem);margin:.2rem 0;line-height:1.15}
-.hero p{max-width:640px;opacity:.92}
-.atualizado{background:rgba(255,255,255,.16);display:inline-block;padding:.25rem .7rem;border-radius:999px;font-size:.85rem}
-main{max-width:1100px;margin:auto;padding:1rem}
-section{margin:2rem 0}h2{font-size:1.45rem;margin-bottom:.3rem}.sub{color:var(--muted);margin-top:0}
-.filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
-.filtros button{border:1px solid var(--borda);background:#fff;border-radius:999px;padding:.45rem 1rem;cursor:pointer;font-size:.95rem}
-.filtros button.ativo{background:var(--verde);color:#fff;border-color:var(--verde)}
-.busca{width:100%;padding:.7rem 1rem;border:1px solid var(--borda);border-radius:12px;font-size:1rem;margin-bottom:1rem}
-.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1rem}
-.card{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:1rem;display:flex;flex-direction:column;gap:.5rem}
-.card.destaque{border:2px solid #ffd166}
-.meta{font-size:.8rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
-.selo{background:#e7f4f0;color:var(--verde);border-radius:999px;padding:.1rem .55rem;font-weight:600}
-.selo.alta{background:#fff1cf;color:#8a6400}
-.card h3{margin:0;font-size:1.05rem;line-height:1.35}
+:root{--vermelho:#c8102e;--vermelho-escuro:#8f0a20;--vermelho-vivo:#e63946;--branco:#fff;--grafite:#22242a;--muted:#666b73;--linha:#f0e2e4;--dourado:#c9a227;--fundo:#fffafa}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--fundo);color:var(--grafite);line-height:1.55}
+a{color:var(--vermelho)}img{max-width:100%;display:block}
+.topbar{background:var(--branco);border-bottom:3px solid var(--vermelho);position:sticky;top:0;z-index:20;box-shadow:0 4px 24px rgba(143,10,32,.08)}
+.topo{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;padding:.8rem 1rem}
+.logo{font-weight:900;font-size:1.45rem;letter-spacing:-.02em;color:var(--grafite)}
+.logo span{color:var(--vermelho)} .logo small{display:block;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:700}
+nav a{color:var(--grafite);text-decoration:none;margin-left:1.1rem;font-size:.95rem;font-weight:600}
+nav a:hover{color:var(--vermelho)}
+.hero{position:relative;color:#fff;overflow:hidden;background:var(--vermelho-escuro)}
+.hero img.fundo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,rgba(143,10,32,.92) 0%,rgba(200,16,46,.78) 45%,rgba(200,16,46,.25) 100%)}
+.hero .conteudo{position:relative;z-index:2;max-width:1180px;margin:auto;padding:4.2rem 1rem 3.4rem}
+.hero .kicker{text-transform:uppercase;letter-spacing:.3em;font-size:.75rem;font-weight:800;color:#ffd9de}
+.hero h1{font-size:clamp(2.2rem,6vw,4rem);margin:.4rem 0;line-height:1.05;letter-spacing:-.02em;max-width:720px}
+.hero p{max-width:620px;font-size:1.08rem;opacity:.96}
+.pilulas{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.2rem}
+.atualizado{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.45);backdrop-filter:blur(4px);display:inline-block;padding:.35rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600}
+.hero .credito-foto{position:absolute;z-index:2;right:1rem;bottom:.6rem;font-size:.7rem;color:rgba(255,255,255,.85)}
+.faixa{display:grid;grid-template-columns:repeat(4,1fr);gap:0;background:var(--branco)}
+.faixa figure{margin:0;position:relative;overflow:hidden}
+.faixa img{height:150px;width:100%;object-fit:cover;transition:transform .5s}
+.faixa figure:hover img{transform:scale(1.06)}
+.faixa figcaption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem .8rem .55rem;color:#fff;font-weight:800;font-size:.9rem;background:linear-gradient(transparent,rgba(0,0,0,.65))}
+main{max-width:1180px;margin:auto;padding:1rem}
+section{margin:2.8rem 0}
+h2{font-size:clamp(1.5rem,3.5vw,2.1rem);margin:0 0 .3rem;letter-spacing:-.02em}
+h2::before{content:"";display:block;width:56px;height:5px;border-radius:99px;background:var(--vermelho);margin-bottom:.6rem}
+.sub{color:var(--muted);margin-top:0;max-width:720px}
+.filtros{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.1rem 0}
+.filtros button{border:1.5px solid var(--linha);background:#fff;border-radius:999px;padding:.5rem 1.1rem;cursor:pointer;font-size:.95rem;font-weight:600;color:var(--grafite)}
+.filtros button.ativo{background:var(--vermelho);color:#fff;border-color:var(--vermelho);box-shadow:0 6px 16px rgba(200,16,46,.3)}
+.busca{width:100%;padding:.8rem 1.1rem;border:1.5px solid var(--linha);border-radius:14px;font-size:1rem;margin-bottom:1.2rem;background:#fff}
+.busca:focus{outline:2px solid var(--vermelho-vivo);border-color:transparent}
+.grade{display:grid;grid-template-columns:repeat(auto-fill,minmax(310px,1fr));gap:1.2rem}
+.card{background:#fff;border:1px solid var(--linha);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 28px rgba(34,36,42,.07);transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(143,10,32,.14)}
+.card.destaque{border:2px solid var(--dourado)}
+.card .foto{position:relative}
+.card .foto img{height:190px;width:100%;object-fit:cover}
+.card .foto .credito{position:absolute;right:.5rem;bottom:.4rem;font-size:.62rem;color:#fff;background:rgba(0,0,0,.45);padding:.1rem .45rem;border-radius:99px}
+.card .corpo{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.meta{font-size:.78rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
+.selo{background:#fdecef;color:var(--vermelho-escuro);border-radius:999px;padding:.12rem .6rem;font-weight:700}
+.selo.alta{background:#fbf0d3;color:#7a5c00}
+.selo.oficial{background:var(--vermelho);color:#fff}
+.card h3{margin:0;font-size:1.08rem;line-height:1.35}
 .card p{margin:0;color:var(--muted);font-size:.93rem;flex:1}
-.acoes{display:flex;gap:.5rem;flex-wrap:wrap}
-.btn{border:none;border-radius:10px;padding:.55rem .9rem;cursor:pointer;font-size:.9rem;text-decoration:none;display:inline-block}
-.btn.primario{background:var(--coral);color:#fff}
-.btn.secundario{background:#eef3f1;color:var(--azul)}
-.btn[aria-pressed="true"]{background:var(--azul);color:#fff}
-#pautas{background:#fff;border:1px dashed var(--verde);border-radius:16px;padding:1rem}
+.acoes{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.3rem}
+.btn{border:none;border-radius:12px;padding:.6rem 1rem;cursor:pointer;font-size:.9rem;font-weight:700;text-decoration:none;display:inline-block}
+.btn.primario{background:var(--vermelho);color:#fff;box-shadow:0 6px 16px rgba(200,16,46,.28)}
+.btn.secundario{background:#fdecef;color:var(--vermelho-escuro)}
+.btn[aria-pressed="true"]{background:var(--grafite);color:#fff}
+#pautas{background:linear-gradient(150deg,#fff,#fff1f3);border:1.5px dashed var(--vermelho-vivo);border-radius:20px;padding:1.4rem}
 #pautas ul{margin:.5rem 0;padding-left:1.2rem}
-.destino{padding:0;overflow:hidden}.destino img{height:180px;width:100%;object-fit:cover}
-.destino .corpo{padding:1rem;display:flex;flex-direction:column;gap:.4rem;flex:1}
+.video-wrap{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 18px 44px rgba(143,10,32,.22);aspect-ratio:16/9;background:#000}
+.video-wrap iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.destino .foto img{height:210px}
 .credito{font-size:.72rem;color:var(--muted)}
-footer{background:var(--azul);color:#dbe9ec;padding:2rem 1rem;margin-top:3rem}
-footer .wrap{max-width:1100px;margin:auto}footer a{color:#ffd166}
+.newsletter-box{background:linear-gradient(120deg,var(--vermelho-escuro),var(--vermelho));color:#fff;border-radius:24px;padding:2rem}
+.newsletter-box h2::before{background:#fff}
+.newsletter-box .sub{color:#ffd9de}
+.newsletter-box .busca{border:none}
+.newsletter-box .btn.primario{background:#fff;color:var(--vermelho-escuro)}
+footer{background:var(--grafite);color:#e8e9ec;padding:2.4rem 1rem;margin-top:3.5rem;border-top:5px solid var(--vermelho)}
+footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600}
 .vazio{color:var(--muted)}
-@media(max-width:560px){nav a{margin-left:.6rem;font-size:.88rem}}
+@media(max-width:760px){.faixa{grid-template-columns:repeat(2,1fr)}.faixa img{height:110px}nav a{margin-left:.7rem;font-size:.88rem}.hero .conteudo{padding:2.8rem 1rem 2.4rem}}
 </style>
 </head>
 <body>
-<header>
-  <div class="topo">
-    <div class="logo">Guia <span>SC</span> Turismo</div>
-    <nav>
-      <a href="#hoje">Hoje em SC</a><a href="#destinos">Destinos</a><a href="#parcerias">Parcerias</a>
-      <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">Instagram</a>
-    </nav>
-  </div>
-  <div class="hero">
-    <span class="atualizado" id="atualizado">Carregando novidades…</span> <span class="atualizado" id="contador" hidden></span>
+<div class="topbar"><div class="topo">
+  <div class="logo">Guia <span>SC</span> Turismo<small>Conectando pessoas a destinos</small></div>
+  <nav>
+    <a href="#hoje">Hoje em SC</a><a href="#video">Vídeo</a><a href="#destinos">Destinos</a><a href="#parcerias">Parcerias</a>
+    <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">Instagram</a>
+  </nav>
+</div></div>
+<header class="hero">
+  <img class="fundo" src="https://commons.wikimedia.org/wiki/Special:FilePath/Panor%C3%A2mica%20de%20Balne%C3%A1rio%20Cambori%C3%BA.jpg?width=1600" alt="Orla de Balneário Camboriú, Santa Catarina">
+  <div class="conteudo">
+    <div class="kicker">Turismo · Eventos · Natureza · Qualidade de vida</div>
     <h1>Santa Catarina em roteiros prontos</h1>
-    <p>Turismo, eventos, natureza e qualidade de vida no estado — novidades do dia para você viajar bem e ficar por dentro do que acontece em SC. Conectando pessoas a destinos!</p>
+    <p>Novidades do dia, destinos e fotos do estado mais surpreendente do Brasil — para você viajar bem e ficar por dentro de tudo que acontece em SC.</p>
+    <div class="pilulas">
+      <span class="atualizado" id="atualizado">Carregando novidades…</span>
+      <span class="atualizado" id="contador" hidden></span>
+    </div>
   </div>
+  <span class="credito-foto">Foto: Jessi.PJ, via Wikimedia Commons (Balneário Camboriú)</span>
 </header>
+<div class="faixa" aria-label="Destinos em destaque">
+  <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ponte%20Herc%C3%ADlio%20Luz%20-%20Florian%C3%B3polis.jpg?width=720" alt="Ponte Hercílio Luz, Florianópolis" loading="lazy"><figcaption>Florianópolis</figcaption></figure>
+  <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Parque%20Vila%20Germ%C3%A2nica.jpg?width=720" alt="Parque Vila Germânica, Blumenau" loading="lazy"><figcaption>Blumenau</figcaption></figure>
+  <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Praia_do_Rosa.jpg?width=720" alt="Amanhecer na Praia do Rosa" loading="lazy"><figcaption>Praia do Rosa</figcaption></figure>
+  <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Curvas%20da%20Serra%20do%20Rio%20do%20Rastro.jpg?width=720" alt="Curvas da Serra do Rio do Rastro" loading="lazy"><figcaption>Serra do Rio do Rastro</figcaption></figure>
+</div>
 <main>
   <section id="hoje">
     <h2>Hoje em SC</h2>
-    <p class="sub">Destaques e novidades do setor, atualizados toda manhã. Toque em “Virar pauta” para montar sua lista de temas.</p>
+    <p class="sub">Destaques e novidades do setor, atualizados toda manhã com fontes oficiais e da imprensa. Toque em “Virar pauta” para montar sua lista de temas.</p>
     <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria">
       <button data-cat="Todas" class="ativo">Todas</button>
       <button data-cat="Turismo">Turismo</button>
@@ -89,16 +131,25 @@ footer .wrap{max-width:1100px;margin:auto}footer a{color:#ffd166}
     <p class="sub" id="copiado" hidden>Lista copiada! É só colar onde quiser.</p>
   </section>
 
+  <section id="video">
+    <h2>SC em vídeo</h2>
+    <p class="sub">Descubra SC, do canal oficial do Governo de Santa Catarina no YouTube: destinos que você precisa conhecer, muito além da praia.</p>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube-nocookie.com/embed/Yo20LtDbTCY" title="Podcast Descubra SC — Não é só praia: os destinos de SC que você precisa conhecer (Governo de Santa Catarina)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p class="credito">Vídeo: Governo de Santa Catarina / Descubra SC, via YouTube.</p>
+  </section>
+
   <section id="destinos">
     <h2>Destinos &amp; roteiros</h2>
-    <p class="sub">Praias, serra e Vale Europeu — o essencial de cada destino para montar seu roteiro.</p>
+    <p class="sub">Praias, serra, Vale Europeu e Oeste — o essencial de cada destino para montar seu roteiro.</p>
     <div class="grade" id="destinos-grade"></div>
   </section>
 
-  <section id="newsletter">
+  <section id="newsletter" class="newsletter-box">
     <h2>Newsletter do Guia SC</h2>
     <p class="sub">Receba as novidades de turismo, eventos e natureza de Santa Catarina no seu e-mail.</p>
-    <form id="newsletter-form" style="display:flex;flex-wrap:wrap;gap:.5rem;max-width:640px">
+    <form id="newsletter-form" style="display:flex;flex-wrap:wrap;gap:.5rem;max-width:680px">
       <input class="busca" style="flex:1;min-width:160px;margin:0" type="text" name="nome" placeholder="Seu nome" autocomplete="name">
       <input class="busca" style="flex:2;min-width:220px;margin:0" type="email" name="email" placeholder="Seu e-mail" autocomplete="email" required>
       <button class="btn primario" type="submit">Quero assinar</button>
@@ -119,50 +170,76 @@ footer .wrap{max-width:1100px;margin:auto}footer a{color:#ffd166}
       <a href="https://www.facebook.com/guiascturismo" target="_blank" rel="noopener">Facebook</a> ·
       <a href="https://x.com/guiascturismo" target="_blank" rel="noopener">X (Twitter)</a>
     </p>
-    <p class="credito">Notícias agregadas de fontes públicas com link para a matéria original. Fotos dos destinos: Wikimedia Commons (crédito em cada card). Contador de visitas via CountAPI, sem cookies.</p>
+    <p class="credito">Notícias agregadas de fontes públicas com link para a matéria original. Fotos: Wikimedia Commons (crédito em cada imagem). Vídeo: Governo de Santa Catarina via YouTube. Contador de visitas via CountAPI, sem cookies.</p>
   </div>
 </footer>
 <script>
 "use strict";
-const DESTINOS = [
-  {nome:"Balneário Camboriú",regiao:"Litoral Norte",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Panor%C3%A2mica%20de%20Balne%C3%A1rio%20Cambori%C3%BA.jpg?width=960",credito:"Foto: Jessi.PJ, via Wikimedia Commons (Balneário Camboriú)",texto:"Praia Central, FG Big Wheel e o Píer Oporto com a roda-gigante It! Wheel. Roteiro de 1 dia: orla de manhã, roda-gigante no fim da tarde."},
-  {nome:"Blumenau",regiao:"Vale Europeu",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Parque%20Vila%20Germ%C3%A2nica.jpg?width=960",credito:"Foto: proggy, CC BY-SA 2.0, via Wikimedia Commons (Parque Vila Germânica, Blumenau)",texto:"Vila Germânica, Rua XV de Novembro e cervejarias artesanais. Terra da Oktoberfest e da Sommerfest, a festa de verão."},
-  {nome:"Pomerode",regiao:"Vale Europeu",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Portal%20de%20Pomerode%20-SC%20-%20Brasil%20%286600683997%29.jpg?width=960",credito:"Foto: via Wikimedia Commons (Portal de Pomerode)",texto:"A cidade mais alemã do Brasil: Portal Sul, Rota do Enxaimel e a Osterfest na Páscoa. Combine com Blumenau no mesmo fim de semana."},
-  {nome:"Florianópolis",regiao:"Grande Floripa",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Ponte%20Herc%C3%ADlio%20Luz%20-%20Florian%C3%B3polis.jpg?width=960",credito:"Foto: João Thiago da Silva, via Wikimedia Commons (Ponte Hercílio Luz, Florianópolis)",texto:"Ponte Hercílio Luz, Lagoa da Conceição, Santo Antônio de Lisboa e dezenas de praias. Floripa em 24 horas sem cair em cilada."},
-  {nome:"Serra Catarinense · Urubici",regiao:"Serra",img:"https://commons.wikimedia.org/wiki/Special:FilePath/MORRO%20DA%20IGREJA%2C%20NA%20SERRA%20DO%20CORVO%20BRANCO%20EM%20URUBICI-SC%2C%20BRAZIL%2001.jpg?width=960",credito:"Foto: via Wikimedia Commons (Morro da Igreja, Serra do Corvo Branco, Urubici)",texto:"Serra do Corvo Branco pavimentada, Morro da Igreja, cascatas e o friozinho da serra — no verão, natureza e céu aberto."},
-  {nome:"Penha",regiao:"Litoral Norte",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Castelo%20das%20Na%C3%A7%C3%B5es%20no%20Beto%20Carrero%20World%2C%20Penha%20SC.JPG?width=960",credito:"Foto: HVL, via Wikimedia Commons (Castelo das Nações, Beto Carrero World, Penha)",texto:"Muito além do Beto Carrero World: Praia do Quilombo, Praia Vermelha e mirantes. Penha em 1 dia com ou sem parque."},
-  {nome:"Bombinhas",regiao:"Litoral Norte",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Praia_de_Bombas_SC.JPG?width=960",credito:"Foto: Wikimedia Commons (Praia de Bombas)",texto:"39 praias, águas transparentes e a Lagoinha dos peixinhos. Atenção à Taxa de Preservação Ambiental na alta temporada."},
-  {nome:"Laguna",regiao:"Sul do Estado",img:"https://commons.wikimedia.org/wiki/Special:FilePath/Santa_Marta_Lighthouse_in_Laguna_-_SanTa_Catarina_-_Brazil.jpg?width=960",credito:"Foto: Joel Colman, CC BY-SA 3.0, via Wikimedia Commons (Farol de Santa Marta)",texto:"Centro histórico de Anita Garibaldi, botos pescadores e o Farol de Santa Marta, um dos maiores das Américas."}
+const W="https://commons.wikimedia.org/wiki/Special:FilePath/";
+const DESTINOS=[
+ {nome:"Balneário Camboriú",regiao:"Litoral Norte",img:W+"Panor%C3%A2mica%20de%20Balne%C3%A1rio%20Cambori%C3%BA.jpg?width=960",credito:"Foto: Jessi.PJ, via Wikimedia Commons",texto:"Praia Central, FG Big Wheel e o Píer Oporto com a roda-gigante It! Wheel. Roteiro de 1 dia: orla de manhã, roda-gigante no fim da tarde."},
+ {nome:"Florianópolis",regiao:"Grande Floripa",img:W+"Ponte%20Herc%C3%ADlio%20Luz%20-%20Florian%C3%B3polis.jpg?width=960",credito:"Foto: João Thiago da Silva, via Wikimedia Commons",texto:"Ponte Hercílio Luz, Lagoa da Conceição, Santo Antônio de Lisboa e dezenas de praias. Floripa em 24 horas sem cair em cilada."},
+ {nome:"Blumenau",regiao:"Vale Europeu",img:W+"Parque%20Vila%20Germ%C3%A2nica.jpg?width=960",credito:"Foto: proggy, CC BY-SA 2.0, via Wikimedia Commons",texto:"Vila Germânica, Rua XV de Novembro e cervejarias artesanais. Terra da Oktoberfest e da Sommerfest, a festa de verão."},
+ {nome:"Pomerode",regiao:"Vale Europeu",img:W+"Portal%20de%20Pomerode%20-SC%20-%20Brasil%20%286600683997%29.jpg?width=960",credito:"Foto: via Wikimedia Commons (Portal de Pomerode)",texto:"A cidade mais alemã do Brasil: Portal Sul, Rota do Enxaimel e a Osterfest na Páscoa. Combine com Blumenau no mesmo fim de semana."},
+ {nome:"Praia do Rosa · Garopaba",regiao:"Sul do Estado",img:W+"Praia_do_Rosa.jpg?width=960",credito:"Foto: via Wikimedia Commons (amanhecer na Praia do Rosa)",texto:"Baía em formato de meia-lua, surfe, trilhas e baleias-francas no inverno. Um dos litorais mais bonitos do Sul do Brasil."},
+ {nome:"Itapema",regiao:"Litoral Norte",img:W+"Itapema.jpg?width=960",credito:"Foto: Gonzalo Rivero, via Wikimedia Commons",texto:"Meia Praia, Píer Oporto e a roda-gigante It! Wheel de 60 metros. Base perfeita entre BC e Porto Belo."},
+ {nome:"Penha · Beto Carrero",regiao:"Litoral Norte",img:W+"Castelo%20das%20Na%C3%A7%C3%B5es%20no%20Beto%20Carrero%20World%2C%20Penha%20SC.JPG?width=960",credito:"Foto: HVL, via Wikimedia Commons",texto:"Muito além do Beto Carrero World: Praia do Quilombo, Praia Vermelha e mirantes. Penha em 1 dia com ou sem parque."},
+ {nome:"Bombinhas",regiao:"Litoral Norte",img:W+"Praia_de_Bombas_SC.JPG?width=960",credito:"Foto: Wikimedia Commons (Praia de Bombas)",texto:"39 praias, águas transparentes e a Lagoinha dos peixinhos. Atenção à Taxa de Preservação Ambiental na alta temporada."},
+ {nome:"Urubici · Serra do Corvo Branco",regiao:"Serra Catarinense",img:W+"MORRO%20DA%20IGREJA%2C%20NA%20SERRA%20DO%20CORVO%20BRANCO%20EM%20URUBICI-SC%2C%20BRAZIL%2001.jpg?width=960",credito:"Foto: via Wikimedia Commons (Morro da Igreja)",texto:"Serra do Corvo Branco pavimentada, Morro da Igreja, cascatas e o friozinho da serra — no verão, natureza e céu aberto."},
+ {nome:"Serra do Rio do Rastro",regiao:"Serra Catarinense",img:W+"Curvas%20da%20Serra%20do%20Rio%20do%20Rastro.jpg?width=960",credito:"Foto: via Wikimedia Commons (curvas da SC-438)",texto:"Uma das estradas mais espetaculares do mundo: 284 curvas entre Lauro Müller e Bom Jardim da Serra, com mirante no topo."},
+ {nome:"São Joaquim",regiao:"Serra Catarinense",img:W+"S%C3%A3o%20Joaquim%20SC%20Brasil%20-%20Vista%20do%20Centro%20-%20panoramio%20%282%29.jpg?width=960",credito:"Foto: via Wikimedia Commons (centro de São Joaquim)",texto:"Capital nacional da maçã, vinhos de altitude e a chance de ver neve no inverno. Base da Vindima catarinense."},
+ {nome:"Laguna",regiao:"Sul do Estado",img:W+"Santa_Marta_Lighthouse_in_Laguna_-_SanTa_Catarina_-_Brazil.jpg?width=960",credito:"Foto: Joel Colman, CC BY-SA 3.0, via Wikimedia Commons",texto:"Centro histórico de Anita Garibaldi, botos pescadores e o Farol de Santa Marta, um dos maiores das Américas."},
+ {nome:"Joinville",regiao:"Norte do Estado",img:W+"01%20JoinvilleCentro.jpg?width=960",credito:"Foto: via Wikimedia Commons (centro de Joinville)",texto:"Cidade das Flores e da Dança: Festival de Dança, Escola Bolshoi, museus e a Baía da Babitonga."},
+ {nome:"Chapecó · Oeste",regiao:"Oeste Catarinense",img:W+"Noite%20em%20Chapec%C3%B3.jpg?width=960",credito:"Foto: Eloi Santos de Farias, via Wikimedia Commons",texto:"Capital do Oeste: gastronomia, eventos, termas da região e a porta de entrada para Itá e o turismo do interior."}
 ];
-let noticias = [], categoriaAtiva = "Todas", pautas = [];
-try { pautas = JSON.parse(localStorage.getItem("guia-sc-pautas") || "[]"); } catch (e) { pautas = []; }
+// Foto temática real quando o feed não traz imagem (crédito exibido no card).
+const FOTO_TEMA={
+ "Turismo":{img:DESTINOS[0].img,credito:"Foto ilustrativa: Balneário Camboriú · Wikimedia Commons"},
+ "Eventos":{img:DESTINOS[2].img,credito:"Foto ilustrativa: Vila Germânica, Blumenau · Wikimedia Commons"},
+ "Natureza":{img:DESTINOS[4].img,credito:"Foto ilustrativa: Praia do Rosa · Wikimedia Commons"},
+ "Qualidade de Vida":{img:DESTINOS[1].img,credito:"Foto ilustrativa: Florianópolis · Wikimedia Commons"}
+};
+const FOTO_REGIAO={
+ "Grande Floripa":1,"Vale Europeu":2,"Litoral Norte":0,"Serra Catarinense":8,
+ "Sul do Estado":4,"Norte do Estado":12,"Oeste Catarinense":13,"Pomerode":3
+};
+let noticias=[],categoriaAtiva="Todas",pautas=[];
+try{pautas=JSON.parse(localStorage.getItem("guia-sc-pautas")||"[]");}catch(e){pautas=[];}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function linkSeguro(u){return /^https?:\/\//i.test(u||"")?u:"#";}
 function naPauta(link){return pautas.some(p=>p.link===link);}
 function salvarPautas(){try{localStorage.setItem("guia-sc-pautas",JSON.stringify(pautas));}catch(e){}renderPautas();}
+function fotoNoticia(n){
+  if(n.imagem&&/^https?:\/\//i.test(n.imagem))return{img:n.imagem,credito:"Foto: "+n.fonte};
+  if(FOTO_REGIAO[n.regiao]!=null){const d=DESTINOS[FOTO_REGIAO[n.regiao]];return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · Wikimedia Commons"};}
+  return FOTO_TEMA[n.categoria]||FOTO_TEMA["Turismo"];
+}
 function renderPautas(){
   document.getElementById("pautas-qtd").textContent="("+pautas.length+")";
-  document.getElementById("pautas-lista").innerHTML =
-    pautas.map(p=>"<li>"+esc(p.titulo)+' — <a href="'+esc(linkSeguro(p.link))+'" target="_blank" rel="noopener">fonte</a></li>').join("") ||
+  document.getElementById("pautas-lista").innerHTML=
+    pautas.map(p=>"<li>"+esc(p.titulo)+' — <a href="'+esc(linkSeguro(p.link))+'" target="_blank" rel="noopener">fonte</a></li>').join("")||
     '<li class="vazio">Nenhuma pauta ainda. Escolha nas notícias acima.</li>';
 }
 function renderNoticias(){
   const termo=document.getElementById("busca").value.trim().toLowerCase();
   const filtradas=noticias.filter(n=>
-    (categoriaAtiva==="Todas"||n.categoria===categoriaAtiva) &&
+    (categoriaAtiva==="Todas"||n.categoria===categoriaAtiva)&&
     (!termo||(n.titulo+" "+n.resumo+" "+n.fonte+" "+n.regiao).toLowerCase().includes(termo)));
   document.getElementById("vazio").hidden=filtradas.length>0;
   document.getElementById("noticias").innerHTML=filtradas.map(n=>{
-    const escolhida=naPauta(n.link);
+    const escolhida=naPauta(n.link),f=fotoNoticia(n),oficial=/\(oficial\)/.test(n.fonte||"");
     return '<article class="card'+(n.relevancia==="Alta"?" destaque":"")+'">'+
-      '<div class="meta"><span class="selo">'+esc(n.categoria)+"</span>"+
+      '<div class="foto"><img src="'+esc(f.img)+'" alt="'+esc(n.titulo)+'" loading="lazy" onerror="this.parentNode.style.display=\'none\'">'+
+      '<span class="credito">'+esc(f.credito)+"</span></div>"+
+      '<div class="corpo"><div class="meta"><span class="selo">'+esc(n.categoria)+"</span>"+
       (n.relevancia==="Alta"?'<span class="selo alta">Destaque</span>':"")+
+      (oficial?'<span class="selo oficial">Fonte oficial</span>':"")+
       "<span>"+esc(n.regiao)+"</span><span>"+esc(n.data)+"</span></div>"+
       "<h3>"+esc(n.titulo)+"</h3><p>"+esc(n.resumo)+"</p>"+
       '<div class="meta"><span>Fonte: '+esc(n.fonte)+"</span></div>"+
       '<div class="acoes"><a class="btn secundario" href="'+esc(linkSeguro(n.link))+'" target="_blank" rel="noopener">Ler na fonte</a>'+
       '<button class="btn primario" data-pauta="'+esc(n.link)+'" aria-pressed="'+escolhida+'">'+
-      (escolhida?"✓ Na pauta":"Virar pauta")+"</button></div></article>";
+      (escolhida?"✓ Na pauta":"Virar pauta")+"</button></div></div></article>";
   }).join("");
   document.querySelectorAll("[data-pauta]").forEach(btn=>{
     btn.addEventListener("click",()=>{
@@ -176,10 +253,10 @@ function renderNoticias(){
 }
 function renderDestinos(){
   document.getElementById("destinos-grade").innerHTML=DESTINOS.map(d=>
-    '<article class="card destino"><img src="'+esc(d.img)+'" alt="'+esc(d.nome)+'" loading="lazy">'+
+    '<article class="card destino"><div class="foto"><img src="'+esc(d.img)+'" alt="'+esc(d.nome)+', Santa Catarina" loading="lazy">'+
+    '<span class="credito">'+esc(d.credito)+"</span></div>"+
     '<div class="corpo"><div class="meta"><span class="selo">'+esc(d.regiao)+"</span></div>"+
-    "<h3>"+esc(d.nome)+"</h3><p>"+esc(d.texto)+"</p>"+
-    '<span class="credito">'+esc(d.credito)+"</span></div></article>").join("");
+    "<h3>"+esc(d.nome)+"</h3><p>"+esc(d.texto)+"</p></div></article>").join("");
 }
 document.getElementById("filtros").addEventListener("click",e=>{
   const btn=e.target.closest("button[data-cat]");if(!btn)return;
@@ -210,47 +287,37 @@ fetch("dados.json",{cache:"no-store"})
     document.getElementById("atualizado").textContent="Novidades indisponíveis no momento — veja os destinos abaixo.";
     document.getElementById("vazio").hidden=false;
   });
-
-// --- Contador de visitantes (CountAPI, sem cookies) ---
-// "Online" aqui é aproximação honesta: quantas abas estiveram ativas no
-// último minuto (cada aba registra 1 hit por minuto num contador do minuto).
-// Online em tempo real de verdade exigiria backend/presença (ex.: GoatCounter
-// com conta própria, Pusher/Ably) — ver README.
+// Contador de visitantes (CountAPI, sem cookies). "Online" = abas ativas no
+// último minuto (aproximação honesta; tempo real exige backend — ver README).
 (function(){
   const API="https://countapi.mileshilliard.com/api/v1";
   const el=document.getElementById("contador");
   function chaveMinuto(d){return "guiascturismo-online-"+d.getFullYear()+String(d.getMonth()+1).padStart(2,"0")+String(d.getDate()).padStart(2,"0")+String(d.getHours()).padStart(2,"0")+String(d.getMinutes()).padStart(2,"0");}
   async function atualizar(){
     try{
-      const agora=new Date(), chave=chaveMinuto(agora);
-      let online;
+      const chave=chaveMinuto(new Date());let online;
       if(sessionStorage.getItem("guia-sc-minuto")!==chave){
-        const r=await fetch(API+"/hit/"+chave); online=(await r.json()).value;
+        online=(await(await fetch(API+"/hit/"+chave)).json()).value;
         sessionStorage.setItem("guia-sc-minuto",chave);
-      }else{
-        const r=await fetch(API+"/get/"+chave); online=(await r.json()).value;
-      }
-      let visitas=null;
+      }else{online=(await(await fetch(API+"/get/"+chave)).json()).value;}
+      let visitas;
       if(!sessionStorage.getItem("guia-sc-visita")){
-        const r=await fetch(API+"/hit/guiascturismo-visitas"); visitas=(await r.json()).value;
+        visitas=(await(await fetch(API+"/hit/guiascturismo-visitas")).json()).value;
         sessionStorage.setItem("guia-sc-visita","1");
-      }else{
-        const r=await fetch(API+"/get/guiascturismo-visitas"); visitas=(await r.json()).value;
-      }
+      }else{visitas=(await(await fetch(API+"/get/guiascturismo-visitas")).json()).value;}
       el.textContent="👀 "+online+" por aqui no último minuto · "+visitas+" visitas";
       el.hidden=false;
-    }catch(e){ /* contador é opcional: sem serviço, não mostra número */ }
+    }catch(e){}
   }
-  atualizar(); setInterval(atualizar,60000);
+  atualizar();setInterval(atualizar,60000);
 })();
-// --- Newsletter ---
-// CONFIGURAR: cole aqui o endpoint do provedor (Buttondown/Mailchimp/Substack)
-// quando Luiz conectar a conta dele. Vazio = guarda interesse só neste aparelho.
+// Newsletter: cole o endpoint do provedor quando Luiz conectar a conta.
+// Vazio = guarda interesse só neste aparelho, sem fingir assinatura.
 const NEWSLETTER_ENDPOINT="";
 document.getElementById("newsletter-form").addEventListener("submit",async e=>{
   e.preventDefault();
   const fd=new FormData(e.target);
-  const nome=String(fd.get("nome")||"").trim(), email=String(fd.get("email")||"").trim();
+  const nome=String(fd.get("nome")||"").trim(),email=String(fd.get("email")||"").trim();
   const msg=document.getElementById("newsletter-msg");
   if(!NEWSLETTER_ENDPOINT){
     try{localStorage.setItem("guia-sc-newsletter",JSON.stringify({nome,email,em:new Date().toISOString()}));}catch(err){}
