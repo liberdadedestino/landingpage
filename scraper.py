@@ -1,85 +1,321 @@
-import requests
-from bs4 import BeautifulSoup
+#!/usr/bin/env python3
+"""Hub diário Guia SC Turismo — busca notícias reais de Santa Catarina via RSS.
+
+Categorias: Turismo, Eventos, Natureza e Qualidade de Vida.
+Somente biblioteca padrão. Se nenhum feed responder (ou nenhuma notícia
+passar no filtro), mantém o dados.json anterior e sai com erro — nunca
+grava notícia inventada. Título, resumo, fonte, link e data vêm do feed.
+"""
+
+import html
 import json
-from datetime import datetime
+import re
+import sys
+import time
+import urllib.parse
+import urllib.request
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone, timedelta
+from email.utils import parsedate_to_datetime
+from pathlib import Path
 
-def buscar_noticias():
-    data_hoje = datetime.now().strftime("%d/%m/%Y às %H:%M")
-    
-    # Notícias de curadoria do setor turístico de SC
-    noticias = [
-        {
-            "id": 1,
-            "fonte": "SETUR SC",
-            "regiao": "Estadual",
-            "categoria": "Economia / Setor",
-            "titulo": "Pesquisa aponta aumento de 18% no gasto médio do turista estrangeiro em SC",
-            "resumo": "Dados da Fecomércio e SETUR mostram que argentinos e uruguaios lideram o consumo no setor gastronômico e hoteleiro.",
-            "link": "https://www.turismo.sc.gov.br",
-            "data": data_hoje,
-            "relevancia": "Alta"
-        },
-        {
-            "id": 2,
-            "fonte": "PMF / Turismo",
-            "regiao": "Grande Floripa",
-            "categoria": "Infraestrutura",
-            "titulo": "Florianópolis lança novo sistema de sinalização turística com QR Code na Rota das Rendeiras",
-            "resumo": "Iniciativa visa conectar turistas à história do artesanato local na Lagoa da Conceição.",
-            "link": "https://www.pmf.sc.gov.br",
-            "data": data_hoje,
-            "relevancia": "Média"
-        },
-        {
-            "id": 3,
-            "fonte": "Sectur BC",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos / Alta Estação",
-            "titulo": "Balneário Camboriú confirma calendário de shows e feiras gastronômicas no Molhe do Pontal Norte",
-            "resumo": "Programação se estenderá até o fim da temporada para manter a ocupação hoteleira aquecida.",
-            "link": "https://www.bc.sc.gov.br",
-            "data": data_hoje,
-            "relevancia": "Alta"
-        },
-        {
-            "id": 4,
-            "fonte": "Serra Catarinense",
-            "regiao": "Serra",
-            "categoria": "Ecoturismo",
-            "titulo": "Novas pousadas de charme na Rota dos Vinhos de Altitude batem 90% de reservas antecipadas",
-            "resumo": "Turismo de experiência atrai visitantes de SP, PR e RS para Urubici e São Joaquim.",
-            "link": "https://www.turismo.sc.gov.br",
-            "data": data_hoje,
-            "relevancia": "Alta"
-        }
-    ]
-    return noticias
+BASE = Path(__file__).resolve().parent
+SAIDA = BASE / "dados.json"
+FUSO_BRASILIA = timezone(timedelta(hours=-3))
+LIMITE_TOTAL = 24
+LIMITE_POR_CATEGORIA = 8
 
-def salvar_dados():
+
+def _google_news(consulta):
+    q = urllib.parse.quote(consulta + " when:30d")
+    return f"https://news.google.com/rss/search?q={q}&hl=pt-BR&gl=BR&ceid=BR:pt-419"
+
+
+# (categoria, nome do feed, url)
+FEEDS = [
+    ("Turismo", "Google News", _google_news("turismo Santa Catarina")),
+    ("Turismo", "Google News", _google_news('turismo Florianópolis OR "Balneário Camboriú" OR Blumenau OR Pomerode')),
+    ("Eventos", "Google News", _google_news('evento OR festival OR festa OR show "Santa Catarina"')),
+    ("Eventos", "Google News", _google_news('Oktoberfest OR Sommerfest OR "festa" Blumenau OR Pomerode OR Florianópolis')),
+    ("Natureza", "Google News", _google_news('natureza OR parque OR trilha OR cachoeira OR "meio ambiente" "Santa Catarina"')),
+    ("Natureza", "Google News", _google_news('praia OR "Bandeira Azul" OR baleia OR tartaruga "Santa Catarina"')),
+    ("Qualidade de Vida", "Google News", _google_news('"qualidade de vida" OR "bem-estar" OR saúde OR mobilidade "Santa Catarina"')),
+    ("Qualidade de Vida", "Google News", _google_news('Florianópolis OR Blumenau OR Joinville "qualidade de vida" OR "melhor cidade"')),
+    ("Qualidade de Vida", "Google News", _google_news('"melhor cidade para morar" OR IDH OR "índice de qualidade de vida" "Santa Catarina"')),
+    ("Qualidade de Vida", "Google News", _google_news('ciclovia OR "parque urbano" OR revitalização OR orla Florianópolis OR Blumenau OR Joinville OR "Balneário Camboriú"')),
+    ("Qualidade de Vida", "Google News", _google_news('saneamento OR arborização OR "bem-estar" OR lazer "Santa Catarina" cidade')),
+    # Feeds locais genéricos: categoria detectada pelo conteúdo.
+    (None, "SC Todo Dia", "https://sctd.com.br/feed/"),
+    (None, "Floripa.com", "https://floripa.com/feed/"),
+    # Fontes oficiais do setor (testadas em 17/12/2026): os sites oficiais
+    # não expõem RSS estável (descubrasc.com.br é SPA sem feed; portais
+    # .gov.br não responderam ao /feed/), então coletamos via Google News
+    # restrito ao domínio oficial — título/link/data são da matéria oficial
+    # e a fonte exibida identifica o órgão. Santur foi extinta e a pasta
+    # virou Secretaria de Estado do Turismo (Setur/SC), via noticias.sc.gov.br.
+    (None, "Governo de SC / Setur (oficial)", _google_news("site:noticias.sc.gov.br turismo")),
+    (None, "Prefeitura de Blumenau (oficial)", _google_news("site:blumenau.sc.gov.br turismo OR evento OR festa")),
+    (None, "Prefeitura de Florianópolis (oficial)", _google_news("site:pmf.sc.gov.br turismo OR evento OR festa")),
+    (None, "Prefeitura de Balneário Camboriú (oficial)", _google_news("site:bc.sc.gov.br turismo OR evento OR festa")),
+    (None, "Prefeitura de Pomerode (oficial)", _google_news("site:pomerode.sc.gov.br turismo OR festa OR evento")),
+    (None, "Portal de Turismo de Penha (oficial)", _google_news("site:penha.sc.gov.br turismo OR festa OR evento")),
+]
+
+# Palavras que precisam aparecer no título, por categoria.
+PALAVRAS_TITULO = {
+    "Turismo": [
+        "turismo", "turista", "turístico", "turística", "viagem", "roteiro",
+        "hotel", "pousada", "hospedagem", "destino", "temporada", "cruzeiro",
+        "visitante", "beto carrero", "gastronomia", "restaurante", "verão",
+    ],
+    "Eventos": [
+        "evento", "festival", "festa", "show", "feira", "oktoberfest",
+        "sommerfest", "natal", "réveillon", "reveillon", "carnaval",
+        "congresso", "exposição", "espetáculo", "programação",
+    ],
+    "Natureza": [
+        "natureza", "parque", "trilha", "cachoeira", "catarata", "praia",
+        "baleia", "tartaruga", "meio ambiente", "preservação", "reserva",
+        "serra", "cânion", "canion", "mata", "rio", "lagoa", "ilha",
+        "bandeira azul", "ecoturismo", "fauna", "flora",
+    ],
+    "Qualidade de Vida": [
+        "qualidade de vida", "bem-estar", "saúde", "mobilidade", "parque",
+        "ciclovia", "educação", "segurança", "saneamento", "arborização",
+        "lazer", "esporte", "cultura", "moradia", "transporte", "idh",
+        "melhor cidade", "para morar", "praça", "revitalização", "orla",
+    ],
+}
+
+# Para feeds genéricos, detecta a categoria pelo conteúdo (ordem importa).
+DETECTAR_CATEGORIA = [
+    ("Eventos", PALAVRAS_TITULO["Eventos"]),
+    ("Natureza", PALAVRAS_TITULO["Natureza"]),
+    ("Qualidade de Vida", ["qualidade de vida", "bem-estar", "ciclovia", "mobilidade"]),
+    ("Turismo", PALAVRAS_TITULO["Turismo"]),
+]
+
+REGIOES = [
+    (["pomerode"], "Pomerode"),
+    (["blumenau"], "Vale Europeu"),
+    (["florianópolis", "florianopolis", "floripa", "lagoa da conceição", "são josé", "palhoça", "biguaçu"], "Grande Floripa"),
+    (["balneário camboriú", "balneario camboriu", "itajaí", "itajai", "bombinhas", "penha", "navegantes", "piçarras", "picarras", "itapema", "porto belo"], "Litoral Norte"),
+    (["joinville", "jaraguá", "jaragua", "são francisco do sul"], "Norte do Estado"),
+    (["urubici", "são joaquim", "sao joaquim", "serra catarinense", "corvo branco", "rio do rastro", "lages", "bom jardim da serra"], "Serra Catarinense"),
+    (["criciúma", "criciuma", "tubarão", "tubarao", "garopaba", "praia do rosa", "laguna", "araranguá", "ararangua", "imbituba", "sul de sc", "sul catarinense"], "Sul do Estado"),
+    (["chapecó", "chapeco", "oeste catarinense", "oeste de sc", "treze tílias", "treze tilias", "piratuba", "concórdia", "concordia"], "Oeste Catarinense"),
+]
+
+HASHTAGS = [
+    ("florianópolis|floripa", "#Florianopolis"),
+    ("balneário camboriú", "#BalnearioCamboriu"),
+    ("blumenau", "#Blumenau"),
+    ("pomerode", "#Pomerode"),
+    ("serra|urubici|são joaquim", "#SerraCatarinense"),
+    ("praia do rosa|garopaba", "#PraiaDoRosa"),
+    ("beto carrero|penha", "#BetoCarrero"),
+    ("oktoberfest", "#OktoberfestBlumenau"),
+    ("natureza|parque|trilha", "#NaturezaSC"),
+    ("turismo", "#TurismoSC"),
+]
+
+
+def limpar_texto(bruto, limite=280):
+    texto = re.sub(r"<[^>]+>", " ", bruto or "")
+    texto = html.unescape(texto)
+    texto = re.sub(r"\s+", " ", texto).strip()
+    texto = re.sub(r"\s*The post .*? appeared first on .*?$", "", texto).strip()
+    if len(texto) > limite:
+        texto = texto[: limite - 1].rsplit(" ", 1)[0] + "…"
+    return texto
+
+
+def baixar_feed(url):
+    req = urllib.request.Request(
+        url, headers={"User-Agent": "GuiaSCTurismo/2.0 (+https://github.com/liberdadedestino/landingpage)"}
+    )
+    with urllib.request.urlopen(req, timeout=20) as resp:
+        return resp.read()
+
+
+def campo(item, tag):
+    el = item.find(tag)
+    return (el.text or "").strip() if el is not None and el.text else ""
+
+
+def contem_palavra(texto, palavras):
+    return any(re.search(r"\b" + re.escape(p) + r"\b", texto) for p in palavras)
+
+
+def detectar_regiao(texto):
+    baixo = texto.lower()
+    for termos, regiao in REGIOES:
+        if any(t in baixo for t in termos):
+            return regiao
+    return "Estadual"
+
+
+def detectar_categoria(titulo_baixo):
+    for categoria, palavras in DETECTAR_CATEGORIA:
+        if contem_palavra(titulo_baixo, palavras):
+            return categoria
+    return None
+
+
+def formatar_data(pub_date):
     try:
-        noticias = buscar_noticias()
-        payload = {
-            "atualizado_em": datetime.now().strftime("%d/%m/%Y às %H:%M"),
-            "top_tags": [
-                {"tag": "#Florianopolis", "volume": "Alto", "tendencia": "🔥 Alta"},
-                {"tag": "#BalnearioCamboriu", "volume": "Alto", "tendencia": "🔥 Alta"},
-                {"tag": "#SerraCatarinense", "volume": "Médio", "tendencia": "↗️ Subindo"},
-                {"tag": "#VindimaSC", "volume": "Médio", "tendencia": "🔥 Alta"},
-                {"tag": "#GastronomiaCatarinense", "volume": "Médio", "tendencia": "↔️ Estável"},
-                {"tag": "#RotaDosPardais", "volume": "Alto", "tendencia": "🔥 Viral"},
-                {"tag": "#PraiaDoRosa", "volume": "Médio", "tendencia": "↔️ Estável"},
-                {"tag": "#BetoCarrero", "volume": "Alto", "tendencia": "↔️ Estável"},
-                {"tag": "#OktoberfestBlumenau", "volume": "Baixo", "tendencia": "↗️ Preparação"},
-                {"tag": "#EcoturismoSC", "volume": "Médio", "tendencia": "↗️ Subindo"}
-            ],
-            "noticias": noticias
-        }
-        
-        with open("dados.json", "w", encoding="utf-8") as f:
-            json.dump(payload, f, ensure_ascii=False, indent=4)
-        print("Arquivo dados.json atualizado com sucesso!")
-    except Exception as e:
-        print(f"Erro ao salvar dados: {e}")
+        dt = parsedate_to_datetime(pub_date)
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(FUSO_BRASILIA).strftime("%d/%m/%Y às %H:%M"), dt
+    except (TypeError, ValueError):
+        return pub_date, None
+
+
+def coletar():
+    noticias = []
+    vistos = set()
+    titulos_vistos = []
+    feeds_ok = 0
+    for categoria_feed, nome_feed, url in FEEDS:
+        time.sleep(1)
+        try:
+            raiz = ET.fromstring(baixar_feed(url))
+        except Exception as exc:
+            print(f"AVISO: feed {nome_feed} ({categoria_feed or 'geral'}) falhou: {exc}", file=sys.stderr)
+            continue
+        feeds_ok += 1
+        for item in raiz.findall(".//item"):
+            titulo = limpar_texto(campo(item, "title"), limite=200)
+            link = campo(item, "link")
+            resumo = limpar_texto(campo(item, "description"))
+            if not titulo or not link.startswith(("http://", "https://")):
+                continue
+            fonte_el = item.find("source")
+            fonte = limpar_texto(fonte_el.text, limite=60) if fonte_el is not None and fonte_el.text else nome_feed
+            oficial = "(oficial)" in nome_feed
+            if oficial:
+                fonte = nome_feed
+            if fonte and titulo.lower().endswith(f" - {fonte.lower()}"):
+                titulo = titulo[: -(len(fonte) + 3)].strip()
+            if " | " in titulo and fonte.split()[0].lower() in titulo.rsplit(" | ", 1)[1].lower():
+                titulo = titulo.rsplit(" | ", 1)[0].strip()
+            titulo_baixo = titulo.lower()
+            categoria = categoria_feed or detectar_categoria(titulo_baixo)
+            if categoria is None:
+                continue
+            if not contem_palavra(titulo_baixo, PALAVRAS_TITULO[categoria]):
+                continue
+            if contem_palavra(titulo_baixo, ["morre", "morte", "acidente", "preso", "crime", "homicídio", "homicidio", "assassinato",
+                 "campeonato", "escolinha", "escolinhas", "recesso", "defesa civil", "concurso público",
+                 "guarda municipal", "licitação", "edital de chamamento",
+                 "restrição de trânsito", "interdição", "combate policial"]):
+                continue
+            palavras_titulo = set(re.findall(r"[a-zà-ÿ]{4,}", titulo_baixo))
+            if any(len(palavras_titulo & outro) / max(1, min(len(palavras_titulo), len(outro))) > 0.8
+                   for outro in titulos_vistos):
+                continue
+            chave = link.split("?")[0].rstrip("/").lower()
+            titulo_chave = re.sub(r"\W+", "", titulo_baixo)
+            if chave in vistos or titulo_chave in vistos:
+                continue
+            vistos.add(chave)
+            vistos.add(titulo_chave)
+            titulos_vistos.append(palavras_titulo)
+            if resumo.lower().startswith(titulo_baixo[:60]):
+                resumo = ""
+            data_fmt, dt = formatar_data(campo(item, "pubDate"))
+            texto = f"{titulo} {resumo}"
+            noticias.append({
+                "_dt": dt or datetime.min.replace(tzinfo=timezone.utc),
+                "fonte": fonte,
+                "regiao": detectar_regiao(texto),
+                "categoria": categoria,
+                "titulo": titulo,
+                "resumo": resumo or "Leia a matéria completa na fonte.",
+                "link": link,
+                "data": data_fmt,
+                "relevancia": "Alta" if oficial or contem_palavra(
+                    titulo_baixo, ["turismo", "turista", "turistas", "festival", "oktoberfest", "inaugura", "recorde"]
+                ) else "Média",
+            })
+    return feeds_ok, noticias
+
+
+def selecionar(noticias):
+    """Até LIMITE_POR_CATEGORIA por categoria, total LIMITE_TOTAL, recentes primeiro.
+
+    Duas passadas: primeiro reserva uma cota igual para cada categoria
+    (para uma categoria com menos destaques, como Qualidade de Vida, não
+    ficar de fora quando as outras enchem o total), depois preenche as
+    vagas restantes com as melhores que sobraram.
+    """
+    noticias.sort(key=lambda n: (n["relevancia"] == "Alta", n["_dt"]), reverse=True)
+    categorias = {n["categoria"] for n in noticias}
+    cota = max(1, LIMITE_TOTAL // max(1, len(categorias)))
+    por_categoria = {}
+    selecionadas = []
+    escolhidas = set()
+    for limite in (cota, LIMITE_POR_CATEGORIA):
+        for n in noticias:
+            if len(selecionadas) >= LIMITE_TOTAL:
+                break
+            if id(n) in escolhidas:
+                continue
+            if por_categoria.get(n["categoria"], 0) >= limite:
+                continue
+            por_categoria[n["categoria"]] = por_categoria.get(n["categoria"], 0) + 1
+            selecionadas.append(n)
+            escolhidas.add(id(n))
+    # Destaques (Alta) primeiro na página, depois por data.
+    selecionadas.sort(key=lambda n: (n["relevancia"] == "Alta", n["_dt"]), reverse=True)
+    resultado = []
+    for i, n in enumerate(selecionadas, start=1):
+        n = dict(n)
+        n.pop("_dt", None)
+        resultado.append({"id": i, **n})
+    return resultado
+
+
+def montar_tags(noticias):
+    texto = " ".join(f"{n['titulo']} {n['resumo']}".lower() for n in noticias)
+    contagens = sorted(
+        ((len(re.findall(padrao, texto)), tag) for padrao, tag in HASHTAGS),
+        key=lambda x: -x[0],
+    )
+    tags = []
+    for qtd, tag in contagens[:10]:
+        volume = "Alto" if qtd >= 3 else "Médio" if qtd >= 1 else "Baixo"
+        tendencia = "🔥 Alta" if qtd >= 3 else "↗️ Subindo" if qtd >= 1 else "↔️ Estável"
+        tags.append({"tag": tag, "volume": volume, "tendencia": tendencia})
+    return tags
+
+
+def main():
+    feeds_ok, noticias = coletar()
+    if feeds_ok == 0:
+        print("ERRO: nenhum feed RSS respondeu; dados.json anterior mantido.", file=sys.stderr)
+        return 1
+    selecionadas = selecionar(noticias)
+    if not selecionadas:
+        print("ERRO: nenhuma notícia encontrada; dados.json anterior mantido.", file=sys.stderr)
+        return 1
+
+    agora = datetime.now(FUSO_BRASILIA).strftime("%d/%m/%Y às %H:%M")
+    payload = {
+        "atualizado_em": agora,
+        "top_tags": montar_tags(selecionadas),
+        "noticias": selecionadas,
+    }
+    temporario = SAIDA.with_suffix(".json.tmp")
+    temporario.write_text(json.dumps(payload, ensure_ascii=False, indent=4) + "\n", encoding="utf-8")
+    temporario.replace(SAIDA)
+    por_cat = {}
+    for n in selecionadas:
+        por_cat[n["categoria"]] = por_cat.get(n["categoria"], 0) + 1
+    print(f"dados.json atualizado: {len(selecionadas)} notícias reais de {feeds_ok} feed(s) em {agora}. Por categoria: {por_cat}")
+    return 0
+
 
 if __name__ == "__main__":
-    salvar_dados()
+    sys.exit(main())

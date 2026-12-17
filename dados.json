@@ -1,27 +1,320 @@
 {
-    "atualizado_em": "Aguardando primeira execução na nuvem...",
+    "atualizado_em": "17/12/2026 às 14:05",
     "top_tags": [
-        {"tag": "#Florianopolis", "volume": "Alto", "tendencia": "🔥 Alta"},
-        {"tag": "#BalnearioCamboriu", "volume": "Alto", "tendencia": "🔥 Alta"},
-        {"tag": "#SerraCatarinense", "volume": "Médio", "tendencia": "↗️ Subindo"},
-        {"tag": "#VindimaSC", "volume": "Médio", "tendencia": "🔥 Alta"},
-        {"tag": "#GastronomiaCatarinense", "volume": "Médio", "tendencia": "↔️ Estável"},
-        {"tag": "#RotaDosPardais", "volume": "Alto", "tendencia": "🔥 Viral"},
-        {"tag": "#PraiaDoRosa", "volume": "Médio", "tendencia": "↔️ Estável"},
-        {"tag": "#BetoCarrero", "volume": "Alto", "tendencia": "↔️ Estável"},
-        {"tag": "#OktoberfestBlumenau", "volume": "Baixo", "tendencia": "↗️ Preparação"},
-        {"tag": "#EcoturismoSC", "volume": "Médio", "tendencia": "↗️ Subindo"}
+        {
+            "tag": "#BalnearioCamboriu",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#TurismoSC",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#SerraCatarinense",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#Florianopolis",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#NaturezaSC",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#Pomerode",
+            "volume": "Médio",
+            "tendencia": "↗️ Subindo"
+        },
+        {
+            "tag": "#Blumenau",
+            "volume": "Baixo",
+            "tendencia": "↔️ Estável"
+        },
+        {
+            "tag": "#PraiaDoRosa",
+            "volume": "Baixo",
+            "tendencia": "↔️ Estável"
+        },
+        {
+            "tag": "#BetoCarrero",
+            "volume": "Baixo",
+            "tendencia": "↔️ Estável"
+        },
+        {
+            "tag": "#OktoberfestBlumenau",
+            "volume": "Baixo",
+            "tendencia": "↔️ Estável"
+        }
     ],
     "noticias": [
         {
             "id": 1,
-            "fonte": "SETUR SC",
+            "fonte": "Diário do Iguaçu",
             "regiao": "Estadual",
-            "categoria": "Economia / Setor",
-            "titulo": "Pesquisa aponta aumento de 18% no gasto médio do turista estrangeiro em SC",
-            "resumo": "Dados da Fecomércio e SETUR mostram que argentinos e uruguaios lideram o consumo no setor gastronômico e hoteleiro.",
-            "link": "https://www.turismo.sc.gov.br",
-            "data": "Hoje",
+            "categoria": "Qualidade de Vida",
+            "titulo": "Santa Catarina reforça segurança e saúde para receber turistas",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0ZZWGN5UzV0TGFhM2NQbTl1OHNDVjFyam02TDlZaXZTazNoYmlVUzhwUEhKMVcwTFJmeEVtd2M2WGNaU21sSnZ1dU9hX19Zb3BTMlN5NjNqQjhlTEc3M2c0QnRKSkNYY2NaZkY2OS1FU3AzSkZwWUhiNFN3R0dmdDRsNTVXRmE0SGV4ZEFPMnBBa285UGxGNnhzU3o2WFR4eEhXd254T21fY2VrbHhRZTNfMFh6N3RBZ2M2NFdwUTRMd1Vi?oc=5",
+            "data": "17/12/2026 às 11:34",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 2,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Viva o Natal BC: Desfile será realizado nesta quinta-feira, na Avenida Atlântica - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xX2FIbTRKVTVVRDlnWGR6b0pMYkpGVndHbTBCbU1MdGJnb3FDSGltSXVvTGJxWE1CM2ZucXQ2ek5VY19DQXNBUUhKcDBqMFE?oc=5",
+            "data": "17/12/2026 às 09:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 3,
+            "fonte": "G1",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Ânderson Silva: lançamento fora do raio das praias é estímulo ao turismo em todas regiões",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdDZ3Vmw2MlVJX2NBY3Brb2todnI3UU5pY3RBX3FFbjcwampxWUZZV1ZzM2NJNHp1TVljcDZ4NFFHYzYxNE9mY3Z5LU12NzNicjFRWE9lTFNLRk45cXZ2OVhHaElNLVVOUFJncEs2SV9MUmhVZHAyMkE2eFRPUTBYajgtX2pES3FVNldIcV9OZ183YkJwdEcxUXM0Y2hscFBKaXYyWGU1M2VQZUNPT0VMZ01GbmJ5ZTZYSjQ0bXJxaXdEOHZtZ0tvSl9RRm5yMnlYSUdXQXVvTWNhbXVSQVUyMmluQ0tEaXpBZFFlMFI2d2NBT0N0WEllcU43RmhZcDBnajZzbzdSSGdNZ9IBmAJBVV95cUxNaS1UaXVjbFA1ZGlNeVdjMklYMUdtRENRQTVpOHNKVWZaUUp2TE1rY0RlSWdIY3BZTmV0ZXh2NGwwT0xDMjdhaUZJdC1aUjlUNW1lS1c2eXNpQjBGeFhGY1NNdU1uaE04Y1NJN3VNc3c2STlsWGRDaFM2aUVnSmtXOUZXaVFEQXlQYk42ZE5xZXBjQTZiX2JiX3ZORUZmeGc3MXNrN0RGdnp1Rmw5T2dwQWZZMTVtQXptT2IwVVhRMFJoUGRlRzdfUEptWnNoMEV1RW5XblFITGFnWEY2QjRlVGg5WFdRcmxMV3drckVsdExsNlY4akZOd1lYTnRHbzBkMThxaXRERllCaXBwSmJpOWxZNE1MamFT?oc=5",
+            "data": "17/12/2026 às 08:53",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 4,
+            "fonte": "Edson Varela",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "SC: Giovani Nunes segue no Turismo",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9nSU1jZDUwVDdEY2pXa2NpMDN1blBnTUtONWpNWWlnX0ItdzVTakhYUXRxdjY4SEc4dGhpWkpfV2duQkVaNW5YUURwdy1qV2pnTXNFck1VV2dDZFQ1LVlEZTY1STlWS1N6SFR2SEcwT3F5MXJic1E?oc=5",
+            "data": "17/12/2026 às 08:21",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 5,
+            "fonte": "Gazeta da Semana",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Costao: 35 anos de uma ideia que transformou o turismo catarinense",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOEFOeXVaWmkzeHZZeS1rS2NJZ0dCUHU1TEdfd2tMd1B4dGxKQlJBWDVSaDZqYk1OTFR0VDJuc0s0aGFuTWtZRktINkJMQVFiY0xYUHlkdjhBUlRIXy1zdDQ1bUJVS0U4WXNjVkctWndqLWtLQmVGSVBiX0J5U1RBOUdMVjF5dldpR2wzbnB3YTVFcWdnSlNDTWxPWUxEbTAxQ2N2aXFEbWVGSF9XaGZv?oc=5",
+            "data": "17/12/2026 às 02:36",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 6,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Desfiles de Natal impulsionam comércios na Avenida Atlântica - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE85emVmUHk5a1dIUExHdGRFbmVvT3JPeUdQYW5pOVFzRlB1bEM1dndZbDZieEh0ZDZJV2p6eVpNbmZaNG1xcWljbXJJM0hJd3M?oc=5",
+            "data": "16/12/2026 às 22:45",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 7,
+            "fonte": "Santa Catarina",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Para valorizar o turismo em todas as regiões, Governo de Santa Catarina abre Estação Verão 2026/2027 no Oeste",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNblladDFwbE5VS01mM2c1NW1Wby1jLS1GSG5pSVN1MDVyajVzVUZaYWJKZ0lvR0xnYlFWRTRFa0lFZ01VR1JlUlpaNC02cDVnS3kwTGRpem1sd3RHTlZtMVl0V1pGdDFoRlFlSmc5NWFsZmhRam1JenprSXdtUVEzd0xEbHIzSkhYN25IejFOM0ZZemtsWUFrR1pCRzdvYzdWZXZFSGVEY25EN1NwVHZ2SnQxM294TjBERVBPMXo0U3A3VGVSR3VYSXZoSUZJTzUweEE?oc=5",
+            "data": "16/12/2026 às 21:11",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 8,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Nota oficial - Show da Shakira no Réveillon - Prefeitura de Balneário Camboriú",
+            "resumo": "Nota oficial - Show da Shakira no Réveillon Prefeitura de Balneário Camboriú",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBYVWZNNEtUcTlXMkxNZFFXeHdRd1JuRkR2UVFsOGJHeS1rWWFTazVBRlZEY1E0M3hLSm9LMlliNHFOVTU4V0hOM2k4UFo4YzA?oc=5",
+            "data": "16/12/2026 às 18:02",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 9,
+            "fonte": "Prefeitura de Pomerode (oficial)",
+            "regiao": "Pomerode",
+            "categoria": "Eventos",
+            "titulo": "Banda Municipal de Timbó apresenta espetáculo gratuito neste domingo (20) no Teatro M... - pomerode.sc.gov.br",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPUUpSQ054ay0xdUFYc3ZQTkRKZ1gzR1BiazFlQlIxMmpCZlJyczlPeU9wYXhfUDYzYy1oNEl0c3Zuc09zMldVbzBGU1l6Q1RieHQ2SmdtTHBWWmRlOXVNaDFXYl9WTnhnZDFCeE4yLV8wMWdxN2NEN1VvenljclduLVI0aXJOaXh3MWRWcTlRdTNIbnhEWnhhT3ZGZFFITlZybDNyOHdpZHJpV1ZrOTJmOW1xc29pQ1MzZFVMenJkaWx5bFYyN3VObjZ5UjV4bzNRQ1M2ZE9Va0hBeXFubmNqSjlNcG8?oc=5",
+            "data": "16/12/2026 às 16:10",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 10,
+            "fonte": "Santa Catarina em Pauta",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Alesc aprova projetos nas áreas de saúde, cultura e turismo em Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSjBueWhzcTVkMDJ6c09jaW9DVngzdm5weTRlUWRLQzZSVU1Kem1rb1VxYUZ4dW5ROGhLVUVPQllxN2pwLVgzQVRVV2FGWFdaN0lUSlZKT0ZmalNFTmxUUkVBR0w5Q0lFNm5XNm9NdFhMMS15VXFfTmFOTzdNeURwZ2dvZTBqN3V5dmtfVEdUTXJvUFBJVjJJLUVJc0tCLWRaUTlOVDh5WGZkczl3VW9DMGlIT0Z4RmVESW9qXzkzVXJuY2FZb0pB?oc=5",
+            "data": "16/12/2026 às 15:20",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 11,
+            "fonte": "Diário do Grande ABC",
+            "regiao": "Litoral Norte",
+            "categoria": "Turismo",
+            "titulo": "Balneário Camboriú amplia turismo e movimenta economia",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNelp0ZnpiWVRaVjVUWVpFT3RMajdPZXdZNkhzTGpieVppbVI4WlFtZ3JHWm1DXzA3WWRadjFYTTY4b25IVWNBZXVpUmJlOGp3S3pTUXJUX2RXU2NmS3VfN2xrYW1peVJvNzNVMzVhX2pLSC1EWF91d2xsbzl0Y09FWVFVdUowUUdtZW16TXZjSDYtVTA0UmFaeFIzVQ?oc=5",
+            "data": "16/12/2026 às 14:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 12,
+            "fonte": "Deolhonailha",
+            "regiao": "Grande Floripa",
+            "categoria": "Natureza",
+            "titulo": "Sapiens Parque completa 24 anos em Florianópolis e inaugura auditório do InPETU Hub",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGowQVJrWmd1eW5LZ1RnRU1tdnFIdWxYdDctaG9sZGI5SzhRM1dkN21yMmdCbzZHV01ReS1jVHZ6OGFEQV9MLXJSaTluWEhIX2VkcHB5NW53TEstWHQwNTQyNGl1SThKWVVsa2JneTZJTGR5a3BVak12V1lEQW5VMXFEM0E1OUVVaEEyNEgzYmliZmJfWkpoSHBHMUM5a25pS2g2aXUwOUM3NGhZNnkzV1hRMDZRbFhXaTUwVFhHSQ?oc=5",
+            "data": "16/12/2026 às 12:03",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 13,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Grande Floripa",
+            "categoria": "Eventos",
+            "titulo": "Túnel Antonieta de Barros em Florianópolis terá restrição de trânsito durante a noite desta quarta-feira - Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMERvV2RONS1YMlh2NDhUYjdwcWxNZ3VzUXpDLU5ZS0xHX3FwenlsN1lBckFSZ1hOU3J5UG9QY012R1JMOUVnY28zZjZIXy1NUmxYNEI1QjFpVkFEOW1nendYOUs0T3BVdjZkZGxrZERJbzJBbzlzWjE2ZW1sLVYzNGNUMzdQa2d4d2ZjQUNrM3A5NnFBU2ptbjJpWV90bHRLMWd6RWY3WnNsM1V1clpLU3BhMzZ2bVFCc0FWNEpCZ1lhclhIRnFibUZDV0s?oc=5",
+            "data": "16/12/2026 às 11:55",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 14,
+            "fonte": "Santa Catarina",
+            "regiao": "Estadual",
+            "categoria": "Natureza",
+            "titulo": "No aniversário do Sapiens Parque, governador destaca momento de expansão e inaugura auditório",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPek1rOFQ3cVZXaG5lM3B3b0NHQjQwdlNhYWI3VU9Wb19qZXRLXzhqUlN2SXc3dnpPTzRHVi1mUmZORl9GUDVTZXgxZE8tWEV0blJ2LVNBYnV4bEFXd2hrUkNmdkhZOVQzWUlaYS1RdHlaV1RmMTdvam5CdjVvNkhsYkNJUlVQS05kUHg4YWVDd3l1Y1BwU3l1emNxbVJtTzgyeWg4bGhOZU56eElrd3F1MU9KMDRGYTFwdTFBcw?oc=5",
+            "data": "16/12/2026 às 11:25",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 15,
+            "fonte": "Terra",
+            "regiao": "Estadual",
+            "categoria": "Eventos",
+            "titulo": "Festival celebra Beethoven com 200 concertos gratuitos em SC",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNUktLWDBGV3k5SUh4aDZsVFQ5WXdKVTJKaVREYUtmMHlEY3dTbUxaY0tEdTdQNllaeEVFUUU2ZEtRb0M1ZlhrMTIxZjV4NTFqc3V5VWpNbHlrd280UmxUZ3Q5bVZVUjNMSWFOU0pldm1pUXJNbjV0bE00UlJfN1l4RWZYcjJ0eVF3bXpfU3BtWmhqX2o2LWNuOXE4TURndXJHN3hlX19HMFVYQXU2OHlwYlIyMXIzano4b3c5NllBOGI0QmdqLTZ5amdCRmRsMDEwV3pLN1lBRE4xSzNlUnBVUzJfZw?oc=5",
+            "data": "16/12/2026 às 11:08",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 16,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Balneário Camboriú será palco de evento de combate policial e militar neste sábado - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1qZzNTbzlzSGtfYUp6OUVwWkZfNFlGdXM0bDF1YUhLQkhYczRvZ3IwUzU4b0xxWldyemRmdlBqVzBsWXQwRlFzakZjNDZ5bnc?oc=5",
+            "data": "16/12/2026 às 08:49",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 17,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Minha Noite de Natal: Balneário Camboriú promove desfile de Natal nesta quarta-feira - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBGeWxONFVvOG4xU3FlRzlsU2w5Z203M2RZNHZ4THEwTGxremplZTFtUUU1UG9qdVdQM1hxQnpESEtDSE9xUXphM1BKVV9LVDg?oc=5",
+            "data": "16/12/2026 às 08:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 18,
+            "fonte": "Deolhonailha",
+            "regiao": "Grande Floripa",
+            "categoria": "Turismo",
+            "titulo": "Florianópolis recebe o selo Biosphere Certified e entra no grupo mundial de 34 destinos de turismo sustentável",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTU4teGVHeG1nZEVMVFBlTXhHS0lybDhLajZLYVd3eUVNSEdtMjlRWVZmU0NKeVB0YjlKazR3NVlmTVFLYzhhMUJrRzNPdkx4clNjMTdjdHgyVmptczMzZTItVm14RE1nSGZ2bTdySnE2WGFrWDFCNnRmZFNrTXFwcTFMX0Yxc1k1SlhvbE5URXd4V0oyVkt5QnUtbDF4OGZvZUwxclEyOVlYYkVfZUE?oc=5",
+            "data": "15/12/2026 às 18:26",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 19,
+            "fonte": "iG Turismo",
+            "regiao": "Serra Catarinense",
+            "categoria": "Turismo",
+            "titulo": "Asfalto na Serra do Corvo Branco muda turismo em SC e cria rotas",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMEh5R0w3ZlI2aXNKcF9pTDNhaUJYQzNTXzNkaVRNZ1FUWlNaYW44LUU4dVdiNXJMZGtrMV80VGJuY2Z6NWRHdUJxSXNybmJJTFRXTVNUMGRzV3pxUC1qYi1JdVhQQ2ZveE0zeW9oVFVCRFBOVEQtOGw4WUxkcElySjQ4UDROdUR6aG9sTHI1d3hQZFpUUUVkYjB0RkRHTTFzYndCeWlMTVo0QdIBrwFBVV95cUxNNkQ0bnpTQ1hrdXI4bkN6c2VjQTBJZnBEblpVNlFlMzZ6cGd0NldyeXdiWnJUcGNrM0o1ejZodVBiN2hhRXhkYkx4MHdTMkZBRm5Nb1dscEJzUEhLbUJWT0Z4X3ZfdkdsZUU4UzQ4U0xpVWhCZ0hkUHljUHVSdWJhYVRLSnpjNkpDQ25CQnZoSExlQ2dKVmdaOGNSWFRCUm9nNzdfaFVQbVViQ0RnaERz?oc=5",
+            "data": "15/12/2026 às 14:28",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 20,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Serra Catarinense",
+            "categoria": "Natureza",
+            "titulo": "Governo de Santa Catarina detalha logística, estrutura e operação especial de trânsito para a inauguração da Serra do Corvo Branco - Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMTlRZTJRZXdQREZ0c1o5bEd3RlI4UlBDWERGaUlhbGgtS3IzTzhCYkdQaUdBSzNid1l4bklGa1ZHM2FzY21YMXotZlcxY0ZKU1k1REZldHZHM1l3UklISlZqcEdaQU04R3FhVnctUTcyN0xscEcxLUplclFGU2hrUnFXMXhPQXc5ZHBhd3QzVkx5NnUxWjJzbFJxNUlXWWlhTVB6OF9Iam5iTmVZUXJZR2U3S09wNm96N2l4bGtWLTFlYXFLNkJFbTRuWXl3VXo2Ylp6M0NZYlBsTUtmTWxRRXByWU4wcWE4ZDhkeDJB?oc=5",
+            "data": "10/12/2026 às 14:47",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 21,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Natureza",
+            "titulo": "Bandeira Azul é hasteada em Balneário Camboriú para temporada 2026/2027 - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02eU9QS1Jxc2E5RzZDS1B5Q2NscDVXRUZxVVJUcDRMVkd6RUtfeFZyaFJCNW01QjduNnJVQ3FjSTFXUmZDbkI0YURPVFRveTA?oc=5",
+            "data": "10/12/2026 às 14:23",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 22,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Serra Catarinense",
+            "categoria": "Natureza",
+            "titulo": "SONORA - Com expectativa de grande público, inauguração da pavimentação da Serra do Corvo Branco muda para espaço mais amplo no pé da serra - Governo de Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1FZMUdLRWFzMmpiSmI1OUF0Uy1qdEFzRnNTZEtESmFIeVFMRk1aRXpBR0g4bGY3MXhCQkhlTWZDamlDVy05MXpUYVBtVDh5X21QTGtTT0IzSU43WTE1NS04b3VmcFY0cXg3aHlPYjNVVm5CTWJXMDlSZUJYOV9UTWdONW55c3Vfc3l3WFl5RlpqVnRsbVY3ZXJOTVUyb1h4YWR2OEhCLWU2MnlhZmxoeVBmRVprekRNdFUyTG8yU0ZFeEFReDFHSkNvRkd4a1pWcnpCcVNkbjlVOXNQSFdRT1FjR2w0NWItOUUtV2V0TUFuS1FVTW9j?oc=5",
+            "data": "08/12/2026 às 05:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 23,
+            "fonte": "ingressomais.com.br",
+            "regiao": "Estadual",
+            "categoria": "Natureza",
+            "titulo": "Kharma Festival 2027: Música Eletrônica e Natureza em SC",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zbkpKMjlUcTI3RVA3Slg3WWlzSXZlVVoxSVVsT2tualpXRnJrd3p5UTdpNFpEWkRNeERhWDlzNC14eDZwajZvVXpxUnBhVXR6VE8xdTNmTDBzN3lkRmhXdGZGWm9IM05q?oc=5",
+            "data": "04/12/2026 às 05:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 24,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Natureza",
+            "titulo": "Piquenique na Praia Central encerra atividades de 2026 do grupo de passeios da SPI - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9OT2J0bHM1WTlRUC1rb3k3cHQ5LWFNcTR1MWJ2aWJsOVNvY2xUQVB2M0hUU0pobU16WmNmQnd5UG1OU0JaNndoTzMzVktJMFU?oc=5",
+            "data": "02/12/2026 às 18:23",
             "relevancia": "Alta"
         }
     ]
