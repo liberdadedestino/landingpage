@@ -93,6 +93,12 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 .clima-card table{width:100%;border-collapse:collapse;font-size:.88rem;margin-top:.6rem}
 .clima-card th,.clima-card td{text-align:left;padding:.3rem .2rem;border-top:1px solid var(--linha)}
 .clima-card th{color:var(--muted);font-weight:600}
+.ticker{background:#8f0a20;color:#fff;overflow:hidden;white-space:nowrap}
+.ticker-trilho{display:inline-block;padding:.45rem 0;animation:ticker 45s linear infinite;font-weight:700;font-size:.92rem}
+.ticker:hover .ticker-trilho,.ticker:focus-within .ticker-trilho{animation-play-state:paused}
+.ticker span{margin:0 1.4rem}
+@keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.ticker{overflow-x:auto}.ticker-trilho{animation:none}}
 @media(max-width:820px){.clima-wrap{grid-template-columns:1fr}}
 @media(max-width:760px){.faixa{grid-template-columns:repeat(2,1fr)}.faixa img{height:110px}nav a{margin-left:.7rem;font-size:.88rem}.hero .conteudo{padding:2.8rem 1rem 2.4rem}}
 </style>
@@ -101,7 +107,7 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 <div class="topbar"><div class="topo">
   <div class="logo">Guia <span>SC</span> Turismo<small>Conectando pessoas a destinos</small></div>
   <nav>
-    <a href="#alertas">⚠️ Alertas</a><a href="#hoje">Hoje em SC</a><a href="#arquivo">Edições anteriores</a><a href="#video">Vídeo</a><a href="#destinos">Destinos</a><a href="#parcerias">Parcerias</a>
+    <a href="#alertas">⚠️ Alertas</a><a href="#hoje">Hoje em SC</a><a href="#video">Vídeo</a><a href="#destinos">Destinos</a><a href="#parcerias">Parcerias</a>
     <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">Instagram</a>
   </nav>
 </div></div>
@@ -124,7 +130,66 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
   <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Praia_do_Rosa.jpg?width=720" alt="Amanhecer na Praia do Rosa" loading="lazy"><figcaption>Praia do Rosa</figcaption></figure>
   <figure><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Curvas%20da%20Serra%20do%20Rio%20do%20Rastro.jpg?width=720" alt="Curvas da Serra do Rio do Rastro" loading="lazy"><figcaption>Serra do Rio do Rastro</figcaption></figure>
 </div>
+<div class="ticker" aria-label="Previsão das próximas 24 horas em Santa Catarina"><div class="ticker-trilho" id="ticker">Carregando previsão das próximas 24h…</div></div>
 <main>
+
+  <section id="hoje">
+    <h2>Hoje em SC</h2>
+    <p class="sub">Destaques e novidades do setor, atualizados toda manhã com fontes oficiais e da imprensa. Toque em “Virar pauta” para montar sua lista de temas.</p>
+    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria">
+      <button data-cat="Todas" class="ativo">Todas</button>
+      <button data-cat="Turismo">Turismo</button>
+      <button data-cat="Eventos">Eventos</button>
+      <button data-cat="Natureza">Natureza</button>
+      <button data-cat="Qualidade de Vida">Qualidade de Vida</button>
+    </div>
+    <input class="busca" id="busca" type="search" placeholder="Buscar por cidade, tema, fonte…" aria-label="Buscar notícias">
+    <div class="grade" id="noticias"></div>
+    <p class="vazio" id="vazio" hidden>Nenhuma notícia encontrada para esse filtro.</p>
+  </section>
+
+  <section id="pautas" aria-live="polite">
+    <h2>Minhas pautas <span id="pautas-qtd">(0)</span></h2>
+    <p class="sub">Temas escolhidos para virar matéria ou post. Fica salvo neste aparelho.</p>
+    <ul id="pautas-lista"></ul>
+    <div class="acoes">
+      <button class="btn primario" id="copiar-pautas">Copiar lista de pautas</button>
+      <button class="btn secundario" id="limpar-pautas">Limpar</button>
+    </div>
+    <p class="sub" id="copiado" hidden>Lista copiada! É só colar onde quiser.</p>
+  </section>
+
+
+  <section id="video">
+    <h2>SC em vídeo</h2>
+    <p class="sub">Descubra SC, do canal oficial do Governo de Santa Catarina no YouTube: destinos que você precisa conhecer, muito além da praia.</p>
+    <div class="video-wrap">
+      <iframe src="https://www.youtube-nocookie.com/embed/Yo20LtDbTCY" title="Podcast Descubra SC — Não é só praia: os destinos de SC que você precisa conhecer (Governo de Santa Catarina)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+    </div>
+    <p class="credito">Vídeo: Governo de Santa Catarina / Descubra SC, via YouTube.</p>
+  </section>
+
+  <section id="destinos">
+    <h2>Destinos &amp; roteiros</h2>
+    <p class="sub">Praias, serra, Vale Europeu e Oeste — o essencial de cada destino para montar seu roteiro.</p>
+    <div class="grade" id="destinos-grade"></div>
+  </section>
+
+  <section id="newsletter" class="newsletter-box">
+    <h2>Newsletter do Guia SC</h2>
+    <p class="sub">Receba as novidades de turismo, eventos e natureza de Santa Catarina no seu e-mail.</p>
+    <form id="newsletter-form" style="display:flex;flex-wrap:wrap;gap:.5rem;max-width:680px">
+      <input class="busca" style="flex:1;min-width:160px;margin:0" type="text" name="nome" placeholder="Seu nome" autocomplete="name">
+      <input class="busca" style="flex:2;min-width:220px;margin:0" type="email" name="email" placeholder="Seu e-mail" autocomplete="email" required>
+      <button class="btn primario" type="submit">Quero assinar</button>
+    </form>
+    <p class="sub" id="newsletter-msg" aria-live="polite"></p>
+  </section>
+
+  <section id="parcerias">
+    <h2>Parcerias</h2>
+    <p>Hotéis, pousadas, restaurantes e atrações de Santa Catarina: quer aparecer no Guia SC Turismo? Fale com a gente pelo Instagram <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">@guiascturismo</a> ou pelo e-mail <a href="mailto:guiascturismo@gmail.com">guiascturismo@gmail.com</a>.</p>
+  </section>
   <section id="alertas" aria-live="polite">
     <h2>Defesa Civil SC — Alertas</h2>
     <p class="sub">Últimos avisos oficiais da Defesa Civil de Santa Catarina: tempestade severa, granizo, ciclone, tornado, enchente e alagamentos. Em emergência, ligue <strong>199</strong> (Defesa Civil) ou <strong>193</strong> (Bombeiros).</p>
@@ -162,86 +227,6 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
         <p class="credito" style="margin-top:.8rem">Previsão: <a href="https://open-meteo.com/" target="_blank" rel="noopener">Open-Meteo</a>. Alertas oficiais são da Defesa Civil de SC e do INMET — em caso de tempo severo, siga as orientações oficiais acima.</p>
       </div>
     </div>
-  </section>
-
-  <section id="hoje">
-    <h2>Hoje em SC</h2>
-    <p class="sub">Destaques e novidades do setor, atualizados toda manhã com fontes oficiais e da imprensa. Toque em “Virar pauta” para montar sua lista de temas.</p>
-    <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria">
-      <button data-cat="Todas" class="ativo">Todas</button>
-      <button data-cat="Turismo">Turismo</button>
-      <button data-cat="Eventos">Eventos</button>
-      <button data-cat="Natureza">Natureza</button>
-      <button data-cat="Qualidade de Vida">Qualidade de Vida</button>
-    </div>
-    <input class="busca" id="busca" type="search" placeholder="Buscar por cidade, tema, fonte…" aria-label="Buscar notícias">
-    <div class="grade" id="noticias"></div>
-    <p class="vazio" id="vazio" hidden>Nenhuma notícia encontrada para esse filtro.</p>
-  </section>
-
-  <section id="pautas" aria-live="polite">
-    <h2>Minhas pautas <span id="pautas-qtd">(0)</span></h2>
-    <p class="sub">Temas escolhidos para virar matéria ou post. Fica salvo neste aparelho.</p>
-    <ul id="pautas-lista"></ul>
-    <div class="acoes">
-      <button class="btn primario" id="copiar-pautas">Copiar lista de pautas</button>
-      <button class="btn secundario" id="limpar-pautas">Limpar</button>
-    </div>
-    <p class="sub" id="copiado" hidden>Lista copiada! É só colar onde quiser.</p>
-  </section>
-
-  <section id="arquivo">
-    <h2>Edições anteriores</h2>
-    <p class="sub">O arquivo das últimas edições do Hoje em SC (últimos 30 dias), para rever temas, buscar uma matéria que passou e transformar em pauta quando quiser.</p>
-    <div class="filtros" id="arquivo-periodos" role="group" aria-label="Período do arquivo">
-      <button data-periodo="ontem">Ontem</button>
-      <button data-periodo="semana" class="ativo">Últimos 7 dias</button>
-      <button data-periodo="tudo">Todo o arquivo</button>
-    </div>
-    <div class="filtros" id="arquivo-filtros" role="group" aria-label="Filtrar arquivo por categoria">
-      <button data-cat="Todas" class="ativo">Todas</button>
-      <button data-cat="Turismo">Turismo</button>
-      <button data-cat="Eventos">Eventos</button>
-      <button data-cat="Natureza">Natureza</button>
-      <button data-cat="Qualidade de Vida">Qualidade de Vida</button>
-    </div>
-    <input class="busca" id="arquivo-busca" type="search" placeholder="Buscar no arquivo por cidade, tema, fonte…" aria-label="Buscar no arquivo">
-    <div class="grade" id="arquivo-grade"></div>
-    <p class="vazio" id="arquivo-vazio" hidden>O arquivo ainda está acumulando edições — nada por aqui neste período/filtro por enquanto. Volte amanhã que a edição de hoje já estará guardada.</p>
-    <div class="acoes" style="margin-top:1.1rem">
-      <button class="btn secundario" id="arquivo-mais" hidden>Mostrar mais do arquivo</button>
-    </div>
-  </section>
-
-  <section id="video">
-    <h2>SC em vídeo</h2>
-    <p class="sub">Descubra SC, do canal oficial do Governo de Santa Catarina no YouTube: destinos que você precisa conhecer, muito além da praia.</p>
-    <div class="video-wrap">
-      <iframe src="https://www.youtube-nocookie.com/embed/Yo20LtDbTCY" title="Podcast Descubra SC — Não é só praia: os destinos de SC que você precisa conhecer (Governo de Santa Catarina)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
-    </div>
-    <p class="credito">Vídeo: Governo de Santa Catarina / Descubra SC, via YouTube.</p>
-  </section>
-
-  <section id="destinos">
-    <h2>Destinos &amp; roteiros</h2>
-    <p class="sub">Praias, serra, Vale Europeu e Oeste — o essencial de cada destino para montar seu roteiro.</p>
-    <div class="grade" id="destinos-grade"></div>
-  </section>
-
-  <section id="newsletter" class="newsletter-box">
-    <h2>Newsletter do Guia SC</h2>
-    <p class="sub">Receba as novidades de turismo, eventos e natureza de Santa Catarina no seu e-mail.</p>
-    <form id="newsletter-form" style="display:flex;flex-wrap:wrap;gap:.5rem;max-width:680px">
-      <input class="busca" style="flex:1;min-width:160px;margin:0" type="text" name="nome" placeholder="Seu nome" autocomplete="name">
-      <input class="busca" style="flex:2;min-width:220px;margin:0" type="email" name="email" placeholder="Seu e-mail" autocomplete="email" required>
-      <button class="btn primario" type="submit">Quero assinar</button>
-    </form>
-    <p class="sub" id="newsletter-msg" aria-live="polite"></p>
-  </section>
-
-  <section id="parcerias">
-    <h2>Parcerias</h2>
-    <p>Hotéis, pousadas, restaurantes e atrações de Santa Catarina: quer aparecer no Guia SC Turismo? Fale com a gente pelo Instagram <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">@guiascturismo</a> ou pelo e-mail <a href="mailto:guiascturismo@gmail.com">guiascturismo@gmail.com</a>.</p>
   </section>
 </main>
 <footer>
@@ -282,11 +267,13 @@ const FOTO_TEMA={
  "Qualidade de Vida":{img:DESTINOS[1].img,credito:"Foto ilustrativa: Florianópolis · Wikimedia Commons"}
 };
 const FOTO_REGIAO={
- "Grande Floripa":1,"Vale Europeu":2,"Litoral Norte":0,"Serra Catarinense":8,
- "Sul do Estado":4,"Norte do Estado":12,"Oeste Catarinense":13,"Pomerode":3
+ "Grande Floripa":[1,4,11],"Vale Europeu":[2,3,12],"Litoral Norte":[0,5,6,7,12],
+ "Serra Catarinense":[8,9,10],"Sul do Estado":[4,11,1],"Norte do Estado":[12,0,6],
+ "Oeste Catarinense":[13,10,9],"Pomerode":[3,2]
 };
+const FOTOS_USADAS=new Set();
+function hashTexto(t){let h=0;for(let i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))>>>0;return h;}
 let noticias=[],categoriaAtiva="Todas",pautas=[];
-let arquivoItens=[],arquivoPeriodo="semana",arquivoCategoria="Todas",arquivoLimite=24;
 try{pautas=JSON.parse(localStorage.getItem("guia-sc-pautas")||"[]");}catch(e){pautas=[];}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function linkSeguro(u){return /^https?:\/\//i.test(u||"")?u:"#";}
@@ -294,8 +281,15 @@ function naPauta(link){return pautas.some(p=>p.link===link);}
 function salvarPautas(){try{localStorage.setItem("guia-sc-pautas",JSON.stringify(pautas));}catch(e){}renderPautas();}
 function fotoNoticia(n){
   if(n.imagem&&/^https?:\/\//i.test(n.imagem))return{img:n.imagem,credito:"Foto: "+n.fonte};
-  if(FOTO_REGIAO[n.regiao]!=null){const d=DESTINOS[FOTO_REGIAO[n.regiao]];return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · Wikimedia Commons"};}
-  return FOTO_TEMA[n.categoria]||FOTO_TEMA["Turismo"];
+  const pool=FOTO_REGIAO[n.regiao];
+  if(pool&&pool.length){
+    let i=hashTexto(n.titulo||n.link||"")%pool.length;
+    for(let k=0;k<pool.length;k++){const d=DESTINOS[pool[(i+k)%pool.length]];
+      if(!FOTOS_USADAS.has(d.img)||k===pool.length-1){FOTOS_USADAS.add(d.img);
+        return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · Wikimedia Commons"};}}
+  }
+  const t=FOTO_TEMA[n.categoria]||FOTO_TEMA["Turismo"];
+  return t;
 }
 function renderPautas(){
   document.getElementById("pautas-qtd").textContent="("+pautas.length+")";
@@ -323,11 +317,11 @@ function ligarPautas(escopo){
   escopo.querySelectorAll("[data-pauta]").forEach(btn=>{
     btn.addEventListener("click",()=>{
       const link=btn.getAttribute("data-pauta");
-      const n=noticias.find(x=>x.link===link)||arquivoItens.find(x=>x.link===link);
+      const n=noticias.find(x=>x.link===link);
       if(!n)return;
       pautas=naPauta(n.link)?pautas.filter(p=>p.link!==n.link)
                              :pautas.concat([{titulo:n.titulo,link:n.link,categoria:n.categoria}]);
-      salvarPautas();renderNoticias();renderArquivo();
+      salvarPautas();renderNoticias();
     });
   });
 }
@@ -337,31 +331,13 @@ function filtrar(lista,categoria,termo){
     (!termo||(n.titulo+" "+n.resumo+" "+n.fonte+" "+n.regiao).toLowerCase().includes(termo)));
 }
 function renderNoticias(){
+  FOTOS_USADAS.clear();
   const termo=document.getElementById("busca").value.trim().toLowerCase();
   const filtradas=filtrar(noticias,categoriaAtiva,termo);
   document.getElementById("vazio").hidden=filtradas.length>0;
   const grade=document.getElementById("noticias");
   grade.innerHTML=filtradas.map(n=>cardHTML(n)).join("");
   ligarPautas(grade);
-}
-function dataISO(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
-function edicaoBR(iso){const p=String(iso||"").split("-");return p.length===3?p[2]+"/"+p[1]+"/"+p[0]:iso;}
-function renderArquivo(){
-  const hoje=new Date();hoje.setHours(0,0,0,0);
-  const ontem=new Date(hoje);ontem.setDate(ontem.getDate()-1);
-  const semana=new Date(hoje);semana.setDate(semana.getDate()-6);
-  const noPeriodo=arquivoItens.filter(n=>{
-    if(arquivoPeriodo==="ontem")return n.edicao===dataISO(ontem);
-    if(arquivoPeriodo==="semana")return n.edicao>=dataISO(semana)&&n.edicao<=dataISO(hoje);
-    return true;
-  });
-  const termo=document.getElementById("arquivo-busca").value.trim().toLowerCase();
-  const filtradas=filtrar(noPeriodo,arquivoCategoria,termo);
-  document.getElementById("arquivo-vazio").hidden=filtradas.length>0;
-  const grade=document.getElementById("arquivo-grade");
-  grade.innerHTML=filtradas.slice(0,arquivoLimite).map(n=>cardHTML(n,edicaoBR(n.edicao))).join("");
-  ligarPautas(grade);
-  document.getElementById("arquivo-mais").hidden=filtradas.length<=arquivoLimite;
 }
 function renderDestinos(){
   document.getElementById("destinos-grade").innerHTML=DESTINOS.map(d=>
@@ -377,21 +353,7 @@ document.getElementById("filtros").addEventListener("click",e=>{
   renderNoticias();
 });
 document.getElementById("busca").addEventListener("input",renderNoticias);
-document.getElementById("arquivo-periodos").addEventListener("click",e=>{
-  const btn=e.target.closest("button[data-periodo]");if(!btn)return;
-  arquivoPeriodo=btn.getAttribute("data-periodo");arquivoLimite=24;
-  document.querySelectorAll("#arquivo-periodos button").forEach(b=>b.classList.toggle("ativo",b===btn));
-  renderArquivo();
-});
-document.getElementById("arquivo-filtros").addEventListener("click",e=>{
-  const btn=e.target.closest("button[data-cat]");if(!btn)return;
-  arquivoCategoria=btn.getAttribute("data-cat");arquivoLimite=24;
-  document.querySelectorAll("#arquivo-filtros button").forEach(b=>b.classList.toggle("ativo",b===btn));
-  renderArquivo();
-});
-document.getElementById("arquivo-busca").addEventListener("input",()=>{arquivoLimite=24;renderArquivo();});
-document.getElementById("arquivo-mais").addEventListener("click",()=>{arquivoLimite+=24;renderArquivo();});
-document.getElementById("limpar-pautas").addEventListener("click",()=>{pautas=[];salvarPautas();renderNoticias();renderArquivo();});
+document.getElementById("limpar-pautas").addEventListener("click",()=>{pautas=[];salvarPautas();renderNoticias();});
 document.getElementById("copiar-pautas").addEventListener("click",async()=>{
   const texto=pautas.map((p,i)=>(i+1)+". ["+p.categoria+"] "+p.titulo+"\n"+p.link).join("\n\n");
   try{
@@ -414,6 +376,17 @@ function renderAlertas(itens){
     '<div class="meta"><span>Fonte: '+esc(a.fonte||"Defesa Civil de Santa Catarina (oficial)")+'</span></div>'+
     '</div></article>').join("");
 }
+
+let tickerClima=[];
+function montarTicker(){
+  const el=document.getElementById("ticker");if(!el)return;
+  const partes=[];
+  if(window.__alertaTicker)partes.push("⚠️ ALERTA DEFESA CIVIL: "+window.__alertaTicker.titulo);
+  tickerClima.forEach(t=>partes.push(t));
+  if(!partes.length)return;
+  const html=partes.map(t=>"<span>"+esc(t)+"</span>").join("•");
+  el.innerHTML=html+"•"+html;
+}
 // Previsão por região (Open-Meteo, sem chave). Falha = aviso honesto.
 const REGIOES_CLIMA=[
  {regiao:"Vale do Itajaí",cidade:"Blumenau",lat:-26.92,lon:-49.07},
@@ -435,6 +408,7 @@ function num(v,casas){return v==null||isNaN(v)?"—":Number(v).toFixed(casas==nu
 async function carregarClima(){
   const grade=document.getElementById("clima-grade");
   try{
+    tickerClima=[];
     const cards=await Promise.all(REGIOES_CLIMA.map(async r=>{
       const url="https://api.open-meteo.com/v1/forecast?latitude="+r.lat+"&longitude="+r.lon+
         "&current=temperature_2m,weather_code,wind_speed_10m"+
@@ -457,26 +431,19 @@ async function carregarClima(){
         "<table><tr><th></th><th>Condição</th><th>Mín–Máx</th><th>Chuva</th><th>Vento</th></tr>"+
         linha("Hoje",0)+linha("Amanhã",1)+"</table></article>";
     }));
-    grade.innerHTML=cards.join("");
+    grade.innerHTML=cards.join("");montarTicker();
   }catch(e){
     grade.innerHTML='<p class="vazio">Previsão indisponível no momento — confira os alertas oficiais da Defesa Civil acima.</p>';
   }
 }
-renderDestinos();renderPautas();renderArquivo();carregarClima();
-fetch("arquivo.json",{cache:"no-store"})
-  .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
-  .then(dados=>{
-    arquivoItens=Array.isArray(dados.itens)?dados.itens.filter(n=>n&&n.link&&n.edicao):[];
-    renderArquivo();
-  })
-  .catch(()=>{arquivoItens=[];renderArquivo();});
+renderDestinos();renderPautas();carregarClima();
 fetch("dados.json",{cache:"no-store"})
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
   .then(dados=>{
     noticias=Array.isArray(dados.noticias)?dados.noticias:[];
     document.getElementById("atualizado").textContent=
       "Atualizado em "+(dados.atualizado_em||"hoje")+" · "+noticias.length+" novidades";
-    renderNoticias();renderAlertas(dados.defesa_civil);
+    renderNoticias();renderAlertas(dados.defesa_civil);window.__alertaTicker=(dados.defesa_civil||[])[0];montarTicker();
   })
   .catch(()=>{
     document.getElementById("atualizado").textContent="Novidades indisponíveis no momento — veja os destinos abaixo.";
