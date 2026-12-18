@@ -11,6 +11,13 @@ anteriores" da página): itens com a data da edição, deduplicados por
 link, retenção de 30 dias e teto de 720 itens (30 dias × 24), para o
 arquivo não inchar o repositório. Arquivo ausente/corrompido recomeça
 do zero sem quebrar a edição do dia.
+
+O campo "defesa_civil" traz os alertas/avisos recentes da Defesa Civil
+de SC (seção "Defesa Civil SC — Alertas"): o site oficial não expõe RSS
+acessível, então a coleta usa o Google News restrito ao domínio
+defesacivil.sc.gov.br, filtrando só títulos de alerta/tempo severo dos
+últimos 7 dias (até 6 itens). Se a fonte falhar, os itens da edição
+anterior são mantidos — alerta nunca é inventado.
 """
 
 import html
@@ -384,6 +391,96 @@ def arquivar_edicao(noticias, dia):
     return len(itens)
 
 
+# --- Defesa Civil SC: alertas oficiais recentes -------------------------
+# Testado em 18/12/2026: defesacivil.sc.gov.br não respondeu direto nem
+# expõe /feed/ acessível; o Google News restrito ao domínio oficial
+# retorna os alertas reais (título/data/link da matéria oficial).
+DEFESA_CIVIL_CONSULTAS = [
+    "site:defesacivil.sc.gov.br alerta",
+    "site:defesacivil.sc.gov.br",
+]
+DEFESA_CIVIL_PALAVRAS = [
+    "alerta", "observação", "observacao", "temporal", "temporais",
+    "tempestade", "granizo", "ciclone", "tornado", "enchente",
+    "alagamento", "enxurrada", "vendaval", "rajada", "chuva intensa",
+    "chuva pontualmente", "risco", "inundação", "inundacao",
+    "deslizamento", "onda de calor", "calor", "frio intenso", "geada",
+]
+LIMITE_DEFESA_CIVIL = 6
+JANELA_DEFESA_CIVIL_DIAS = 7
+
+
+def coletar_defesa_civil():
+    """Alertas recentes da Defesa Civil SC; lista vazia se a fonte falhar."""
+    itens = []
+    vistos = set()
+    corte = datetime.now(timezone.utc) - timedelta(days=JANELA_DEFESA_CIVIL_DIAS)
+    for consulta in DEFESA_CIVIL_CONSULTAS:
+        time.sleep(1)
+        try:
+            raiz = ET.fromstring(baixar_feed(_google_news(consulta)))
+        except Exception as exc:
+            print(f"AVISO: Defesa Civil ({consulta}) falhou: {exc}", file=sys.stderr)
+            continue
+        for item in raiz.findall(".//item"):
+            titulo = limpar_texto(campo(item, "title"), limite=220)
+            link = campo(item, "link")
+            if not titulo or not link.startswith(("http://", "https://")):
+                continue
+            for sufixo in (" - Defesa Civil – SC", " – Defesa Civil – SC"):
+                if titulo.endswith(sufixo):
+                    titulo = titulo[: -len(sufixo)].strip()
+            if not contem_palavra(titulo.lower(), DEFESA_CIVIL_PALAVRAS):
+                continue
+            data_fmt, dt = formatar_data(campo(item, "pubDate"))
+            if dt is None or dt < corte:
+                continue
+            # Alertas trazem a data no título ("ALERTA – 14/12 03:41 – ...");
+            # o Google às vezes reindexa aviso antigo com data nova, então a
+            # data do título manda: fora da janela, fora da lista.
+            m = re.search(r"\b(\d{2})/(\d{2})\b", titulo)
+            if m:
+                hoje = datetime.now(FUSO_BRASILIA).date()
+                try:
+                    data_titulo = hoje.replace(day=int(m.group(1)), month=int(m.group(2)))
+                except ValueError:
+                    data_titulo = None
+                if data_titulo and not (0 <= (hoje - data_titulo).days < JANELA_DEFESA_CIVIL_DIAS):
+                    continue
+            chave = _chave_link(link)
+            titulo_chave = re.sub(r"\W+", "", titulo.lower())
+            if chave in vistos or titulo_chave in vistos:
+                continue
+            vistos.add(chave)
+            vistos.add(titulo_chave)
+            itens.append({
+                "_dt": dt,
+                "titulo": titulo,
+                "link": link,
+                "data": data_fmt,
+                "fonte": "Defesa Civil de Santa Catarina (oficial)",
+            })
+    itens.sort(key=lambda i: i["_dt"], reverse=True)
+    resultado = []
+    for i in itens[:LIMITE_DEFESA_CIVIL]:
+        i = dict(i)
+        i.pop("_dt", None)
+        resultado.append(i)
+    return resultado
+
+
+def defesa_civil_anterior():
+    """Itens da edição anterior, para não apagar alertas se a fonte cair."""
+    try:
+        dados = json.loads(SAIDA.read_text(encoding="utf-8"))
+        itens = dados.get("defesa_civil") if isinstance(dados, dict) else None
+        if isinstance(itens, list):
+            return [i for i in itens if isinstance(i, dict) and i.get("titulo") and i.get("link")]
+    except (OSError, ValueError):
+        pass
+    return []
+
+
 def main():
     feeds_ok, noticias = coletar()
     if feeds_ok == 0:
@@ -396,10 +493,15 @@ def main():
 
     agora_dt = datetime.now(FUSO_BRASILIA)
     agora = agora_dt.strftime("%d/%m/%Y às %H:%M")
+    defesa_civil = coletar_defesa_civil()
+    if not defesa_civil:
+        defesa_civil = defesa_civil_anterior()
+        print(f"AVISO: sem alertas novos da Defesa Civil; mantidos {len(defesa_civil)} da edição anterior.", file=sys.stderr)
     payload = {
         "atualizado_em": agora,
         "top_tags": montar_tags(selecionadas),
         "noticias": selecionadas,
+        "defesa_civil": defesa_civil,
     }
     temporario = SAIDA.with_suffix(".json.tmp")
     temporario.write_text(json.dumps(payload, ensure_ascii=False, indent=4) + "\n", encoding="utf-8")

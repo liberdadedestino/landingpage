@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "18/12/2026 às 12:30",
+    "atualizado_em": "18/12/2026 às 12:37",
     "top_tags": [
         {
             "tag": "#BalnearioCamboriu",
@@ -13,8 +13,8 @@
         },
         {
             "tag": "#Florianopolis",
-            "volume": "Médio",
-            "tendencia": "↗️ Subindo"
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
         },
         {
             "tag": "#Blumenau",
@@ -139,6 +139,18 @@
         },
         {
             "id": 8,
+            "fonte": "Prefeitura de Florianópolis (oficial)",
+            "regiao": "Grande Floripa",
+            "categoria": "Turismo",
+            "titulo": "Requerimento para substituição de veículo na frota de operadora de Transporte Turístico - Prefeitura de Florianópolis - Prefeitura de Florianópolis",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDhaWTRDVDVlY2ZTeWZKWHAzNk92bUJIVk5lZDNvN1dIeUs1andTMUFIU1BNNS1IU283dG9ZQktmQWN0aU9RZEFHWXphejdVSlgxYkdGdWhfRnBvR0U3bExjR1pKYWhDMVU2RVViVWYyM3hSeDd5M0g2MUYtRklia1RYcEY2Zw?oc=5",
+            "imagem": "",
+            "data": "17/12/2026 às 18:32",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 9,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -150,7 +162,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 9,
+            "id": 10,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Serra Catarinense",
             "categoria": "Natureza",
@@ -162,7 +174,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 10,
+            "id": 11,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -174,7 +186,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 11,
+            "id": 12,
             "fonte": "OCP News",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -183,18 +195,6 @@
             "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdpekpVcGhKYkJCUmVIX1luVnNYcThZb3NLTGd0TjVZLVd4UEV5QXJ5OTlVX05ueWtsbnJia0xNSUFuRkc3SjVqa0dWdUVXOTNUQXJsb1pVQk14b2c4LUxEcl9naFc0aVZaRWowb3l5TkVFZWNkUjBtT3l4cWE5ajd6S0E5MXFoWTY4aUtpOEp6SWoxMms5bzVfd1o3ZUZMZW5PQmZscWM0N2NhUGxuZEgtYw?oc=5",
             "imagem": "",
             "data": "17/12/2026 às 16:09",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 12,
-            "fonte": "Governo de SC / Setur (oficial)",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "CASAN reforça estrutura de água e esgoto para Estação Verão em Santa Catarina - Santa Catarina",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjZUazVCV0d1OS01a2xmSkxfQWRMM0hrUHpPN1BHQ2NuSjFRU0lrdUp5eWkzVGxiT3lzSTV2bkJJeFVFdTQ5SzZ4VEZKR01TVHVnSG40RWRzYlgxbnA2VVdRNkVKWHJfSm8tTFF2NkI3UndXOVE2dzR0SlF0TE8xR1BoYzdqakNMRlZOeUxtQWk2Z1pjQWRVQlowMlZTU1JSaU42UEF0cEE?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 15:46",
             "relevancia": "Alta"
         },
         {
@@ -331,15 +331,53 @@
         },
         {
             "id": 24,
-            "fonte": "Imagem da Ilha",
-            "regiao": "Estadual",
+            "fonte": "Santa Catarina em Pauta",
+            "regiao": "Serra Catarinense",
             "categoria": "Qualidade de Vida",
-            "titulo": "Alesc aprova novas regras para saneamento rural",
+            "titulo": "Lages conclui implantação do e-SUS APS em 100% das Unidades Básicas de Saúde",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWs0ZS1ReDBDSy1oSUNDQ3pudUlSVVducTdfekZDMGZ3dThQWGxqaU9NTXFvcDhVY2ZSQ0dEV2lhSzVjU2NUeVFaQkFnbWpNdWxVR1FEM2RZdjBJWjFSejFKZllmcTVHemFvOTlrV2szMnlocG92YTZMOHIwbHlJNjgtdWQyZ2lMSlNkVUJoczNyMGM?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEVVaTlXR1RGWmxoZDBxc1BrUFZhX1pTdHljVlJwd2xOSkZ2OWdQWkdOSXdodVFyNUQxbUROWUpXVGpCYlZaYnhFSngyeWlWOXEyOFdDR09uVFVpdHcyeG9YWkU5a3NNLWpjZloyUTBFbUtKOWRJcnc1bThVOWRhSl9fdlJycS1mZU5ETGlTbVJzc2JtdVg1SGJpQnJfUW90VjR1a25KRmkwOUlQNFFOMDBPNThwS1Z4LVJpbmhscnpuOEZjalE?oc=5",
             "imagem": "",
-            "data": "17/12/2026 às 13:18",
+            "data": "17/12/2026 às 10:08",
             "relevancia": "Média"
+        }
+    ],
+    "defesa_civil": [
+        {
+            "titulo": "Temporais podem atingir Santa Catarina entre sexta-feira e sábado",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU9qYnN2VElhaXUzY0xJeHE2SnVUSzJNOWpLODF1c3RrZDBxNTVQWG5GZWtsbU54QmxxalBsLVN1YUNjaGpOMVM3dWNZZEdFbktUUXY2ZWtlbHZwQ0RyUDdQY3V3XzM5OVdnMXZCd0VPaG1WNFFmb1pqVnpfb1BJdEVJTUhIZjc5blZ4cGZiUTk0Q1lKT21VNkRsLUw?oc=5",
+            "data": "18/12/2026 às 11:52",
+            "fonte": "Defesa Civil de Santa Catarina (oficial)"
+        },
+        {
+            "titulo": "Temporais e chuva intensa entre a noite desta sexta (18) e a madrugada de sábado (19)",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXhIdVk3OFZkV1d4b3ZzV285bWw1eHc4Nkc1LWpxUkh4NktzWW1EWWdweXlwdGNfUDZNdzdPV1BwMFJ5bmswcWVMbzRDM0c5M0hRRFpMSjVTUThVMmx2WGNFa1RpUGFTaThpaURldUd5cmQzQjcyNXJyNGpmT0cxMGRVTDFhc01IQlRaV0pOR00xZElhVE1rakNza1Q4QnpNbEl3ODFXb3VfTGEzUW9HazhR?oc=5",
+            "data": "18/12/2026 às 10:02",
+            "fonte": "Defesa Civil de Santa Catarina (oficial)"
+        },
+        {
+            "titulo": "Verão com calor e temporais de fim de tarde em Santa Catarina",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVlYS1ZISGliSVJ0azFXbDJpR3VKbkVjOFZINXdwdzBNdFcxZERqQXF6UHNOaGpTMGZqWnY4LWRacmV1bnVMRk5SRVpTMnZQclZmeHBpVjJGNDZub0VUMXRsdF9aaGo3UmdYdjFIUXNxeklrM3k0SlAwTnBSbHc4dGRTNVdIb0p1bEl3MDdncmpnaUxkdHlv?oc=5",
+            "data": "18/12/2026 às 09:01",
+            "fonte": "Defesa Civil de Santa Catarina (oficial)"
+        },
+        {
+            "titulo": "OBSERVAÇÃO – 14/12 03:50 – TEMPORAIS ISOLADOS de intensidade moderada a forte com RAIOS, RAJADAS DE VENTO, GRANIZO e ALAGAMENTOS pontuais nas próximas 4 horas.",
+            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQ01xTTE4S2VEcjdwY0t3UnB0QXhQWGpQbm5sQnRGMG5VOUVjaGw3MVE5MTVaaTV6OUF5Q244Q0MtdVZVZFp0OWRuTEtjR2d5VjB1dE9xbkZ4dHRpZVFHT1hiZnhEWXJIQk9wNmlXd1A3TktlX3M4anhybjVQdlRqTzNsb0ZaUV9fUDVhakxiSUgxZFBHQzRxRElRamlwRUNQZkY5WDNjMUNpUUQyaFlFUHFGeUJZa0JJWFFTMDM4bWtPRVpEN0lPaFlxcG5FVlF3NkdxOTNGaU5kMjVvTDVKajRMaGZpcC0yUlNUY3hPWjVMeHU0OVBXUkduUGo3bndXc1ZVM3pSN0pPY2dhS0Fv?oc=5",
+            "data": "18/12/2026 às 05:26",
+            "fonte": "Defesa Civil de Santa Catarina (oficial)"
+        },
+        {
+            "titulo": "OBSERVAÇÃO – 14/12 10:18 – TEMPORAIS ISOLADOS com RAJADAS DE VENTO, GRANIZO, RAIOS, ALAGAMENTOS pontuais e risco de ENXURRADAS nas próximas 6 horas. Ocorrências ligue 199 ou 193.",
+            "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUmtfSjBERWJXM1pBUnl6R3ZSWU1PeFBwRjZkaG5MT1A0bzhDSTNLdUJoOU1YSk1VNGxkb2pOMlJtNmhvNUx4R3FQanNVM0c0Tm1XZEhjU3htRERtZkJLY0ZpcUIzdjVqbjBMV2pSX0l5MmlTNWpkR0pDcGNkQlV2SXFVQ0tjMXJLdndxZk5MRy1mODg5TDR6S1R1VXNaZEk2SE5qUE1tZ2VDRjFPaTJIamFCRktBV2UzR3M1aUNKaVFCeVVTUEZtVS1JMkgycEJtYXpDNXNBdTRIUE5HSURlODBJN2szN2RXM2lscVRhOVpwcEV6elUtMkdqSFdOQ3kyUzdtcWtVTHAwR2V5SDNHRld1SHMtQUY0Rm5iaTNtSWtCSWd5c2JWZA?oc=5",
+            "data": "17/12/2026 às 22:39",
+            "fonte": "Defesa Civil de Santa Catarina (oficial)"
+        },
+        {
+            "titulo": "Temporais e chuva pontualmente intensa entre a noite da sexta-feira (18) e do sábado (19)",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHNJMV94VjJHQzQ2dXQ0LUpYTHNUNE9ZZTdEZlEtQkVqRFY1RWFERy1hWjlMR0xjWmx4TjQ0WlpYbEE4OE90bU5OZHVwOXhwVWV2Z2h3YWd5c2JFSWkzdE4zUnFvX3dNNnJDTWJ3UmR4dVF6MUtOMkJjTFZ2aEQ0X2hjbFdSRGx5dW9KdzU5cjBNSUJwb3pJTmRJRDV6X1hDczlESDFuR1ZEY0R5N19nMUdRMVdieVE?oc=5",
+            "data": "17/12/2026 às 22:01",
+            "fonte": "Defesa Civil de Santa Catarina (oficial)"
         }
     ]
 }

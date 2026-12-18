@@ -3,6 +3,13 @@
 Hub diário + landing page do **@guiascturismo**: tudo sobre turismo, eventos,
 natureza e qualidade de vida em Santa Catarina num lugar só.
 
+- **Defesa Civil SC — Alertas** — últimos avisos oficiais da Defesa Civil
+  de Santa Catarina (tempestade severa, granizo, ciclone, tornado,
+  enchente), em destaque no topo, com link para a fonte oficial e
+  telefones de emergência (199/193). Junto, **previsão do tempo hoje e
+  amanhã por região** (Vale do Itajaí, Litoral Norte, Florianópolis, Sul,
+  Planalto e Extremo Oeste) com mini mapa esquemático de SC, via
+  Open-Meteo (grátis, sem chave) direto no navegador.
 - **Hoje em SC** — novidades e destaques do setor, atualizados toda manhã,
   com filtros por categoria (Turismo, Eventos, Natureza, Qualidade de Vida),
   busca e botão **"Virar pauta"** para montar a lista de temas que viram
@@ -85,6 +92,18 @@ Portal de Turismo de Penha. Esses sites não expõem RSS estável
 `/feed/` no teste de 17/12/2026), então a coleta usa o Google News restrito
 ao domínio oficial, com a fonte identificada como "(oficial)" nos cards.
 Descubra SC ficou de fora por não ter feed nem página raspável estável.
+
+## Defesa Civil e previsão do tempo
+O campo `defesa_civil` do `dados.json` (até 6 itens) é coletado pelo
+`scraper.py` via Google News restrito a `defesacivil.sc.gov.br` — o site
+oficial não expõe RSS acessível (teste em 18/12/2026) — filtrando só
+títulos de alerta/tempo severo dos últimos 7 dias, deduplicados e do mais
+recente para o mais antigo. Se a fonte falhar, os itens da edição anterior
+são mantidos; sem alerta recente, a página mostra estado honesto e o botão
+para a fonte oficial. A previsão por região usa a API pública da
+Open-Meteo no navegador (temperatura atual/mín/máx, condição, chance de
+chuva e vento, hoje e amanhã); se a API cair, aparece aviso sem número
+inventado. Alertas oficiais continuam sendo da Defesa Civil/INMET.
 
 ## Visual v3 (17/12/2026)
 - Identidade vermelho e branco premium (cores da logo do Guia SC): hero
