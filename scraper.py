@@ -407,7 +407,7 @@ DEFESA_CIVIL_PALAVRAS = [
     "deslizamento", "onda de calor", "calor", "frio intenso", "geada",
 ]
 LIMITE_DEFESA_CIVIL = 6
-JANELA_DEFESA_CIVIL_DIAS = 7
+JANELA_DEFESA_CIVIL_DIAS = 1  # só alertas das últimas 24h (pedido do Luiz)
 
 
 def coletar_defesa_civil():
@@ -445,7 +445,7 @@ def coletar_defesa_civil():
                     data_titulo = hoje.replace(day=int(m.group(1)), month=int(m.group(2)))
                 except ValueError:
                     data_titulo = None
-                if data_titulo and not (0 <= (hoje - data_titulo).days < JANELA_DEFESA_CIVIL_DIAS):
+                if data_titulo and not (0 <= (hoje - data_titulo).days <= JANELA_DEFESA_CIVIL_DIAS):
                     continue
             chave = _chave_link(link)
             titulo_chave = re.sub(r"\W+", "", titulo.lower())
