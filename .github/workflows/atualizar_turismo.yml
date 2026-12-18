@@ -29,9 +29,9 @@ jobs:
         run: |
           git config user.name "Bot Guia SC"
           git config user.email "bot@guiasc.com"
-          git add dados.json
+          git add dados.json arquivo.json
           if git diff --cached --quiet; then
-            echo "dados.json sem mudanças; nenhum commit."
+            echo "dados.json e arquivo.json sem mudanças; nenhum commit."
             exit 0
           fi
           git commit -m "Atualização matinal das notícias de SC [Automático]"
