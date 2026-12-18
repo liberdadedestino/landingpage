@@ -99,6 +99,15 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 .ticker span{margin:0 1.4rem}
 @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ticker{overflow-x:auto}.ticker-trilho{animation:none}}
+.clima-wrap{grid-template-columns:280px 1fr!important;gap:1rem}
+.clima-grade{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))!important;gap:.7rem}
+.clima-card{padding:.8rem!important}
+.clima-card .agora{font-size:1.5rem!important}
+.clima-card table{font-size:.8rem!important}
+.mapa-sc svg{max-height:240px}
+.busca-cidade{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0}
+.busca-cidade input{flex:1;min-width:200px}
+#cidade-resultado{margin:.6rem 0}
 @media(max-width:820px){.clima-wrap{grid-template-columns:1fr}}
 @media(max-width:760px){.faixa{grid-template-columns:repeat(2,1fr)}.faixa img{height:110px}nav a{margin-left:.7rem;font-size:.88rem}.hero .conteudo{padding:2.8rem 1rem 2.4rem}}
 </style>
@@ -153,7 +162,7 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 
   <section id="video">
     <h2>SC em vídeo</h2>
-    <p class="sub">Descubra SC, do canal oficial do Governo de Santa Catarina no YouTube: destinos que você precisa conhecer, muito além da praia.</p>
+    <p class="sub" style="max-width:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Descubra SC, do canal oficial do Governo de Santa Catarina no YouTube: destinos que você precisa conhecer, muito além da praia.</p>
     <div class="video-wrap">
       <iframe src="https://www.youtube-nocookie.com/embed/Yo20LtDbTCY" title="Podcast Descubra SC — Não é só praia: os destinos de SC que você precisa conhecer (Governo de Santa Catarina)" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
@@ -191,6 +200,8 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 
     <h3 style="margin:2rem 0 .2rem;font-size:1.3rem">Previsão do tempo em SC — hoje e amanhã</h3>
     <p class="sub">Temperatura, condição, chance de chuva e vento por região, atualizados ao abrir a página.</p>
+    <div class="busca-cidade"><input class="busca" style="margin:0" id="cidade-input" type="search" placeholder="Buscar previsão da sua cidade… ex.: Itajaí, Lages, Chapecó" aria-label="Buscar cidade"><button class="btn primario" id="cidade-btn">Buscar</button></div>
+    <div id="cidade-resultado" aria-live="polite"></div>
     <div class="clima-wrap">
       <div class="mapa-sc" role="img" aria-label="Mapa esquemático de Santa Catarina com as regiões da previsão: Extremo Oeste, Planalto, Vale do Itajaí, Litoral Norte, Florianópolis e Sul do estado">
         <svg viewBox="0 0 400 280" xmlns="http://www.w3.org/2000/svg">
@@ -395,6 +406,28 @@ async function carregarClima(){
     grade.innerHTML='<p class="vazio">Previsão indisponível no momento — confira os alertas oficiais da Defesa Civil acima.</p>';
   }
 }
+
+async function buscarCidade(){
+  const q=document.getElementById("cidade-input").value.trim();
+  const box=document.getElementById("cidade-resultado");
+  if(!q){box.innerHTML="";return;}
+  box.innerHTML='<p class="vazio">Buscando '+esc(q)+'…</p>';
+  try{
+    const g=await(await fetch("https://geocoding-api.open-meteo.com/v1/search?name="+encodeURIComponent(q)+"&count=5&language=pt&countryCode=BR")).json();
+    const r=(g.results||[]).find(x=>x.admin1&&/Santa Catarina/i.test(x.admin1))||(g.results||[])[0];
+    if(!r){box.innerHTML='<p class="vazio">Cidade não encontrada — confira a grafia.</p>';return;}
+    const d=await(await fetch("https://api.open-meteo.com/v1/forecast?latitude="+r.latitude+"&longitude="+r.longitude+"&current=temperature_2m,weather_code,wind_speed_10m,relative_humidity_2m&daily=temperature_2m_min,temperature_2m_max,weather_code,precipitation_probability_max,wind_speed_10m_max&forecast_days=2&timezone=America%2FSao_Paulo")).json();
+    const a=d.current||{},dia=d.daily||{},c=condicao(a.weather_code);
+    const linha=(rot,i)=>{const cc=condicao((dia.weather_code||[])[i]);
+      return "<tr><th>"+rot+"</th><td>"+cc[0]+" "+esc(cc[1])+"</td><td>"+num((dia.temperature_2m_min||[])[i])+"°–"+num((dia.temperature_2m_max||[])[i])+"°C</td><td>🌧️ "+num((dia.precipitation_probability_max||[])[i])+"%</td><td>💨 "+num((dia.wind_speed_10m_max||[])[i])+" km/h</td></tr>";};
+    box.innerHTML='<article class="clima-card" style="max-width:520px"><h3>'+esc(r.name)+'</h3><div class="cidade">'+esc(r.admin1||"")+'</div>'+
+      '<div class="agora">'+num(a.temperature_2m)+'°C</div><div class="cond">'+c[0]+" "+esc(c[1])+'</div>'+
+      '<div class="cidade">Umidade '+num(a.relative_humidity_2m)+'% · Vento '+num(a.wind_speed_10m)+' km/h · agora</div>'+
+      '<table><tr><th></th><th>Condição</th><th>Mín–Máx</th><th>Chuva</th><th>Vento</th></tr>'+linha("Hoje",0)+linha("Amanhã",1)+'</table></article>';
+  }catch(e){box.innerHTML='<p class="vazio">Busca indisponível no momento — tente de novo em instantes.</p>';}
+}
+document.getElementById("cidade-btn").addEventListener("click",buscarCidade);
+document.getElementById("cidade-input").addEventListener("keydown",e=>{if(e.key==="Enter")buscarCidade();});
 renderDestinos();carregarClima();
 fetch("dados.json",{cache:"no-store"})
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
