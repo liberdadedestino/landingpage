@@ -261,6 +261,7 @@ const FOTO_REGIAO={
  "Serra Catarinense":[8,9,10],"Sul do Estado":[4,11,1],"Norte do Estado":[12,0,6],
  "Oeste Catarinense":[13,10,9],"Pomerode":[3,2]
 };
+const FOTOS_EXTRA=[{"nome": "Balneário Camboriú", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/BalnearioCamboriuSkyline.jpg/960px-BalnearioCamboriuSkyline.jpg", "credito": "Foto: Emarquetti from Itajai, Brazil, CC BY 2.0, via Wikimedia Commons"}, {"nome": "Itajaí", "img": "https://upload.wikimedia.org/wikipedia/commons/2/27/Foz_do_Rio_Itaja%C3%AD-A%C3%A7u_entre_Navegantes_e_Itaja%C3%AD.jpg", "credito": "Foto: Falecio, CC BY-SA 4.0, via Wikimedia Commons"}, {"nome": "Garopaba", "img": "https://upload.wikimedia.org/wikipedia/commons/0/0e/29122005Garopaba_070CapelaMaior.jpg", "credito": "Foto: No machine-readable author provided. Cesarious assumed (based on copyright claim, CC BY 2.5, via Wikimedia Commons"}, {"nome": "Penha", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Penha_%28SC%29_01.jpg/960px-Penha_%28SC%29_01.jpg", "credito": "Foto: No machine-readable author provided. Indech assumed (based on copyright claims)., Public domain, via Wikimedia Commons"}, {"nome": "Chapecó", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Edifica%C3%A7%C3%A3o_Cantina_na_UFFS_-_Campus_Chapec%C3%B3%2C_Santa_Catarina%2C_Brasil.jpg/960px-Edifica%C3%A7%C3%A3o_Cantina_na_UFFS_-_Campus_Chapec%C3%B3%2C_Santa_Catarina%2C_Brasil.jpg", "credito": "Foto: Dalton Scavassa, CC BY-SA 4.0, via Wikimedia Commons"}, {"nome": "Criciúma", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Crici%C3%BAma_SC_-_09.05.2014_005.JPG/960px-Crici%C3%BAma_SC_-_09.05.2014_005.JPG", "credito": "Foto: Alcimar Luiz Callegari, CC BY-SA 3.0, via Wikimedia Commons"}, {"nome": "Jaraguá do Sul", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Jaragu%C3%A1_do_Sul%2C_Downtown_Landscape.jpg/960px-Jaragu%C3%A1_do_Sul%2C_Downtown_Landscape.jpg", "credito": "Foto: Dermeister, CC BY-SA 4.0, via Wikimedia Commons"}, {"nome": "Rio do Sul", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Centro_de_Rio_do_Sul_-_05.06.2021_07.jpg/960px-Centro_de_Rio_do_Sul_-_05.06.2021_07.jpg", "credito": "Foto: Parzeus, CC BY-SA 4.0, via Wikimedia Commons"}, {"nome": "Timbó", "img": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Figueira_square.jpg", "credito": "Foto: Aliciapamela, CC BY-SA 3.0, via Wikimedia Commons"}, {"nome": "Canoinhas", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Campus_canoinhas_03.JPG/960px-Campus_canoinhas_03.JPG", "credito": "Foto: Felipe FB Silva, Public domain, via Wikimedia Commons"}, {"nome": "Caçador", "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Catedral_de_Ca%C3%A7ador.jpg/960px-Catedral_de_Ca%C3%A7ador.jpg", "credito": "Foto: Claudemir Todo Bom, CC BY 3.0 br, via Wikimedia Commons"}];
 const FOTOS_USADAS=new Set();
 function hashTexto(t){let h=0;for(let i=0;i<t.length;i++)h=(h*31+t.charCodeAt(i))>>>0;return h;}
 let noticias=[],categoriaAtiva="Todas";
@@ -276,7 +277,10 @@ function fotoNoticia(n){
   for(let k=0;k<ordem.length;k++){const d=DESTINOS[ordem[(i+k)%ordem.length]];
     if(d&&!FOTOS_USADAS.has(d.img)){FOTOS_USADAS.add(d.img);
       return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · Wikimedia Commons"};}}
-  return null; // nunca repetir imagem: sem foto livre, card sem foto
+  for(let k=0;k<FOTOS_EXTRA.length;k++){const d=FOTOS_EXTRA[(i+k)%FOTOS_EXTRA.length];
+    if(!FOTOS_USADAS.has(d.img)){FOTOS_USADAS.add(d.img);
+      return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · "+d.credito};}}
+  return null; // nunca repetir imagem
 }
 function cardHTML(n,edicao){
   const f=fotoNoticia(n),oficial=/\(oficial\)/.test(n.fonte||"");
@@ -302,7 +306,7 @@ function renderNoticias(){
   const filtradas=filtrar(noticias,categoriaAtiva,termo);
   document.getElementById("vazio").hidden=filtradas.length>0;
   const grade=document.getElementById("noticias");
-  grade.innerHTML=filtradas.map(n=>cardHTML(n)).join("");
+  grade.innerHTML=filtradas.slice(0,15).map(n=>cardHTML(n)).join("");
 }
 function renderDestinos(){
   document.getElementById("destinos-grade").innerHTML=DESTINOS.map(d=>
