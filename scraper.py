@@ -5,6 +5,12 @@ Categorias: Turismo, Eventos, Natureza e Qualidade de Vida.
 Somente biblioteca padrão. Se nenhum feed responder (ou nenhuma notícia
 passar no filtro), mantém o dados.json anterior e sai com erro — nunca
 grava notícia inventada. Título, resumo, fonte, link e data vêm do feed.
+
+Cada edição do dia também é arquivada em arquivo.json (seção "Edições
+anteriores" da página): itens com a data da edição, deduplicados por
+link, retenção de 30 dias e teto de 720 itens (30 dias × 24), para o
+arquivo não inchar o repositório. Arquivo ausente/corrompido recomeça
+do zero sem quebrar a edição do dia.
 """
 
 import html
@@ -21,9 +27,13 @@ from pathlib import Path
 
 BASE = Path(__file__).resolve().parent
 SAIDA = BASE / "dados.json"
+ARQUIVO = BASE / "arquivo.json"
 FUSO_BRASILIA = timezone(timedelta(hours=-3))
 LIMITE_TOTAL = 24
 LIMITE_POR_CATEGORIA = 8
+# Arquivo de edições anteriores: últimos 30 dias, no máximo 720 itens.
+RETENCAO_ARQUIVO_DIAS = 30
+LIMITE_ARQUIVO_ITENS = 720
 
 
 def _google_news(consulta):
@@ -319,6 +329,61 @@ def montar_tags(noticias):
     return tags
 
 
+def _chave_link(link):
+    return (link or "").split("?")[0].split("#")[0].rstrip("/").lower()
+
+
+def _data_edicao(item):
+    try:
+        return datetime.strptime(item.get("edicao", ""), "%Y-%m-%d").date()
+    except (TypeError, ValueError):
+        return None
+
+
+def carregar_arquivo():
+    """Itens já arquivados; arquivo ausente/corrompido vira lista vazia."""
+    try:
+        dados = json.loads(ARQUIVO.read_text(encoding="utf-8"))
+        itens = dados.get("itens") if isinstance(dados, dict) else None
+        if not isinstance(itens, list):
+            return []
+        return [i for i in itens if isinstance(i, dict) and i.get("link") and _data_edicao(i)]
+    except (OSError, ValueError):
+        return []
+
+
+def arquivar_edicao(noticias, dia):
+    """Acumula a edição do dia no arquivo.json (dedup por link, retenção).
+
+    A edição mais recente de um link vence (se a mesma matéria voltar em
+    outro dia, fica com a data nova). Itens fora da janela de retenção ou
+    acima do teto são descartados, os mais antigos primeiro.
+    """
+    corte = dia - timedelta(days=RETENCAO_ARQUIVO_DIAS - 1)
+    vistos = set()
+    itens = []
+    novos = [{**n, "edicao": dia.isoformat()} for n in noticias]
+    for item in novos + carregar_arquivo():
+        chave = _chave_link(item.get("link"))
+        data = _data_edicao(item)
+        if not chave or chave in vistos or data is None or data < corte or data > dia:
+            continue
+        vistos.add(chave)
+        itens.append(item)
+    itens.sort(key=lambda i: i["edicao"], reverse=True)
+    itens = itens[:LIMITE_ARQUIVO_ITENS]
+    payload = {
+        "atualizado_em": datetime.now(FUSO_BRASILIA).strftime("%d/%m/%Y às %H:%M"),
+        "retencao_dias": RETENCAO_ARQUIVO_DIAS,
+        "total": len(itens),
+        "itens": itens,
+    }
+    temporario = ARQUIVO.with_suffix(".json.tmp")
+    temporario.write_text(json.dumps(payload, ensure_ascii=False, indent=4) + "\n", encoding="utf-8")
+    temporario.replace(ARQUIVO)
+    return len(itens)
+
+
 def main():
     feeds_ok, noticias = coletar()
     if feeds_ok == 0:
@@ -329,7 +394,8 @@ def main():
         print("ERRO: nenhuma notícia encontrada; dados.json anterior mantido.", file=sys.stderr)
         return 1
 
-    agora = datetime.now(FUSO_BRASILIA).strftime("%d/%m/%Y às %H:%M")
+    agora_dt = datetime.now(FUSO_BRASILIA)
+    agora = agora_dt.strftime("%d/%m/%Y às %H:%M")
     payload = {
         "atualizado_em": agora,
         "top_tags": montar_tags(selecionadas),
@@ -338,6 +404,12 @@ def main():
     temporario = SAIDA.with_suffix(".json.tmp")
     temporario.write_text(json.dumps(payload, ensure_ascii=False, indent=4) + "\n", encoding="utf-8")
     temporario.replace(SAIDA)
+    # Arquivo de edições anteriores: falha aqui não invalida a edição do dia.
+    try:
+        total_arquivo = arquivar_edicao(selecionadas, agora_dt.date())
+        print(f"arquivo.json atualizado: {total_arquivo} itens (retenção {RETENCAO_ARQUIVO_DIAS} dias).")
+    except Exception as exc:
+        print(f"AVISO: não foi possível atualizar arquivo.json: {exc}", file=sys.stderr)
     por_cat = {}
     for n in selecionadas:
         por_cat[n["categoria"]] = por_cat.get(n["categoria"], 0) + 1

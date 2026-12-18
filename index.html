@@ -81,7 +81,7 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 <div class="topbar"><div class="topo">
   <div class="logo">Guia <span>SC</span> Turismo<small>Conectando pessoas a destinos</small></div>
   <nav>
-    <a href="#hoje">Hoje em SC</a><a href="#video">Vídeo</a><a href="#destinos">Destinos</a><a href="#parcerias">Parcerias</a>
+    <a href="#hoje">Hoje em SC</a><a href="#arquivo">Edições anteriores</a><a href="#video">Vídeo</a><a href="#destinos">Destinos</a><a href="#parcerias">Parcerias</a>
     <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">Instagram</a>
   </nav>
 </div></div>
@@ -129,6 +129,29 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
       <button class="btn secundario" id="limpar-pautas">Limpar</button>
     </div>
     <p class="sub" id="copiado" hidden>Lista copiada! É só colar onde quiser.</p>
+  </section>
+
+  <section id="arquivo">
+    <h2>Edições anteriores</h2>
+    <p class="sub">O arquivo das últimas edições do Hoje em SC (últimos 30 dias), para rever temas, buscar uma matéria que passou e transformar em pauta quando quiser.</p>
+    <div class="filtros" id="arquivo-periodos" role="group" aria-label="Período do arquivo">
+      <button data-periodo="ontem">Ontem</button>
+      <button data-periodo="semana" class="ativo">Últimos 7 dias</button>
+      <button data-periodo="tudo">Todo o arquivo</button>
+    </div>
+    <div class="filtros" id="arquivo-filtros" role="group" aria-label="Filtrar arquivo por categoria">
+      <button data-cat="Todas" class="ativo">Todas</button>
+      <button data-cat="Turismo">Turismo</button>
+      <button data-cat="Eventos">Eventos</button>
+      <button data-cat="Natureza">Natureza</button>
+      <button data-cat="Qualidade de Vida">Qualidade de Vida</button>
+    </div>
+    <input class="busca" id="arquivo-busca" type="search" placeholder="Buscar no arquivo por cidade, tema, fonte…" aria-label="Buscar no arquivo">
+    <div class="grade" id="arquivo-grade"></div>
+    <p class="vazio" id="arquivo-vazio" hidden>O arquivo ainda está acumulando edições — nada por aqui neste período/filtro por enquanto. Volte amanhã que a edição de hoje já estará guardada.</p>
+    <div class="acoes" style="margin-top:1.1rem">
+      <button class="btn secundario" id="arquivo-mais" hidden>Mostrar mais do arquivo</button>
+    </div>
   </section>
 
   <section id="video">
@@ -204,6 +227,7 @@ const FOTO_REGIAO={
  "Sul do Estado":4,"Norte do Estado":12,"Oeste Catarinense":13,"Pomerode":3
 };
 let noticias=[],categoriaAtiva="Todas",pautas=[];
+let arquivoItens=[],arquivoPeriodo="semana",arquivoCategoria="Todas",arquivoLimite=24;
 try{pautas=JSON.parse(localStorage.getItem("guia-sc-pautas")||"[]");}catch(e){pautas=[];}
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function linkSeguro(u){return /^https?:\/\//i.test(u||"")?u:"#";}
@@ -220,36 +244,65 @@ function renderPautas(){
     pautas.map(p=>"<li>"+esc(p.titulo)+' — <a href="'+esc(linkSeguro(p.link))+'" target="_blank" rel="noopener">fonte</a></li>').join("")||
     '<li class="vazio">Nenhuma pauta ainda. Escolha nas notícias acima.</li>';
 }
-function renderNoticias(){
-  const termo=document.getElementById("busca").value.trim().toLowerCase();
-  const filtradas=noticias.filter(n=>
-    (categoriaAtiva==="Todas"||n.categoria===categoriaAtiva)&&
-    (!termo||(n.titulo+" "+n.resumo+" "+n.fonte+" "+n.regiao).toLowerCase().includes(termo)));
-  document.getElementById("vazio").hidden=filtradas.length>0;
-  document.getElementById("noticias").innerHTML=filtradas.map(n=>{
-    const escolhida=naPauta(n.link),f=fotoNoticia(n),oficial=/\(oficial\)/.test(n.fonte||"");
-    return '<article class="card'+(n.relevancia==="Alta"?" destaque":"")+'">'+
-      '<div class="foto"><img src="'+esc(f.img)+'" alt="'+esc(n.titulo)+'" loading="lazy" onerror="this.parentNode.style.display=\'none\'">'+
-      '<span class="credito">'+esc(f.credito)+"</span></div>"+
-      '<div class="corpo"><div class="meta"><span class="selo">'+esc(n.categoria)+"</span>"+
-      (n.relevancia==="Alta"?'<span class="selo alta">Destaque</span>':"")+
-      (oficial?'<span class="selo oficial">Fonte oficial</span>':"")+
-      "<span>"+esc(n.regiao)+"</span><span>"+esc(n.data)+"</span></div>"+
-      "<h3>"+esc(n.titulo)+"</h3><p>"+esc(n.resumo)+"</p>"+
-      '<div class="meta"><span>Fonte: '+esc(n.fonte)+"</span></div>"+
-      '<div class="acoes"><a class="btn secundario" href="'+esc(linkSeguro(n.link))+'" target="_blank" rel="noopener">Ler na fonte</a>'+
-      '<button class="btn primario" data-pauta="'+esc(n.link)+'" aria-pressed="'+escolhida+'">'+
-      (escolhida?"✓ Na pauta":"Virar pauta")+"</button></div></div></article>";
-  }).join("");
-  document.querySelectorAll("[data-pauta]").forEach(btn=>{
+function cardHTML(n,edicao){
+  const escolhida=naPauta(n.link),f=fotoNoticia(n),oficial=/\(oficial\)/.test(n.fonte||"");
+  return '<article class="card'+(n.relevancia==="Alta"?" destaque":"")+'">'+
+    '<div class="foto"><img src="'+esc(f.img)+'" alt="'+esc(n.titulo)+'" loading="lazy" onerror="this.parentNode.style.display=\'none\'">'+
+    '<span class="credito">'+esc(f.credito)+"</span></div>"+
+    '<div class="corpo"><div class="meta"><span class="selo">'+esc(n.categoria)+"</span>"+
+    (n.relevancia==="Alta"?'<span class="selo alta">Destaque</span>':"")+
+    (oficial?'<span class="selo oficial">Fonte oficial</span>':"")+
+    (edicao?'<span class="selo">Edição '+esc(edicao)+"</span>":"")+
+    "<span>"+esc(n.regiao)+"</span><span>"+esc(n.data)+"</span></div>"+
+    "<h3>"+esc(n.titulo)+"</h3><p>"+esc(n.resumo)+"</p>"+
+    '<div class="meta"><span>Fonte: '+esc(n.fonte)+"</span></div>"+
+    '<div class="acoes"><a class="btn secundario" href="'+esc(linkSeguro(n.link))+'" target="_blank" rel="noopener">Ler na fonte</a>'+
+    '<button class="btn primario" data-pauta="'+esc(n.link)+'" aria-pressed="'+escolhida+'">'+
+    (escolhida?"✓ Na pauta":"Virar pauta")+"</button></div></div></article>";
+}
+function ligarPautas(escopo){
+  escopo.querySelectorAll("[data-pauta]").forEach(btn=>{
     btn.addEventListener("click",()=>{
-      const n=noticias.find(x=>x.link===btn.getAttribute("data-pauta"));
+      const link=btn.getAttribute("data-pauta");
+      const n=noticias.find(x=>x.link===link)||arquivoItens.find(x=>x.link===link);
       if(!n)return;
       pautas=naPauta(n.link)?pautas.filter(p=>p.link!==n.link)
                              :pautas.concat([{titulo:n.titulo,link:n.link,categoria:n.categoria}]);
-      salvarPautas();renderNoticias();
+      salvarPautas();renderNoticias();renderArquivo();
     });
   });
+}
+function filtrar(lista,categoria,termo){
+  return lista.filter(n=>
+    (categoria==="Todas"||n.categoria===categoria)&&
+    (!termo||(n.titulo+" "+n.resumo+" "+n.fonte+" "+n.regiao).toLowerCase().includes(termo)));
+}
+function renderNoticias(){
+  const termo=document.getElementById("busca").value.trim().toLowerCase();
+  const filtradas=filtrar(noticias,categoriaAtiva,termo);
+  document.getElementById("vazio").hidden=filtradas.length>0;
+  const grade=document.getElementById("noticias");
+  grade.innerHTML=filtradas.map(n=>cardHTML(n)).join("");
+  ligarPautas(grade);
+}
+function dataISO(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");}
+function edicaoBR(iso){const p=String(iso||"").split("-");return p.length===3?p[2]+"/"+p[1]+"/"+p[0]:iso;}
+function renderArquivo(){
+  const hoje=new Date();hoje.setHours(0,0,0,0);
+  const ontem=new Date(hoje);ontem.setDate(ontem.getDate()-1);
+  const semana=new Date(hoje);semana.setDate(semana.getDate()-6);
+  const noPeriodo=arquivoItens.filter(n=>{
+    if(arquivoPeriodo==="ontem")return n.edicao===dataISO(ontem);
+    if(arquivoPeriodo==="semana")return n.edicao>=dataISO(semana)&&n.edicao<=dataISO(hoje);
+    return true;
+  });
+  const termo=document.getElementById("arquivo-busca").value.trim().toLowerCase();
+  const filtradas=filtrar(noPeriodo,arquivoCategoria,termo);
+  document.getElementById("arquivo-vazio").hidden=filtradas.length>0;
+  const grade=document.getElementById("arquivo-grade");
+  grade.innerHTML=filtradas.slice(0,arquivoLimite).map(n=>cardHTML(n,edicaoBR(n.edicao))).join("");
+  ligarPautas(grade);
+  document.getElementById("arquivo-mais").hidden=filtradas.length<=arquivoLimite;
 }
 function renderDestinos(){
   document.getElementById("destinos-grade").innerHTML=DESTINOS.map(d=>
@@ -265,7 +318,21 @@ document.getElementById("filtros").addEventListener("click",e=>{
   renderNoticias();
 });
 document.getElementById("busca").addEventListener("input",renderNoticias);
-document.getElementById("limpar-pautas").addEventListener("click",()=>{pautas=[];salvarPautas();renderNoticias();});
+document.getElementById("arquivo-periodos").addEventListener("click",e=>{
+  const btn=e.target.closest("button[data-periodo]");if(!btn)return;
+  arquivoPeriodo=btn.getAttribute("data-periodo");arquivoLimite=24;
+  document.querySelectorAll("#arquivo-periodos button").forEach(b=>b.classList.toggle("ativo",b===btn));
+  renderArquivo();
+});
+document.getElementById("arquivo-filtros").addEventListener("click",e=>{
+  const btn=e.target.closest("button[data-cat]");if(!btn)return;
+  arquivoCategoria=btn.getAttribute("data-cat");arquivoLimite=24;
+  document.querySelectorAll("#arquivo-filtros button").forEach(b=>b.classList.toggle("ativo",b===btn));
+  renderArquivo();
+});
+document.getElementById("arquivo-busca").addEventListener("input",()=>{arquivoLimite=24;renderArquivo();});
+document.getElementById("arquivo-mais").addEventListener("click",()=>{arquivoLimite+=24;renderArquivo();});
+document.getElementById("limpar-pautas").addEventListener("click",()=>{pautas=[];salvarPautas();renderNoticias();renderArquivo();});
 document.getElementById("copiar-pautas").addEventListener("click",async()=>{
   const texto=pautas.map((p,i)=>(i+1)+". ["+p.categoria+"] "+p.titulo+"\n"+p.link).join("\n\n");
   try{
@@ -274,7 +341,14 @@ document.getElementById("copiar-pautas").addEventListener("click",async()=>{
     setTimeout(()=>{aviso.hidden=true;},3000);
   }catch(e){alert(texto||"Nenhuma pauta escolhida.");}
 });
-renderDestinos();renderPautas();
+renderDestinos();renderPautas();renderArquivo();
+fetch("arquivo.json",{cache:"no-store"})
+  .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
+  .then(dados=>{
+    arquivoItens=Array.isArray(dados.itens)?dados.itens.filter(n=>n&&n.link&&n.edicao):[];
+    renderArquivo();
+  })
+  .catch(()=>{arquivoItens=[];renderArquivo();});
 fetch("dados.json",{cache:"no-store"})
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
   .then(dados=>{

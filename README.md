@@ -7,6 +7,9 @@ natureza e qualidade de vida em Santa Catarina num lugar só.
   com filtros por categoria (Turismo, Eventos, Natureza, Qualidade de Vida),
   busca e botão **"Virar pauta"** para montar a lista de temas que viram
   matérias e posts (salva no aparelho, com botão de copiar).
+- **Edições anteriores** — arquivo dos últimos 30 dias do Hoje em SC, com
+  abas Ontem / Últimos 7 dias / Todo o arquivo, busca, filtros por
+  categoria, data da edição em cada card e "Virar pauta" também no arquivo.
 - **Destinos & roteiros** — Balneário Camboriú, Blumenau, Pomerode,
   Florianópolis, Serra Catarinense/Urubici, Penha, Bombinhas e Laguna,
   com fotos reais dos destinos.
@@ -27,8 +30,13 @@ repositório. Depois de publicada, o link da bio do Instagram
   `dados.json` (até 24 itens, com fonte, região, data e link originais).
 - Se nenhum feed responder, o `dados.json` anterior é mantido e o workflow
   falha visivelmente — nenhuma notícia é inventada.
-- O commit automático só acontece se o `dados.json` mudou. O workflow já
-  declara `permissions: contents: write` para o push funcionar.
+- Cada edição também é acumulada em `arquivo.json` (itens com a data da
+  edição, deduplicados por link — a edição mais recente de um link vence),
+  com **retenção de 30 dias e teto de 720 itens** (30 × 24), para o
+  arquivo não inchar o repositório. Se o `arquivo.json` não existir ou
+  estiver corrompido, ele recomeça do zero sem quebrar a edição do dia.
+- O commit automático só acontece se `dados.json`/`arquivo.json` mudaram.
+  O workflow já declara `permissions: contents: write` para o push funcionar.
 
 ## Como publicar (GitHub Pages)
 
@@ -45,6 +53,7 @@ Depois disso, atualizar o link da bio do Instagram para esse endereço
 
 - `index.html` — a página (HTML/CSS/JS puro, mobile-first, sem framework).
 - `dados.json` — notícias do dia geradas pelo robô.
+- `arquivo.json` — edições anteriores acumuladas pelo robô (30 dias).
 - `scraper.py` — coletor RSS das 4 categorias.
 - `assets/destinos/` — fotos reais dos destinos (Bombinhas e Laguna vêm do
   Wikimedia Commons, com crédito na página).

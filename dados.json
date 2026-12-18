@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "18/12/2026 às 10:06",
+    "atualizado_em": "18/12/2026 às 10:35",
     "top_tags": [
         {
             "tag": "#BalnearioCamboriu",
@@ -91,6 +91,18 @@
         },
         {
             "id": 4,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Avenida do Estado recebe pintura de sinalização nesta sexta-feira - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTUjZCcTJQeFZnQUEzQ1pTZ2pETVVUUS1PbnhpRHZ1eXZZeFlCRUZTSFhOY1hld0ozbXE1U2ZvRk9iXzhWckFoQXRoSHUwS3M?oc=5",
+            "imagem": "",
+            "data": "17/12/2026 às 21:41",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 5,
             "fonte": "ND Mais",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -102,7 +114,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 5,
+            "id": 6,
             "fonte": "CLICSC",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -111,18 +123,6 @@
             "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORS1WTXZBZi1rOWxlNGE0RkNlYUVEUzRZdzFHbUtEQWxVczhsMnBFXy1XOUhqajBVVVlCNDIzOGlnbk9BWTZ4eFd0YUpvUXByVGxZeTFsM3R0bEgtcmlCbURxcjBlS1BuRGQ0Q2dfaFdRbUxmeEtyR0NHcW9QRUoxN0c2THJBMjhwOUdHR2Z2Z0FFRnc?oc=5",
             "imagem": "",
             "data": "17/12/2026 às 20:13",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 6,
-            "fonte": "Prefeitura de Florianópolis (oficial)",
-            "regiao": "Grande Floripa",
-            "categoria": "Turismo",
-            "titulo": "Requerimento para substituição de veículo na frota de operadora de Transporte Turístico - Prefeitura de Florianópolis - Prefeitura de Florianópolis",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDhaWTRDVDVlY2ZTeWZKWHAzNk92bUJIVk5lZDNvN1dIeUs1andTMUFIU1BNNS1IU283dG9ZQktmQWN0aU9RZEFHWXphejdVSlgxYkdGdWhfRnBvR0U3bExjR1pKYWhDMVU2RVViVWYyM3hSeDd5M0g2MUYtRklia1RYcEY2Zw?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 18:32",
             "relevancia": "Alta"
         },
         {
@@ -175,6 +175,18 @@
         },
         {
             "id": 11,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "CASAN reforça estrutura de água e esgoto para Estação Verão em Santa Catarina - Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSjZUazVCV0d1OS01a2xmSkxfQWRMM0hrUHpPN1BHQ2NuSjFRU0lrdUp5eWkzVGxiT3lzSTV2bkJJeFVFdTQ5SzZ4VEZKR01TVHVnSG40RWRzYlgxbnA2VVdRNkVKWHJfSm8tTFF2NkI3UndXOVE2dzR0SlF0TE8xR1BoYzdqakNMRlZOeUxtQWk2Z1pjQWRVQlowMlZTU1JSaU42UEF0cEE?oc=5",
+            "imagem": "",
+            "data": "17/12/2026 às 15:46",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 12,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -186,7 +198,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 12,
+            "id": 13,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -198,7 +210,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 13,
+            "id": 14,
             "fonte": "Diário do Iguaçu",
             "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
@@ -207,18 +219,6 @@
             "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0ZZWGN5UzV0TGFhM2NQbTl1OHNDVjFyam02TDlZaXZTazNoYmlVUzhwUEhKMVcwTFJmeEVtd2M2WGNaU21sSnZ1dU9hX19Zb3BTMlN5NjNqQjhlTEc3M2c0QnRKSkNYY2NaZkY2OS1FU3AzSkZwWUhiNFN3R0dmdDRsNTVXRmE0SGV4ZEFPMnBBa285UGxGNnhzU3o2WFR4eEhXd254T21fY2VrbHhRZTNfMFh6N3RBZ2M2NFdwUTRMd1Vi?oc=5",
             "imagem": "",
             "data": "17/12/2026 às 11:34",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 14,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Viva o Natal BC: Desfile será realizado nesta quinta-feira, na Avenida Atlântica - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xX2FIbTRKVTVVRDlnWGR6b0pMYkpGVndHbTBCbU1MdGJnb3FDSGltSXVvTGJxWE1CM2ZucXQ2ek5VY19DQXNBUUhKcDBqMFE?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 09:00",
             "relevancia": "Alta"
         },
         {
@@ -283,6 +283,18 @@
         },
         {
             "id": 20,
+            "fonte": "Visor Notícias",
+            "regiao": "Grande Floripa",
+            "categoria": "Qualidade de Vida",
+            "titulo": "Florianópolis passa a usar saneadora que peneira areia da orla à noite",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YQjFSQW9IQzBlTTJ4WkZyMXNtalFRbFJIUy1mZGJpeUV4T25FQjBWVThRdnRrVC1hWGJ5NzFFNU84a0tiYnAxenJtdUpmenVoUVQ0N2N4bnBTZXlFci1SeHA4ekZocmFvMUJKbURvMEZBT3hY?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 10:25",
+            "relevancia": "Média"
+        },
+        {
+            "id": 21,
             "fonte": "Santa Catarina em Pauta",
             "regiao": "Grande Floripa",
             "categoria": "Qualidade de Vida",
@@ -294,7 +306,7 @@
             "relevancia": "Média"
         },
         {
-            "id": 21,
+            "id": 22,
             "fonte": "Super Rádio Tupi",
             "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
@@ -306,7 +318,7 @@
             "relevancia": "Média"
         },
         {
-            "id": 22,
+            "id": 23,
             "fonte": "Camboriú News",
             "regiao": "Litoral Norte",
             "categoria": "Qualidade de Vida",
@@ -318,7 +330,7 @@
             "relevancia": "Média"
         },
         {
-            "id": 23,
+            "id": 24,
             "fonte": "Imagem da Ilha",
             "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
@@ -327,18 +339,6 @@
             "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWWs0ZS1ReDBDSy1oSUNDQ3pudUlSVVducTdfekZDMGZ3dThQWGxqaU9NTXFvcDhVY2ZSQ0dEV2lhSzVjU2NUeVFaQkFnbWpNdWxVR1FEM2RZdjBJWjFSejFKZllmcTVHemFvOTlrV2szMnlocG92YTZMOHIwbHlJNjgtdWQyZ2lMSlNkVUJoczNyMGM?oc=5",
             "imagem": "",
             "data": "17/12/2026 às 13:18",
-            "relevancia": "Média"
-        },
-        {
-            "id": 24,
-            "fonte": "Santa Catarina em Pauta",
-            "regiao": "Serra Catarinense",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Lages conclui implantação do e-SUS APS em 100% das Unidades Básicas de Saúde",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEVVaTlXR1RGWmxoZDBxc1BrUFZhX1pTdHljVlJwd2xOSkZ2OWdQWkdOSXdodVFyNUQxbUROWUpXVGpCYlZaYnhFSngyeWlWOXEyOFdDR09uVFVpdHcyeG9YWkU5a3NNLWpjZloyUTBFbUtKOWRJcnc1bThVOWRhSl9fdlJycS1mZU5ETGlTbVJzc2JtdVg1SGJpQnJfUW90VjR1a25KRmkwOUlQNFFOMDBPNThwS1Z4LVJpbmhscnpuOEZjalE?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 10:08",
             "relevancia": "Média"
         }
     ]
