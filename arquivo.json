@@ -1,10 +1,23 @@
 {
-    "atualizado_em": "18/12/2026 às 10:35",
+    "atualizado_em": "18/12/2026 às 12:30",
     "retencao_dias": 30,
-    "total": 42,
+    "total": 44,
     "itens": [
         {
             "id": 1,
+            "fonte": "ND Mais",
+            "regiao": "Vale Europeu",
+            "categoria": "Eventos",
+            "titulo": "Oktoberfest de Blumenau fecha as contas, arrecada R$ 42 milhões, fica no azul e revela onde vai gastar os R$ 12 milhões que 'sobraram'",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTnVOZFJFY1NXUmZUSnM2M2p1QnJiWmdUbFJTYXIwZ2djanVhR2NKWjhsb2NqdEtFU09yYjNBMjlLYWNiWkVVSWJGUS1rSHp3WTVNeDQ5c2xhZXJfSk12Q28yd3psN2p1NUx2b3ktcm01NjI3UjUzYmt3cG8zc3ZydjNwbVB5YWN3djZMMjE2dnMtc1ZnZmxleG5QbFU1QTdMQXl3VHNvWm93bjI0Z24xTmZwZE81MzZnX3ljVjl3eFBYVEgta3NPQlh6djQ3RDQ2TVM4SU5RUVNGTWpZWDJkZ3VMM3YyelpydW9SQm43VG4?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 10:50",
+            "relevancia": "Alta",
+            "edicao": "2026-12-18"
+        },
+        {
+            "id": 2,
             "fonte": "NSC Total",
             "regiao": "Vale Europeu",
             "categoria": "Eventos",
@@ -17,7 +30,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 2,
+            "id": 3,
             "fonte": "Santa Catarina em Pauta",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -30,7 +43,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 3,
+            "id": 4,
             "fonte": "Mercado e Eventos",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -43,7 +56,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 4,
+            "id": 5,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -56,7 +69,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 5,
+            "id": 6,
             "fonte": "ND Mais",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -69,7 +82,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 6,
+            "id": 7,
             "fonte": "CLICSC",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -82,7 +95,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 7,
+            "id": 8,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -95,7 +108,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 8,
+            "id": 9,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Serra Catarinense",
             "categoria": "Natureza",
@@ -108,7 +121,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 9,
+            "id": 10,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -121,7 +134,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 10,
+            "id": 11,
             "fonte": "OCP News",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -134,7 +147,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 11,
+            "id": 12,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -147,7 +160,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 12,
+            "id": 13,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -156,19 +169,6 @@
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00RXhLVUdOVmpyeUJHdy1lR2RjUy1JUjI1Y0dud2lLME5SMG82d2p2QU1QOTBmTWNhVVVWTHRBMHowLXRlN2NzZmYxaGFiSGM?oc=5",
             "imagem": "",
             "data": "17/12/2026 às 15:00",
-            "relevancia": "Alta",
-            "edicao": "2026-12-18"
-        },
-        {
-            "id": 13,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Espetáculo de fogos no Réveillon de Balneário Camboriú terá nove balsas e 15 minutos de duração - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pT2hYeWJ1ZEs1a2pCaXVSOW5reFl1d093YmFVVEdfV0cyTTg2M2NSd2o3cEU2bTdiM2dYWkJnTUFkMTBTWXN0eWxWeGUwTW8?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 14:30",
             "relevancia": "Alta",
             "edicao": "2026-12-18"
         },
@@ -200,19 +200,6 @@
         },
         {
             "id": 16,
-            "fonte": "Deolhonailha",
-            "regiao": "Grande Floripa",
-            "categoria": "Natureza",
-            "titulo": "Sapiens Parque completa 24 anos em Florianópolis e inaugura auditório do InPETU Hub",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGowQVJrWmd1eW5LZ1RnRU1tdnFIdWxYdDctaG9sZGI5SzhRM1dkN21yMmdCbzZHV01ReS1jVHZ6OGFEQV9MLXJSaTluWEhIX2VkcHB5NW53TEstWHQwNTQyNGl1SThKWVVsa2JneTZJTGR5a3BVak12V1lEQW5VMXFEM0E1OUVVaEEyNEgzYmliZmJfWkpoSHBHMUM5a25pS2g2aXUwOUM3NGhZNnkzV1hRMDZRbFhXaTUwVFhHSQ?oc=5",
-            "imagem": "",
-            "data": "16/12/2026 às 12:03",
-            "relevancia": "Alta",
-            "edicao": "2026-12-18"
-        },
-        {
-            "id": 17,
             "fonte": "Santa Catarina",
             "regiao": "Estadual",
             "categoria": "Natureza",
@@ -225,7 +212,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 18,
+            "id": 17,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Serra Catarinense",
             "categoria": "Natureza",
@@ -238,7 +225,7 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 19,
+            "id": 18,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Natureza",
@@ -247,6 +234,19 @@
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02eU9QS1Jxc2E5RzZDS1B5Q2NscDVXRUZxVVJUcDRMVkd6RUtfeFZyaFJCNW01QjduNnJVQ3FjSTFXUmZDbkI0YURPVFRveTA?oc=5",
             "imagem": "",
             "data": "10/12/2026 às 14:23",
+            "relevancia": "Alta",
+            "edicao": "2026-12-18"
+        },
+        {
+            "id": 19,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Natureza",
+            "titulo": "Batalhão de Bombeiros Militar de BC orienta sobre os cuidados na praia para curtir o verão com segurança - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXWS1RLUVJV3NjSHNtLVhXWThrVmtjU2Z3UDFERUxkbzVyX1hVYm1NclFoOVdDV1F3SXN6ZDF3RVFLZkh2UkFWTTZWLXlXNmM?oc=5",
+            "imagem": "",
+            "data": "09/12/2026 às 17:48",
             "relevancia": "Alta",
             "edicao": "2026-12-18"
         },
@@ -313,6 +313,32 @@
             "imagem": "",
             "data": "17/12/2026 às 13:18",
             "relevancia": "Média",
+            "edicao": "2026-12-18"
+        },
+        {
+            "id": 13,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Espetáculo de fogos no Réveillon de Balneário Camboriú terá nove balsas e 15 minutos de duração - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pT2hYeWJ1ZEs1a2pCaXVSOW5reFl1d093YmFVVEdfV0cyTTg2M2NSd2o3cEU2bTdiM2dYWkJnTUFkMTBTWXN0eWxWeGUwTW8?oc=5",
+            "imagem": "",
+            "data": "17/12/2026 às 14:30",
+            "relevancia": "Alta",
+            "edicao": "2026-12-18"
+        },
+        {
+            "id": 16,
+            "fonte": "Deolhonailha",
+            "regiao": "Grande Floripa",
+            "categoria": "Natureza",
+            "titulo": "Sapiens Parque completa 24 anos em Florianópolis e inaugura auditório do InPETU Hub",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGowQVJrWmd1eW5LZ1RnRU1tdnFIdWxYdDctaG9sZGI5SzhRM1dkN21yMmdCbzZHV01ReS1jVHZ6OGFEQV9MLXJSaTluWEhIX2VkcHB5NW53TEstWHQwNTQyNGl1SThKWVVsa2JneTZJTGR5a3BVak12V1lEQW5VMXFEM0E1OUVVaEEyNEgzYmliZmJfWkpoSHBHMUM5a25pS2g2aXUwOUM3NGhZNnkzV1hRMDZRbFhXaTUwVFhHSQ?oc=5",
+            "imagem": "",
+            "data": "16/12/2026 às 12:03",
+            "relevancia": "Alta",
             "edicao": "2026-12-18"
         },
         {
