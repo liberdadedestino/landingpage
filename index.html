@@ -114,6 +114,14 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 .video-card strong{display:block;padding:.6rem .8rem .1rem}
 .video-card small{display:block;padding:0 .8rem .7rem;color:var(--muted)}
 .video-card .play{position:absolute;top:34%;left:50%;transform:translate(-50%,-50%);background:rgba(200,16,46,.92);color:#fff;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1rem}
+.divisor-insta{overflow:hidden;background:#111;padding:.7rem 0;margin:2.2rem calc(50% - 50vw)}
+.divisor-insta .trilho{display:flex;gap:.7rem;width:max-content;animation:desliza 55s linear infinite}
+.divisor-insta:hover .trilho{animation-play-state:paused}
+.divisor-insta img{height:150px;width:190px;object-fit:cover;border-radius:12px;display:block}
+.divisor-insta p{color:#fff;text-align:center;margin:.6rem 0 0;font-weight:700}
+.divisor-insta p a{color:#ffb3c0}
+@keyframes desliza{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.divisor-insta .trilho{animation:none}}
 @media(max-width:820px){.clima-wrap{grid-template-columns:1fr}}
 @media(max-width:760px){.faixa{grid-template-columns:repeat(2,1fr)}.faixa img{height:110px}nav a{margin-left:.7rem;font-size:.88rem}.hero .conteudo{padding:2.8rem 1rem 2.4rem}}
 </style>
@@ -123,7 +131,7 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 <div class="topbar"><div class="topo">
   <div class="logo" style="display:flex;align-items:center;gap:.55rem"><img src="logo-guia-sc.png" alt="Logo Guia SC Turismo" style="height:46px;width:auto"><div>Guia <span>SC</span> Turismo<small>Conectando pessoas a destinos</small></div></div>
   <nav>
-    <a href="#alertas">⚠️ Alertas</a><a href="#hoje">Hoje em SC</a><a href="#video">Vídeo</a><a href="#destinos">Destinos</a><a href="#parcerias">Parcerias</a>
+    <a href="#alertas">⚠️ Alertas</a><a href="#hoje">Hoje em SC</a><a href="#video">Vídeo</a><a href="#parcerias">Parcerias</a>
     <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">Instagram</a>
   </nav>
 </div></div>
@@ -166,7 +174,8 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 
 
 
-  <section id="video">
+  <div class="divisor-insta" aria-label="Fotos de Santa Catarina do Instagram @guiascturismo"><div class="trilho"><a href="https://www.instagram.com/p/DhFwBmajEGY/" target="_blank" rel="noopener"><img src="insta/foto-01.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/De8PDV1Rwyh/" target="_blank" rel="noopener"><img src="insta/foto-14.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/Df-4ErbRICK/" target="_blank" rel="noopener"><img src="insta/foto-05.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/De8Pm-rRppv/" target="_blank" rel="noopener"><img src="insta/foto-13.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/Dfmpoa2Fpva/" target="_blank" rel="noopener"><img src="insta/foto-07.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfGZR-Sx7Uw/" target="_blank" rel="noopener"><img src="insta/foto-10.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfF40JGxhQ5/" target="_blank" rel="noopener"><img src="insta/foto-12.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfHYSKSRHg3/" target="_blank" rel="noopener"><img src="insta/foto-09.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DgTgscBFjSj/" target="_blank" rel="noopener"><img src="insta/foto-04.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/Dfr7KrKllkn/" target="_blank" rel="noopener"><img src="insta/foto-06.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfSxRrWlv16/" target="_blank" rel="noopener"><img src="insta/foto-08.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfGHTEOlosc/" target="_blank" rel="noopener"><img src="insta/foto-11.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DhDICaZjyci/" target="_blank" rel="noopener"><img src="insta/foto-02.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DhBqTE1E1WI/" target="_blank" rel="noopener"><img src="insta/foto-03.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DhFwBmajEGY/" target="_blank" rel="noopener"><img src="insta/foto-01.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/De8PDV1Rwyh/" target="_blank" rel="noopener"><img src="insta/foto-14.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/Df-4ErbRICK/" target="_blank" rel="noopener"><img src="insta/foto-05.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/De8Pm-rRppv/" target="_blank" rel="noopener"><img src="insta/foto-13.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/Dfmpoa2Fpva/" target="_blank" rel="noopener"><img src="insta/foto-07.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfGZR-Sx7Uw/" target="_blank" rel="noopener"><img src="insta/foto-10.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfF40JGxhQ5/" target="_blank" rel="noopener"><img src="insta/foto-12.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfHYSKSRHg3/" target="_blank" rel="noopener"><img src="insta/foto-09.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DgTgscBFjSj/" target="_blank" rel="noopener"><img src="insta/foto-04.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/Dfr7KrKllkn/" target="_blank" rel="noopener"><img src="insta/foto-06.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfSxRrWlv16/" target="_blank" rel="noopener"><img src="insta/foto-08.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DfGHTEOlosc/" target="_blank" rel="noopener"><img src="insta/foto-11.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DhDICaZjyci/" target="_blank" rel="noopener"><img src="insta/foto-02.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a><a href="https://www.instagram.com/p/DhBqTE1E1WI/" target="_blank" rel="noopener"><img src="insta/foto-03.jpg" alt="Santa Catarina no Instagram @guiascturismo" loading="lazy"></a></div><p>📸 Santa Catarina no Instagram · <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">@guiascturismo</a> · use <a href="https://www.instagram.com/explore/tags/guiascturismo/" target="_blank" rel="noopener">#guiascturismo</a></p></div>
+<section id="video">
     <h2>SC em vídeo</h2>
     <p class="sub" style="max-width:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">Descubra SC, do canal oficial do Governo de Santa Catarina no YouTube: destinos que você precisa conhecer, muito além da praia.</p>
     <div class="video-wrap">
@@ -177,12 +186,6 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
     <p class="sub" style="max-width:none">Os 4 mais assistidos do canal <a href="https://www.youtube.com/@GuiaSCTurismo" target="_blank" rel="noopener">@GuiaSCTurismo</a> — inscreva-se para acompanhar os próximos roteiros.</p>
     <div class="video-grade"><a class="video-card" href="https://www.youtube.com/watch?v=rGjPsyfPOmc" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/rGjPsyfPOmc/hqdefault.jpg" alt="Rota das Cachoeiras · Corupá" loading="lazy"><span class="play">▶</span><strong>Rota das Cachoeiras · Corupá</strong><small>12 mil visualizações</small></a><a class="video-card" href="https://www.youtube.com/watch?v=_nyLjRq27HE" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/_nyLjRq27HE/hqdefault.jpg" alt="Rio do Sul" loading="lazy"><span class="play">▶</span><strong>Rio do Sul</strong><small>7,8 mil visualizações</small></a><a class="video-card" href="https://www.youtube.com/watch?v=h90VwHwACAo" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/h90VwHwACAo/hqdefault.jpg" alt="Hotel Vale das Pedras · Jaraguá do Sul" loading="lazy"><span class="play">▶</span><strong>Hotel Vale das Pedras · Jaraguá do Sul</strong><small>6,9 mil visualizações</small></a><a class="video-card" href="https://www.youtube.com/watch?v=q-89yKhR63w" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/q-89yKhR63w/hqdefault.jpg" alt="Serra do Corvo Branco" loading="lazy"><span class="play">▶</span><strong>Serra do Corvo Branco</strong><small>6,5 mil visualizações</small></a></div>
   
-  </section>
-
-  <section id="destinos">
-    <h2>Destinos &amp; roteiros</h2>
-    <p class="sub">Praias, serra, Vale Europeu e Oeste — o essencial de cada destino para montar seu roteiro.</p>
-    <div class="grade" id="destinos-grade"></div>
   </section>
 
   <section id="newsletter" class="newsletter-box">
@@ -237,16 +240,16 @@ const DESTINOS=[
  {nome:"Balneário Camboriú",regiao:"Litoral Norte",img:W+"Panor%C3%A2mica%20de%20Balne%C3%A1rio%20Cambori%C3%BA.jpg?width=960",credito:"Foto: Jessi.PJ, via Wikimedia Commons",texto:"Praia Central, FG Big Wheel e o Píer Oporto com a roda-gigante It! Wheel. Roteiro de 1 dia: orla de manhã, roda-gigante no fim da tarde."},
  {nome:"Florianópolis",regiao:"Grande Floripa",img:W+"Ponte%20Herc%C3%ADlio%20Luz%20-%20Florian%C3%B3polis.jpg?width=960",credito:"Foto: João Thiago da Silva, via Wikimedia Commons",texto:"Ponte Hercílio Luz, Lagoa da Conceição, Santo Antônio de Lisboa e dezenas de praias. Floripa em 24 horas sem cair em cilada."},
  {nome:"Blumenau",regiao:"Vale Europeu",img:W+"Parque%20Vila%20Germ%C3%A2nica.jpg?width=960",credito:"Foto: proggy, CC BY-SA 2.0, via Wikimedia Commons",texto:"Vila Germânica, Rua XV de Novembro e cervejarias artesanais. Terra da Oktoberfest e da Sommerfest, a festa de verão."},
- {nome:"Pomerode",regiao:"Vale Europeu",img:W+"Portal%20de%20Pomerode%20-SC%20-%20Brasil%20%286600683997%29.jpg?width=960",credito:"Foto: via Wikimedia Commons (Portal de Pomerode)",texto:"A cidade mais alemã do Brasil: Portal Sul, Rota do Enxaimel e a Osterfest na Páscoa. Combine com Blumenau no mesmo fim de semana."},
- {nome:"Praia do Rosa · Garopaba",regiao:"Sul do Estado",img:W+"Praia_do_Rosa.jpg?width=960",credito:"Foto: via Wikimedia Commons (amanhecer na Praia do Rosa)",texto:"Baía em formato de meia-lua, surfe, trilhas e baleias-francas no inverno. Um dos litorais mais bonitos do Sul do Brasil."},
+ {nome:"Pomerode",regiao:"Vale Europeu",img:W+"Portal%20de%20Pomerode%20-SC%20-%20Brasil%20%286600683997%29.jpg?width=960",credito:"Foto: Marinelson Almeida, CC BY 2.0, via Wikimedia Commons",texto:"A cidade mais alemã do Brasil: Portal Sul, Rota do Enxaimel e a Osterfest na Páscoa. Combine com Blumenau no mesmo fim de semana."},
+ {nome:"Praia do Rosa · Garopaba",regiao:"Sul do Estado",img:W+"Praia_do_Rosa.jpg?width=960",credito:"Foto: Rafael Simões de Castro, CC BY-SA 3.0, via Wikimedia Commons",texto:"Baía em formato de meia-lua, surfe, trilhas e baleias-francas no inverno. Um dos litorais mais bonitos do Sul do Brasil."},
  {nome:"Itapema",regiao:"Litoral Norte",img:W+"Itapema.jpg?width=960",credito:"Foto: Gonzalo Rivero, via Wikimedia Commons",texto:"Meia Praia, Píer Oporto e a roda-gigante It! Wheel de 60 metros. Base perfeita entre BC e Porto Belo."},
  {nome:"Penha · Beto Carrero",regiao:"Litoral Norte",img:W+"Castelo%20das%20Na%C3%A7%C3%B5es%20no%20Beto%20Carrero%20World%2C%20Penha%20SC.JPG?width=960",credito:"Foto: HVL, via Wikimedia Commons",texto:"Muito além do Beto Carrero World: Praia do Quilombo, Praia Vermelha e mirantes. Penha em 1 dia com ou sem parque."},
- {nome:"Bombinhas",regiao:"Litoral Norte",img:W+"Praia_de_Bombas_SC.JPG?width=960",credito:"Foto: Wikimedia Commons (Praia de Bombas)",texto:"39 praias, águas transparentes e a Lagoinha dos peixinhos. Atenção à Taxa de Preservação Ambiental na alta temporada."},
- {nome:"Urubici · Serra do Corvo Branco",regiao:"Serra Catarinense",img:W+"MORRO%20DA%20IGREJA%2C%20NA%20SERRA%20DO%20CORVO%20BRANCO%20EM%20URUBICI-SC%2C%20BRAZIL%2001.jpg?width=960",credito:"Foto: via Wikimedia Commons (Morro da Igreja)",texto:"Serra do Corvo Branco pavimentada, Morro da Igreja, cascatas e o friozinho da serra — no verão, natureza e céu aberto."},
- {nome:"Serra do Rio do Rastro",regiao:"Serra Catarinense",img:W+"Curvas%20da%20Serra%20do%20Rio%20do%20Rastro.jpg?width=960",credito:"Foto: via Wikimedia Commons (curvas da SC-438)",texto:"Uma das estradas mais espetaculares do mundo: 284 curvas entre Lauro Müller e Bom Jardim da Serra, com mirante no topo."},
- {nome:"São Joaquim",regiao:"Serra Catarinense",img:W+"S%C3%A3o%20Joaquim%20SC%20Brasil%20-%20Vista%20do%20Centro%20-%20panoramio%20%282%29.jpg?width=960",credito:"Foto: via Wikimedia Commons (centro de São Joaquim)",texto:"Capital nacional da maçã, vinhos de altitude e a chance de ver neve no inverno. Base da Vindima catarinense."},
+ {nome:"Bombinhas",regiao:"Litoral Norte",img:W+"Praia_de_Bombas_SC.JPG?width=960",credito:"Foto: Antoniomiguelm, CC BY-SA 4.0, via Wikimedia Commons",texto:"39 praias, águas transparentes e a Lagoinha dos peixinhos. Atenção à Taxa de Preservação Ambiental na alta temporada."},
+ {nome:"Urubici · Serra do Corvo Branco",regiao:"Serra Catarinense",img:W+"MORRO%20DA%20IGREJA%2C%20NA%20SERRA%20DO%20CORVO%20BRANCO%20EM%20URUBICI-SC%2C%20BRAZIL%2001.jpg?width=960",credito:"Foto: Edi Galvani Uliano, CC BY-SA 4.0, via Wikimedia Commons",texto:"Serra do Corvo Branco pavimentada, Morro da Igreja, cascatas e o friozinho da serra — no verão, natureza e céu aberto."},
+ {nome:"Serra do Rio do Rastro",regiao:"Serra Catarinense",img:W+"Curvas%20da%20Serra%20do%20Rio%20do%20Rastro.jpg?width=960",credito:"Foto: Zelobio, CC BY-SA 4.0, via Wikimedia Commons",texto:"Uma das estradas mais espetaculares do mundo: 284 curvas entre Lauro Müller e Bom Jardim da Serra, com mirante no topo."},
+ {nome:"São Joaquim",regiao:"Serra Catarinense",img:W+"S%C3%A3o%20Joaquim%20SC%20Brasil%20-%20Vista%20do%20Centro%20-%20panoramio%20%282%29.jpg?width=960",credito:"Foto: Josue Marinho, CC BY 3.0, via Wikimedia Commons",texto:"Capital nacional da maçã, vinhos de altitude e a chance de ver neve no inverno. Base da Vindima catarinense."},
  {nome:"Laguna",regiao:"Sul do Estado",img:W+"Santa_Marta_Lighthouse_in_Laguna_-_SanTa_Catarina_-_Brazil.jpg?width=960",credito:"Foto: Joel Colman, CC BY-SA 3.0, via Wikimedia Commons",texto:"Centro histórico de Anita Garibaldi, botos pescadores e o Farol de Santa Marta, um dos maiores das Américas."},
- {nome:"Joinville",regiao:"Norte do Estado",img:W+"01%20JoinvilleCentro.jpg?width=960",credito:"Foto: via Wikimedia Commons (centro de Joinville)",texto:"Cidade das Flores e da Dança: Festival de Dança, Escola Bolshoi, museus e a Baía da Babitonga."},
+ {nome:"Joinville",regiao:"Norte do Estado",img:W+"01%20JoinvilleCentro.jpg?width=960",credito:"Foto: Unmoralisch, CC BY-SA 3.0, via Wikimedia Commons",texto:"Cidade das Flores e da Dança: Festival de Dança, Escola Bolshoi, museus e a Baía da Babitonga."},
  {nome:"Chapecó · Oeste",regiao:"Oeste Catarinense",img:W+"Noite%20em%20Chapec%C3%B3.jpg?width=960",credito:"Foto: Eloi Santos de Farias, via Wikimedia Commons",texto:"Capital do Oeste: gastronomia, eventos, termas da região e a porta de entrada para Itá e o turismo do interior."}
 ];
 // Foto temática real quando o feed não traz imagem (crédito exibido no card).
@@ -276,7 +279,7 @@ function fotoNoticia(n){
   let i=hashTexto(n.titulo||n.link||"")%Math.max(ordem.length,1);
   for(let k=0;k<ordem.length;k++){const d=DESTINOS[ordem[(i+k)%ordem.length]];
     if(d&&!FOTOS_USADAS.has(d.img)){FOTOS_USADAS.add(d.img);
-      return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · Wikimedia Commons"};}}
+      return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · "+d.credito};}}
   for(let k=0;k<FOTOS_EXTRA.length;k++){const d=FOTOS_EXTRA[(i+k)%FOTOS_EXTRA.length];
     if(!FOTOS_USADAS.has(d.img)){FOTOS_USADAS.add(d.img);
       return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · "+d.credito};}}
@@ -427,7 +430,7 @@ async function buscarCidade(){
 }
 document.getElementById("cidade-btn").addEventListener("click",buscarCidade);
 document.getElementById("cidade-input").addEventListener("keydown",e=>{if(e.key==="Enter")buscarCidade();});
-renderDestinos();carregarClima();
+carregarClima();
 fetch("dados.json",{cache:"no-store"})
   .then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
   .then(dados=>{
