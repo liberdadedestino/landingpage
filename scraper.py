@@ -198,6 +198,38 @@ def detectar_regiao(texto):
     return "Estadual"
 
 
+# Fontes/colunistas bloqueados (decisão do Luiz, 19/12/2026): nunca entram.
+FONTES_BLOQUEADAS = ["pancho"]
+# Conteúdo fora de turismo/eventos/natureza: nunca entra, mesmo se o título
+# tiver palavra da categoria (ex.: coluna-resumo com creche e casa destruída).
+PALAVRAS_FORA_DE_TURISMO = [
+    "creche", "creches", "casa destruída", "casa destruida", "destruída", "destruida",
+    "política", "politica", "eleição", "eleicao", "vereador", "vereadores",
+    "deputado", "deputados", "senador", "senadores", "câmara de vereadores",
+    "protesto", "protestam", "greve", "plano de saúde", "saúde mental",
+    "hospital", "orçamento", "orcamento", "tce", "polícia civil", "policia civil",
+    "prende", "presos", "suspeito", "suspeitos", "operação policial",
+    "morre", "morte", "acidente", "preso", "crime", "homicídio", "homicidio",
+    "assassinato", "campeonato", "escolinha", "escolinhas", "recesso",
+    "defesa civil", "concurso público", "guarda municipal", "licitação",
+    "edital de chamamento", "restrição de trânsito", "interdição",
+    "combate policial", "o que você precisa saber",
+]
+
+
+def fonte_bloqueada(fonte, link=""):
+    texto = f"{fonte} {link}".lower()
+    return any(b in texto for b in FONTES_BLOQUEADAS)
+
+
+def fora_de_turismo(titulo_baixo, fonte="", link=""):
+    if fonte_bloqueada(fonte, link):
+        return True
+    if titulo_baixo.count(";") >= 2:  # coluna-resumo de assuntos misturados
+        return True
+    return contem_palavra(titulo_baixo, PALAVRAS_FORA_DE_TURISMO)
+
+
 def detectar_categoria(titulo_baixo):
     for categoria, palavras in DETECTAR_CATEGORIA:
         if contem_palavra(titulo_baixo, palavras):
@@ -251,10 +283,7 @@ def coletar():
                 continue
             if not contem_palavra(titulo_baixo, PALAVRAS_TITULO[categoria]):
                 continue
-            if contem_palavra(titulo_baixo, ["morre", "morte", "acidente", "preso", "crime", "homicídio", "homicidio", "assassinato",
-                 "campeonato", "escolinha", "escolinhas", "recesso", "defesa civil", "concurso público",
-                 "guarda municipal", "licitação", "edital de chamamento",
-                 "restrição de trânsito", "interdição", "combate policial"]):
+            if fora_de_turismo(titulo_baixo, fonte, link):
                 continue
             palavras_titulo = set(re.findall(r"[a-zà-ÿ]{4,}", titulo_baixo))
             if any(len(palavras_titulo & outro) / max(1, min(len(palavras_titulo), len(outro))) > 0.8

@@ -1,21 +1,8 @@
 {
     "atualizado_em": "19/12/2026 às 07:56",
     "retencao_dias": 30,
-    "total": 62,
+    "total": 57,
     "itens": [
-        {
-            "id": 1,
-            "fonte": "Pancho",
-            "regiao": "Estadual",
-            "categoria": "Eventos",
-            "titulo": "Lucro da Oktoberfest; creches descontentes; casa destruída: o que você precisa saber neste \"finde\"",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU1aaEUtTjlfeDI0RDllQUhBOWFnWGlJa2J0Vml1cFpPYS1SZ3dRaUtYcW95VFhfN3FjVjhFTVYxMnBfV0pTQW5JRjAtM3EwSDI3VzBjNVVac1lNY2c5dTlwUlpUUjY1NnB0UFU4VkZXaUUzUFAxbklhQ2IzeU9jbmpiTmlYdl9Ra0N0Yy10NzROZ3BMWnhmV2lLWWRxTERGemFwdXg2NGZnd2hyUkNrTjNfWjlwaGs?oc=5",
-            "imagem": "",
-            "data": "19/12/2026 às 06:32",
-            "relevancia": "Alta",
-            "edicao": "2026-12-19"
-        },
         {
             "id": 2,
             "fonte": "Informe Blumenau",
@@ -26,19 +13,6 @@
             "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMkZnVEVhMm41bHBEWWpWMG5qQVpHdGlEajM5MHhmR0NIeTlacWxnbTg3a0JkWkN6VVlxZkVjaHc0QXBOZldtRDZvMXNjakwydE9CaWZtMzFrUFNGVU9ka1Blc1o4ZDFlcjF4aWJYU0tRTGtCbDZ5VUVaVDNtTmdGZEJoSjJDY0dfcFFGVEl1WnExT0NzcWFoakhXRm84QQ?oc=5",
             "imagem": "",
             "data": "18/12/2026 às 22:54",
-            "relevancia": "Alta",
-            "edicao": "2026-12-19"
-        },
-        {
-            "id": 3,
-            "fonte": "Santa Catarina",
-            "regiao": "Estadual",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Estado inaugura ampliação da ala de Saúde Mental do Complexo Hospitalar Santa Luzia, em Ponte Serrada",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaFBudGJkR0EtZGFXdmdZNTNqXzdIOHp2M3ZwSm1VYkJQVmYwSXpRUnRFWHRwY2NmaEJjTnZZbFZiRU1aLXNkUHp6a3k2V2RPREktSTFMelk1MTNhNEg3QzZZRTU0SlZyVk9LMzZveTc5THgtNmRfbWFISXVtVWg4M1l1VHBTb1haa1Z1cUlQUDBzZ19UZFpHS1hLVXBUZnJIbUVPaUdBVnBZbnRqdlJLYnpjbzF6ZjFJa1MzbGlMTXJrYTF4blFJ?oc=5",
-            "imagem": "",
-            "data": "18/12/2026 às 20:07",
             "relevancia": "Alta",
             "edicao": "2026-12-19"
         },
@@ -225,19 +199,6 @@
             "edicao": "2026-12-19"
         },
         {
-            "id": 18,
-            "fonte": "Governo de SC / Setur (oficial)",
-            "regiao": "Estadual",
-            "categoria": "Natureza",
-            "titulo": "Polícia Civil de SC mobiliza 160 policiais no Norte da Ilha, prende três suspeitos e apreende mais de 835 munições - Santa Catarina",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSzBYU3AyQXRmeTZCY25MSHFBZjNpOXpUN0hLQjdXTzJUdm1MYmM5d0w4Mk9mb0N2NzZ1cndacF9MV3NHa3RUTDJxdDVNSkJQOTZwSm1oR3dxM3ZvUFJmOTRmYVdkWlNNa0JlOFdMRWh2V0NlX0o0MUVyZEpQamVncDJFdUtFT09QMXpXeEdPbnVUZjRYZXJOZkd4SEc1MjFCMjdmUm1ERGs1d25YSTBCWG9XUW0zd05ST0dseVd2bzAzWnpjSkplaHZUQno2d2cxX21HSzFma0g?oc=5",
-            "imagem": "",
-            "data": "16/12/2026 às 13:37",
-            "relevancia": "Alta",
-            "edicao": "2026-12-19"
-        },
-        {
             "id": 19,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Estadual",
@@ -277,19 +238,6 @@
             "edicao": "2026-12-19"
         },
         {
-            "id": 22,
-            "fonte": "Santa Catarina em Pauta",
-            "regiao": "Serra Catarinense",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Relatório do TCE revela que Lages deixou de executar R$ 39 milhões do orçamento autorizado para a saúde em 2025",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWFNscjd4R0EwWFVMbEViMDBSNTUyWS1FajBDMmdqaEpMb2FCcmlWYllIZHBGaHFHUGNHX0F1bXVIVzZva1lZVm13NzY3MWdJekNqQlZnNlZKdm9vMXNrSVZYeW1IWW9IWVNyVVJNUmxvdEppcnNwazZFZ3JYTmU4N0c0X18tWWxvTUpKOTRkRUNaZ2FZTWRjQ2xlaFZyNGxnNl9BOWRSS1NvYUwyTnNMc1VsNENiaG1uUjNrSzdsMnF6VTIyaEpWcUlLOEV0SEQwMzE4eW9Dck5VNndKREpqTjZKeFZaZVNXUm1BTUlBalZRTF9k?oc=5",
-            "imagem": "",
-            "data": "19/12/2026 às 06:00",
-            "relevancia": "Média",
-            "edicao": "2026-12-19"
-        },
-        {
             "id": 23,
             "fonte": "SCC10",
             "regiao": "Grande Floripa",
@@ -299,19 +247,6 @@
             "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUnhWSUJWbTBISm9WZngzQWtKbFc1bHdzMk1pekZRRkhnaE1OQzZySmZURFdwcFJQWVBqWFRseUZNNGUxUlhuMmxhVlFjSERzNVpSeXBGR0oyQlA3UHB3UlJzQ2lYOU1lMnU0UF8zWmh0U3VYZi1YYUMxR2lkYi16Mk8yX2ZZb0tNRV82dVQ0Y2R0MnhPeEplNk42cVY2ZXl0Y3NucDhwcS1RYThlS3JFNmV4RkdtMXBwMDYwVHFaclVlZEcyYjVnUQ?oc=5",
             "imagem": "",
             "data": "18/12/2026 às 17:28",
-            "relevancia": "Média",
-            "edicao": "2026-12-19"
-        },
-        {
-            "id": 24,
-            "fonte": "A Nova Democracia",
-            "regiao": "Estadual",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Professores protestam contra alta no plano de saúde em SC",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDBDV1ZBZzQtTi1DX3Azd1FwQXBSZTdtMEItWDNVT2puaVZIczJGRTVDR0JZcFY0a2RhZkl0VlF0WmFQVTdrRVoyWHF5SU1IcHFaMUpfTFRTZFg3TFg4RVFqMkRrcVp0ZEUtelpwV0dZem43UndzVTR5YnJjWnZjUDVlandZQQ?oc=5",
-            "imagem": "",
-            "data": "18/12/2026 às 16:24",
             "relevancia": "Média",
             "edicao": "2026-12-19"
         },
