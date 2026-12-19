@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Área restrita — Guia SC Turismo</title>
+<style>body{font-family:system-ui,sans-serif;background:#f6f6f8;margin:0;color:#222}
+.wrap{max-width:640px;margin:8vh auto;padding:1rem}.card{background:#fff;border-radius:16px;padding:2rem;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+h1{color:#c8102e;font-size:1.4rem}label{display:block;margin:.8rem 0 .3rem;font-weight:600}
+input{width:100%;padding:.7rem;border:1px solid #ccc;border-radius:10px;box-sizing:border-box}
+button{background:#c8102e;color:#fff;border:0;padding:.8rem 1.4rem;border-radius:10px;font-weight:700;cursor:pointer;margin-top:1rem}
+a.btn{display:inline-block;background:#c8102e;color:#fff;text-decoration:none;padding:.8rem 1.2rem;border-radius:10px;font-weight:700;margin:.4rem .4rem .4rem 0}
+a.btn.alt{background:#333}.erro{color:#c8102e;font-weight:600}.aviso{background:#fff4f5;border:1px solid #f3c2c9;border-radius:10px;padding:1rem;font-size:.92rem}
+#painel{display:none}</style></head><body><div class="wrap"><div class="card">
+<h1>🔒 Área restrita — Guia SC Turismo</h1>
+<div id="login">
+<p>Entre com usuário e senha para consultar o mailing da newsletter “Sexta em SC”.</p>
+<label>Usuário</label><input id="u" autocomplete="username">
+<label>Senha</label><input id="p" type="password" autocomplete="current-password">
+<button onclick="entrar()">Entrar</button><p class="erro" id="erro"></p>
+</div>
+<div id="painel">
+<p>✅ Acesso liberado nesta aba. <button onclick="sair()" style="padding:.4rem .8rem">Sair</button></p>
+<h2>Mailing da newsletter</h2>
+<a class="btn" target="_blank" rel="noopener" href="https://docs.google.com/spreadsheets/d/16p-OuOGsw1EeHUci2YkwWEqAscV0E1eDGfH3Q7_t25g/edit">📋 Abrir planilha do mailing</a>
+<a class="btn alt" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSc3mcLrfzh2rN-Mu4Sf-CPRLtqoOU5aCJP5W7AVk7gbGkMjLw/viewform">📝 Formulário de assinatura</a>
+<h3>Como consultar</h3>
+<ol><li>Abra a planilha (o Google pede o login da conta do Guia SC Turismo).</li>
+<li>Cada linha é um assinante: nome, WhatsApp, e-mail e cidade/estado.</li>
+<li>A newsletter “Sexta em SC” sai toda sexta-feira para essa lista.</li></ol>
+<p class="aviso"><strong>Segurança, sem enrolação:</strong> esta página é estática (GitHub Pages, sem servidor). A senha aqui é só uma trava de conveniência — os dados dos assinantes <strong>não ficam nesta página</strong>; eles estão na planilha do Google, protegidos pelo login da conta do Guia. Nunca torne a planilha pública nem compartilhe o link dela.</p>
+</div></div></div>
+<script>
+const SALT="ba4adab76067757e",HASH="02c74516f14790dc8ccc658e3b9e6226563c869b54d4ae1b30f9aa7cddff01ac";
+async function sha(t){const b=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(t));return[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,"0")).join("")}
+async function entrar(){const u=document.getElementById("u").value.trim(),p=document.getElementById("p").value;
+if(await sha(SALT+":"+u+":"+p)===HASH){sessionStorage.setItem("guia-admin","1");mostrar()}
+else{document.getElementById("erro").textContent="Usuário ou senha incorretos."}}
+function mostrar(){document.getElementById("login").style.display="none";document.getElementById("painel").style.display="block"}
+function sair(){sessionStorage.removeItem("guia-admin");location.reload()}
+if(sessionStorage.getItem("guia-admin")==="1")mostrar();
+document.getElementById("p").addEventListener("keydown",e=>{if(e.key==="Enter")entrar()});
+</script></body></html>
