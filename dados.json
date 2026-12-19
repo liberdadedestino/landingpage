@@ -1,8 +1,18 @@
 {
-    "atualizado_em": "18/12/2026 às 12:37",
+    "atualizado_em": "19/12/2026 às 07:56",
     "top_tags": [
         {
-            "tag": "#BalnearioCamboriu",
+            "tag": "#OktoberfestBlumenau",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#Blumenau",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#SerraCatarinense",
             "volume": "Alto",
             "tendencia": "🔥 Alta"
         },
@@ -12,22 +22,17 @@
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#Florianopolis",
+            "tag": "#BalnearioCamboriu",
             "volume": "Alto",
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#Blumenau",
+            "tag": "#Florianopolis",
             "volume": "Médio",
             "tendencia": "↗️ Subindo"
         },
         {
-            "tag": "#SerraCatarinense",
-            "volume": "Médio",
-            "tendencia": "↗️ Subindo"
-        },
-        {
-            "tag": "#OktoberfestBlumenau",
+            "tag": "#Pomerode",
             "volume": "Médio",
             "tendencia": "↗️ Subindo"
         },
@@ -35,11 +40,6 @@
             "tag": "#NaturezaSC",
             "volume": "Médio",
             "tendencia": "↗️ Subindo"
-        },
-        {
-            "tag": "#Pomerode",
-            "volume": "Baixo",
-            "tendencia": "↔️ Estável"
         },
         {
             "tag": "#PraiaDoRosa",
@@ -55,30 +55,174 @@
     "noticias": [
         {
             "id": 1,
-            "fonte": "ND Mais",
-            "regiao": "Vale Europeu",
+            "fonte": "Pancho",
+            "regiao": "Estadual",
             "categoria": "Eventos",
-            "titulo": "Oktoberfest de Blumenau fecha as contas, arrecada R$ 42 milhões, fica no azul e revela onde vai gastar os R$ 12 milhões que 'sobraram'",
+            "titulo": "Lucro da Oktoberfest; creches descontentes; casa destruída: o que você precisa saber neste \"finde\"",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOTnVOZFJFY1NXUmZUSnM2M2p1QnJiWmdUbFJTYXIwZ2djanVhR2NKWjhsb2NqdEtFU09yYjNBMjlLYWNiWkVVSWJGUS1rSHp3WTVNeDQ5c2xhZXJfSk12Q28yd3psN2p1NUx2b3ktcm01NjI3UjUzYmt3cG8zc3ZydjNwbVB5YWN3djZMMjE2dnMtc1ZnZmxleG5QbFU1QTdMQXl3VHNvWm93bjI0Z24xTmZwZE81MzZnX3ljVjl3eFBYVEgta3NPQlh6djQ3RDQ2TVM4SU5RUVNGTWpZWDJkZ3VMM3YyelpydW9SQm43VG4?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU1aaEUtTjlfeDI0RDllQUhBOWFnWGlJa2J0Vml1cFpPYS1SZ3dRaUtYcW95VFhfN3FjVjhFTVYxMnBfV0pTQW5JRjAtM3EwSDI3VzBjNVVac1lNY2c5dTlwUlpUUjY1NnB0UFU4VkZXaUUzUFAxbklhQ2IzeU9jbmpiTmlYdl9Ra0N0Yy10NzROZ3BMWnhmV2lLWWRxTERGemFwdXg2NGZnd2hyUkNrTjNfWjlwaGs?oc=5",
             "imagem": "",
-            "data": "18/12/2026 às 10:50",
+            "data": "19/12/2026 às 06:32",
             "relevancia": "Alta"
         },
         {
             "id": 2,
-            "fonte": "NSC Total",
+            "fonte": "Informe Blumenau",
             "regiao": "Vale Europeu",
             "categoria": "Eventos",
-            "titulo": "Oktoberfest Blumenau bate recorde de novo e tem lucro histórico de R$ 12,2 milhões em 2026",
+            "titulo": "Oktoberfest Blumenau 2026 registra superávit de R$ 12,2 milhões",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQRTl1eHFRN1FaUUZDTkYwSHR2TzVUeERoNjBOMXAyc2hWaXVRa3MzOVJwTGZnLVNtR2QySkVNM1IzWUg1blFNUzIwYzFOeUR4cGkwZFBRam43Vm1iNDdwdXJLcFVjVG4tZmsyU1VBLWItRE1FdGJWdnhCS0xVQmhtbWhUU0IyWGkzLUhVSHhqLXVWcUt3LTd3RlZva3EzN1R3UUl4TksxQ1BZaEY3YnZoelJxUjRnNVpmZkxSSlhRWUNPV25LWXpPUUctRlVNYm9CSlVoVw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMkZnVEVhMm41bHBEWWpWMG5qQVpHdGlEajM5MHhmR0NIeTlacWxnbTg3a0JkWkN6VVlxZkVjaHc0QXBOZldtRDZvMXNjakwydE9CaWZtMzFrUFNGVU9ka1Blc1o4ZDFlcjF4aWJYU0tRTGtCbDZ5VUVaVDNtTmdGZEJoSjJDY0dfcFFGVEl1WnExT0NzcWFoakhXRm84QQ?oc=5",
             "imagem": "",
-            "data": "18/12/2026 às 09:57",
+            "data": "18/12/2026 às 22:54",
             "relevancia": "Alta"
         },
         {
             "id": 3,
+            "fonte": "Santa Catarina",
+            "regiao": "Estadual",
+            "categoria": "Qualidade de Vida",
+            "titulo": "Estado inaugura ampliação da ala de Saúde Mental do Complexo Hospitalar Santa Luzia, em Ponte Serrada",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaFBudGJkR0EtZGFXdmdZNTNqXzdIOHp2M3ZwSm1VYkJQVmYwSXpRUnRFWHRwY2NmaEJjTnZZbFZiRU1aLXNkUHp6a3k2V2RPREktSTFMelk1MTNhNEg3QzZZRTU0SlZyVk9LMzZveTc5THgtNmRfbWFISXVtVWg4M1l1VHBTb1haa1Z1cUlQUDBzZ19UZFpHS1hLVXBUZnJIbUVPaUdBVnBZbnRqdlJLYnpjbzF6ZjFJa1MzbGlMTXJrYTF4blFJ?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 20:07",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 4,
+            "fonte": "Portal do IFSC",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Estudantes de Gestão de Turismo lançam podcast sobre viagens",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQYWlHRVo5TXVQYnVaYVNpU1FXWWFCZ3M3bmQwRXFZSHNwemNBUVVENWp2bzNPVUpyTjlJTmJ1dTl3X0FqV1hXdWI5TFdmWVVWTElaeHFYZzVDMnh4NW05NDZrbE9EY1dMSlhYZlBwWkEyQlRhZXlsRkNtVlJ6cXZQWmpDc1hqWTA2T1RIV0pyMUZ5QU93RnVHbHNsNEw3VWlv?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 19:33",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 5,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Teatro Bruno Nitz recebe espetáculo “CineArte - A Dança em Cartaz!” neste sábado - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBHN3N6OWhqYUJvVU05QjRtRm05cHFMX1Rvdi14U3BWU1IzR0ZDa2xHdTM3MWo3ZXpjbEp5S2hDN0F1SmxJSk5qVXRwZmNHZVU?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 19:05",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 6,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Serra Catarinense",
+            "categoria": "Natureza",
+            "titulo": "Serra do Corvo Branco: 10 curiosidades para ler antes da inauguração da pavimentação de um dos principais cartões-postais de SC - Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZlREZG5sSUhDTGk0YUpvSnd2aS1RWkVVY3JNWldUakRLTmJwemlaVGl0VThNc3lTTUhNVmlfTjBhNThfVi1ia1g4ZjBTSU1MbGRneEZlbnBpbEJJZ1ZlS1FoMXN2RmFfNGxsOWx2c0U0Znl2TDUyUmFWRWFpZ0lOZ2V1el9jSGRjbS1XeUZnWWIyam1qVHJNaktNYWFrMUF4WmNHOElDTFFlVDhYcEZkOUgzd2owVzVvQndCaE8xQjhnS05OVkhwdjFnRFFOandyTUo4clpySkZvWTk2eUJCQVlSOV9qYXRqWnc?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 17:09",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 7,
+            "fonte": "ND Mais",
+            "regiao": "Vale Europeu",
+            "categoria": "Eventos",
+            "titulo": "Oktoberfest 2026: Prefeitura de Blumenau divulgou os resultados do evento",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRUFRdGhLQWM4VXFrLUlQS3RrZGVfSEpObmRwb2dCb3p4VE1ELWNPTnFoR1c0eTVzRTZJX2xZcThnZFBmSUtuOTVjekNnVm15bkRCNTBBZVoxNVZkUkYydjc5d1NNa2hFY0NZM0xtUDY0b3A1bDN3QVZnWkVCU3NjejBwVDdqYkg1N2tWc21JT2E0a2tyd2JSdmJabGJ2Q2Q0MGZr?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 16:20",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 8,
+            "fonte": "G1",
+            "regiao": "Vale Europeu",
+            "categoria": "Eventos",
+            "titulo": "Oktoberfest 2026 teve lucro recorde em Blumenau",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZDJkLXlEM1d2RlRJRG8wU1hYbkY5ZThoMnBfR3VTbHo5Tk1KZjY2dE9NLVhuRDF4bm5qS1cwcTZCWGFVQ0VscnZKQ242UUdyb2d6MXotWTZPYlF2Z2FrOEh2OVU5TFhuRmdfNHNQWkNuNU14WkYzMHlyMGcyVXh3Rmw0NWdqV3pLazY5X2lGYkNRcGhEc2doSmtiejA3MFM1SzZVQ2h6LUdDOW5WRGRWN1RqbEhhdU1sblMwTmZBYkUxYmpkTEZuVFJHWERoM3piOFVrWkRWTEhDT3PSAeoBQVVfeXFMTTFJS2d3S2YzdVk2d1AtanFiNm1LRFF4VFFwLXVBTW1GdURFbGhMX0JDMk4zVmNVbERJZERxREV2NUdXWkJETUdNU1pvRTZGZFRiQk1JclMwb0Zvb0poZFNjTXFtanBRU2tnRXNLbjR1dXFURklNa2ZKSDNtTWNrWE0xOUVxdzdTeVh5ZG9Kbk5DRlpGclBLLXhzdDVTUlJGUl9BTVZraW9Sb1IxYjhYeWhNR3FoMWNvSEhfbkRTbHhLYmRfV1RoQTZ3UG96ZGo5V1BScDIxcl9sQ3pibVJ4dHNnaVhYZVFoTTl3?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 15:47",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 9,
+            "fonte": "ND Mais",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Turismo rural em Santa Catarina gera renda e valoriza a agricultura familiar",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNc01PYWw1eTZReXUtUDZycmFQM0NvSTJSMHg5YU84Nl96alpCRGRURk1BQ2VmWXRwQjVuX0ZhemJ3M3F5ak1fdHZvU2poMFJPNXBxN0ZFRkVFekZIZW1HM3piNjVjQmZmbmp3eXNxR2RSaTZidlpJbzlaRHB5MW84X3p4eWloUmc2RDhwYnY1eEhlU2UzOG5lelo4Q3MwbU5QOHAwZnZOQ2hDTTg?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 15:35",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 10,
+            "fonte": "Testo Notícias",
+            "regiao": "Vale Europeu",
+            "categoria": "Eventos",
+            "titulo": "Com 680 mil visitantes, Oktoberfest Blumenau encerra 2026 com superávit milionário",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWFiYk95VGZ4Z0dfZzJaZ2NCNmF3SlFhNkc3bjdfT3RRTzRtSmhpZ3o1ZmFPNDBUQ3luLWNfMnZXaG4xTXFwOTlMMmdrN3FqbGplOTVKeWp0aHVqc3dlN29IYmc5dGRDMzV4bUtCRHplX1NLdDVTSDFYT1lSdVFwb0VkTjRSLXpMbW1wVDdPRFlOQWtYQTBKbA?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 15:16",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 11,
+            "fonte": "Prefeitura de Pomerode (oficial)",
+            "regiao": "Pomerode",
+            "categoria": "Qualidade de Vida",
+            "titulo": "Mais mobilidade: acesso ao Morro da Turquia recebe concretagem e alargamento da via - pomerode.sc.gov.br",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSjdFQ3RnZVZLZzBZOUR1UEZCNHNOdXpoQllwaEI0VDNKUnZBR2tHalhQTVFwcHdnMlA4XzczSWY1MDhhM2pkdEVZelZZd3FOQjMzUG5hQkkybXVVbHk5dUhfWDRpY2s2MHN6OHlRNkJ1N05uTS1lS0RLcGUzbDkwTFByazRDZXV5NFByWFNfS2FNMnI0eS16dUxZWlczOXBROEZ4eEowSzV4YjZSWG5RTkJCTDNsaFFZY0NYUnQ3aV92dlQ0b0JLRw?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 13:44",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 12,
+            "fonte": "ND Mais",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Turistas ajudam pescadores a puxar rede e acompanham soltura de três arraias em praia de SC: ‘Pesca artesanal também é turismo’",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNV0dpbFU1ZzEzNWlkY3JndFJRSHljWWNUMkl3ZkEzZWVCWVpOeFd6U0p0LURHMGVDOEZGSWZScndEanhLM3h1Mk9aZGVwWmY2dnZ3eHVKWWR2VVo1RnBBR1B5SWVuM2JudkJXU21ia2hGWURiNkY1dlpHVldwMk1PRzdidDkzWEZCbEE?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 13:44",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 13,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Verão em SC deve ter chuva próxima da média, mesmo com influência do El Niño - Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQXRnTFR2eU1yWmVFRU5CUmZUT0VBUjV3UmZ0dmZoMXRRcjdqTlVjbnQyNC1LVS1tWkJqMFRPTjRoZTJEWG1oT0ZodXNJaHJidmZpTVNOMy1RLXZycUo1Q20xYTUyNVpZS1RZbG1obWk3NWgyd28yOERVZl8tSHNJMm9ZVEh0UU5YOWFMUW5HNlpvR3Bnd09wY1ZBa2FhcFJadlN4NVVR?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 11:01",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 14,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Da arte contemporânea à memória catarinense: espaços culturais da Fundação Catarinense de Cultura oferecem exposições gratuitas no verão - Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNV05FeUY4dVNoclozMUNHdFhxd1E3Z0R2b0NyMWRYMTNfd0w0MjRxa2kxLXhkZXZiNEtFbXVPaWR0endiWEdNVG0tYXNDYWhVUXZ3eV9NRkJXN2NwamNaeHRQVFpHWU9KMEJEbk1sZXlHelc5elRzNlVyYTFMNVVzY2pLRnRTeW5pX3VuMjNNMVhMS2JXNGhHVFZnYlRnbVNkakZtM1NsM2ZpUmliOFM4WDNKa2lyaXRfbm5hOXpqMGdZSzJpMm9Fb25uUEVLS29jNVdEeEx3MElTZUx5NHdqNnlCaWh1SDNZYzB5QlN3SWttbzBtRXc?oc=5",
+            "imagem": "",
+            "data": "18/12/2026 às 10:45",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 15,
             "fonte": "Santa Catarina em Pauta",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -90,79 +234,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 4,
-            "fonte": "Mercado e Eventos",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Santa Catarina: Catiane Seif é reconduzida ao Turismo, anuncia programa “Catarine-se” e mudança de nome da pasta",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNMWotRFhsSi1VT1FUa28wbEkxQWtBRUtvVGN4V2VlXzVWSWdPQkVmeHM2Nlh5R0RIa0RQdjhtcGFZR3dOWEQwTXV0NGhJMDRFMGtyVWlyNGNyOXpTWmVsWEdZOWZwTm1OcEp3Sm1IcTY1REg2ZWZzb2dJcUlGN0w3NURqbjJYUk1reGl5NkpFRl83VUc2UGJUeGRyRW9JV25sdFl4OW1CVkpQNjdhQVk4cFdac3R3MXFEc2M2Y1JkSzhPSkZwWW5vRnJnaURGNHBRUHFNVVBXOGMyS2NTNlZtX2pGT0hCV3VrZS1JcnFVVmhUSE1K?oc=5",
-            "imagem": "",
-            "data": "18/12/2026 às 09:04",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 5,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Avenida do Estado recebe pintura de sinalização nesta sexta-feira - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBTUjZCcTJQeFZnQUEzQ1pTZ2pETVVUUS1PbnhpRHZ1eXZZeFlCRUZTSFhOY1hld0ozbXE1U2ZvRk9iXzhWckFoQXRoSHUwS3M?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 21:41",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 6,
-            "fonte": "ND Mais",
-            "regiao": "Litoral Norte",
-            "categoria": "Turismo",
-            "titulo": "Show de Shakira em Balneário Camboriú gera incerteza no turismo",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMUVqcDRYZlB0bnJraVJ0MElJSDZBNHIzMkVhdXBucHZNVFQ4SEVfRWlVTFRaczAtRWs2NnhNbXpmN3kzTFE0RnJnbzZNM002b2YyanJXb1RrS0NJNFBxWC1KSEpGaHB6Z0pxWHFTZHg5QTNZNEdTelNPNnlIQWlKVDJNWHp0Y0UtandNaVR1NkVUUnd3Y3Nz?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 21:20",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 7,
-            "fonte": "CLICSC",
-            "regiao": "Litoral Norte",
-            "categoria": "Turismo",
-            "titulo": "Setor de turismo pede que dinheiro da DMDL pague campanha para Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORS1WTXZBZi1rOWxlNGE0RkNlYUVEUzRZdzFHbUtEQWxVczhsMnBFXy1XOUhqajBVVVlCNDIzOGlnbk9BWTZ4eFd0YUpvUXByVGxZeTFsM3R0bEgtcmlCbURxcjBlS1BuRGQ0Q2dfaFdRbUxmeEtyR0NHcW9QRUoxN0c2THJBMjhwOUdHR2Z2Z0FFRnc?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 20:13",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 8,
-            "fonte": "Prefeitura de Florianópolis (oficial)",
-            "regiao": "Grande Floripa",
-            "categoria": "Turismo",
-            "titulo": "Requerimento para substituição de veículo na frota de operadora de Transporte Turístico - Prefeitura de Florianópolis - Prefeitura de Florianópolis",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaDhaWTRDVDVlY2ZTeWZKWHAzNk92bUJIVk5lZDNvN1dIeUs1andTMUFIU1BNNS1IU283dG9ZQktmQWN0aU9RZEFHWXphejdVSlgxYkdGdWhfRnBvR0U3bExjR1pKYWhDMVU2RVViVWYyM3hSeDd5M0g2MUYtRklia1RYcEY2Zw?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 18:32",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 9,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Nota Premiada BC: confira os 40 cupons contemplados no Sorteio de Natal - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9ESXd6dEM3TTNFN0JnS214a0JkZkxTRnpZNi04NU4wbGxQN0EtYjZVVmtidjBCMFVYZDVTc19nd185Yks0dzdhTEYtX1Y5QWc?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 18:16",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 10,
+            "id": 16,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Serra Catarinense",
             "categoria": "Natureza",
@@ -174,43 +246,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 11,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Evento natalino promoverá alterações no trânsito na região central de Balneário Camboriú - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB5ZHlsQi1vYW5pTnZCaU1pV21TSXpyLVhCeDhEaXVKZUQ5Q0VwNWNYbkxzUlY0M0tBTXhfVWxVXy1hQ25DT3FzeC15Vm1OT2M?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 16:24",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 12,
-            "fonte": "OCP News",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Governo de SC lança Estação Verão 2026/2027 no Oeste e amplia foco no turismo regional",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdpekpVcGhKYkJCUmVIX1luVnNYcThZb3NLTGd0TjVZLVd4UEV5QXJ5OTlVX05ueWtsbnJia0xNSUFuRkc3SjVqa0dWdUVXOTNUQXJsb1pVQk14b2c4LUxEcl9naFc0aVZaRWowb3l5TkVFZWNkUjBtT3l4cWE5ajd6S0E5MXFoWTY4aUtpOEp6SWoxMms5bzVfd1o3ZUZMZW5PQmZscWM0N2NhUGxuZEgtYw?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 16:09",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 13,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Procon de Balneário Camboriú orienta consumidores sobre ingressos do show de Shakira no Réveillon - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00RXhLVUdOVmpyeUJHdy1lR2RjUy1JUjI1Y0dud2lLME5SMG82d2p2QU1QOTBmTWNhVVVWTHRBMHowLXRlN2NzZmYxaGFiSGM?oc=5",
-            "imagem": "",
-            "data": "17/12/2026 às 15:00",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 14,
+            "id": 17,
             "fonte": "Diário do Iguaçu",
             "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
@@ -222,7 +258,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 15,
+            "id": 18,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Estadual",
             "categoria": "Natureza",
@@ -234,19 +270,19 @@
             "relevancia": "Alta"
         },
         {
-            "id": 16,
-            "fonte": "Santa Catarina",
+            "id": 19,
+            "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Estadual",
             "categoria": "Natureza",
-            "titulo": "No aniversário do Sapiens Parque, governador destaca momento de expansão e inaugura auditório",
+            "titulo": "BOLETIM - No aniversário do Sapiens Parque, governador destaca momento de expansão e inaugura auditório - Santa Catarina",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPek1rOFQ3cVZXaG5lM3B3b0NHQjQwdlNhYWI3VU9Wb19qZXRLXzhqUlN2SXc3dnpPTzRHVi1mUmZORl9GUDVTZXgxZE8tWEV0blJ2LVNBYnV4bEFXd2hrUkNmdkhZOVQzWUlaYS1RdHlaV1RmMTdvam5CdjVvNkhsYkNJUlVQS05kUHg4YWVDd3l1Y1BwU3l1emNxbVJtTzgyeWg4bGhOZU56eElrd3F1MU9KMDRGYTFwdTFBcw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmlmQlFERDd6a05aXzJFQVNrcE1OeW1JVEp3QThlLVkySGtaZkVsVFcwU3RzVzhkMXNtX3d2Yk11NS0tcE1hVHY0ZDZGSlVFVUk2dWVESmRmV0xyV19rdDlUeGNWMVJhREZOempKZEpNeUMwbzBGYURDWWM0elQxMEw0Q0haQjlTb2Rtc2lRU0F4VVFYcS1sWEFKc3ZFaDVObzR3WkdjMV92UWRsdlpHTWxDZGM0R2FrUUZ6V29CZmZtRElJZjBN?oc=5",
             "imagem": "",
-            "data": "16/12/2026 às 11:25",
+            "data": "16/12/2026 às 12:35",
             "relevancia": "Alta"
         },
         {
-            "id": 17,
+            "id": 20,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Serra Catarinense",
             "categoria": "Natureza",
@@ -258,7 +294,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 18,
+            "id": 21,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Natureza",
@@ -266,117 +302,81 @@
             "resumo": "Leia a matéria completa na fonte.",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02eU9QS1Jxc2E5RzZDS1B5Q2NscDVXRUZxVVJUcDRMVkd6RUtfeFZyaFJCNW01QjduNnJVQ3FjSTFXUmZDbkI0YURPVFRveTA?oc=5",
             "imagem": "",
-            "data": "10/12/2026 às 14:23",
+            "data": "10/12/2026 às 05:00",
             "relevancia": "Alta"
-        },
-        {
-            "id": 19,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Natureza",
-            "titulo": "Batalhão de Bombeiros Militar de BC orienta sobre os cuidados na praia para curtir o verão com segurança - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBXWS1RLUVJV3NjSHNtLVhXWThrVmtjU2Z3UDFERUxkbzVyX1hVYm1NclFoOVdDV1F3SXN6ZDF3RVFLZkh2UkFWTTZWLXlXNmM?oc=5",
-            "imagem": "",
-            "data": "09/12/2026 às 17:48",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 20,
-            "fonte": "Visor Notícias",
-            "regiao": "Grande Floripa",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Florianópolis passa a usar saneadora que peneira areia da orla à noite",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YQjFSQW9IQzBlTTJ4WkZyMXNtalFRbFJIUy1mZGJpeUV4T25FQjBWVThRdnRrVC1hWGJ5NzFFNU84a0tiYnAxenJtdUpmenVoUVQ0N2N4bnBTZXlFci1SeHA4ekZocmFvMUJKbURvMEZBT3hY?oc=5",
-            "imagem": "",
-            "data": "18/12/2026 às 10:25",
-            "relevancia": "Média"
-        },
-        {
-            "id": 21,
-            "fonte": "Santa Catarina em Pauta",
-            "regiao": "Grande Floripa",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Florianópolis registra 2,2 milhões de atendimentos na saúde e reduz filas de espera em 35%",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPN0Jxb09IVkJ4UjFzUWoteUZIWW1YNV9QRk1HYm84VVlvYTZ4V09xSGJfb1Y5YUZySnFaNDM3YTNFVF9RNFdsTHNDVUc3WUx5RUxPSGNfTWk5OFhhR0RXNkhES3RKdEJJaE1uTGo4VkZ3U3pOOW40b0lUTndVRG9YVVpNZmk5T3dSTzBoZWhWQ0tRejM5amdSR0VPN2RocnRsaGRDRWRBM1BBVWREN2ZsallXU1RoTTZjYXd6emp3V09LWlhBMUN0NG1WM3N6V0FKeEQzUzMtdw?oc=5",
-            "imagem": "",
-            "data": "18/12/2026 às 06:10",
-            "relevancia": "Média"
         },
         {
             "id": 22,
-            "fonte": "Super Rádio Tupi",
-            "regiao": "Estadual",
+            "fonte": "Santa Catarina em Pauta",
+            "regiao": "Serra Catarinense",
             "categoria": "Qualidade de Vida",
-            "titulo": "Conhecida como Manchester Mineira, a cidade a 3 horas do Rio tem qualidade de vida acima de 21 capitais no índice de 2026",
+            "titulo": "Relatório do TCE revela que Lages deixou de executar R$ 39 milhões do orçamento autorizado para a saúde em 2025",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPNDdxS2syNkI2Y0ZlVUE2dlB3eXU5ZDlJMUVYRGNocmtncGRNWGNLMFNaSDRsUU1tSnFwbVBMdTdWdU1oTU5PSWVyMGJaUXRnRV85T19DQlpGWUYwY1c2Rm4zOWFuUVViUnY0cDdQUnlTMjFVVFR5TkN5SWU2TnV1em80djdzb2IwS2tsbkhwVEdFNk8zeFUyaXh1VmxoSmk3UVFJX3FrM0NjcUpUUVl6NHU4QVNNV21BWkFTOHliSlBJRHBfdTR1VS1iQURBYmI4N1NnWHVLSUtpNTFLeF9yX2YzUld5akNpQ2pKMg?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPWFNscjd4R0EwWFVMbEViMDBSNTUyWS1FajBDMmdqaEpMb2FCcmlWYllIZHBGaHFHUGNHX0F1bXVIVzZva1lZVm13NzY3MWdJekNqQlZnNlZKdm9vMXNrSVZYeW1IWW9IWVNyVVJNUmxvdEppcnNwazZFZ3JYTmU4N0c0X18tWWxvTUpKOTRkRUNaZ2FZTWRjQ2xlaFZyNGxnNl9BOWRSS1NvYUwyTnNMc1VsNENiaG1uUjNrSzdsMnF6VTIyaEpWcUlLOEV0SEQwMzE4eW9Dck5VNndKREpqTjZKeFZaZVNXUm1BTUlBalZRTF9k?oc=5",
             "imagem": "",
-            "data": "18/12/2026 às 03:10",
+            "data": "19/12/2026 às 06:00",
             "relevancia": "Média"
         },
         {
             "id": 23,
-            "fonte": "Camboriú News",
-            "regiao": "Litoral Norte",
+            "fonte": "SCC10",
+            "regiao": "Grande Floripa",
             "categoria": "Qualidade de Vida",
-            "titulo": "Adeus, Shakira na Praia Central: prefeita descarta show na orla de Balneário Camboriú",
+            "titulo": "Após revitalização, Ponta do Pitoco volta a ser área de lazer na Lagoa da Conceição, em Florianópolis",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMVlobHUxUDhWMEJrTnE3bkNDRVltN3lOUUNYNzdPQm1VSnFsRnJOLWFuNmRBU2ZpNmRycEpiTlg5djFydFJYTW8yRWJ5cHJfN2pnVE9rR211VXJnV0RJYXdYcFlISlRha1JMUXliN3lWSU12Q0Z0aTgyWXFibGJTSUlFcE5ZMUdLMlhoSFotVmFGWkJZb1VwdVg5RmNRME5NNzBfR0lnTXVDUQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPUnhWSUJWbTBISm9WZngzQWtKbFc1bHdzMk1pekZRRkhnaE1OQzZySmZURFdwcFJQWVBqWFRseUZNNGUxUlhuMmxhVlFjSERzNVpSeXBGR0oyQlA3UHB3UlJzQ2lYOU1lMnU0UF8zWmh0U3VYZi1YYUMxR2lkYi16Mk8yX2ZZb0tNRV82dVQ0Y2R0MnhPeEplNk42cVY2ZXl0Y3NucDhwcS1RYThlS3JFNmV4RkdtMXBwMDYwVHFaclVlZEcyYjVnUQ?oc=5",
             "imagem": "",
-            "data": "17/12/2026 às 14:25",
+            "data": "18/12/2026 às 17:28",
             "relevancia": "Média"
         },
         {
             "id": 24,
-            "fonte": "Santa Catarina em Pauta",
-            "regiao": "Serra Catarinense",
+            "fonte": "A Nova Democracia",
+            "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
-            "titulo": "Lages conclui implantação do e-SUS APS em 100% das Unidades Básicas de Saúde",
+            "titulo": "Professores protestam contra alta no plano de saúde em SC",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEVVaTlXR1RGWmxoZDBxc1BrUFZhX1pTdHljVlJwd2xOSkZ2OWdQWkdOSXdodVFyNUQxbUROWUpXVGpCYlZaYnhFSngyeWlWOXEyOFdDR09uVFVpdHcyeG9YWkU5a3NNLWpjZloyUTBFbUtKOWRJcnc1bThVOWRhSl9fdlJycS1mZU5ETGlTbVJzc2JtdVg1SGJpQnJfUW90VjR1a25KRmkwOUlQNFFOMDBPNThwS1Z4LVJpbmhscnpuOEZjalE?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUDBDV1ZBZzQtTi1DX3Azd1FwQXBSZTdtMEItWDNVT2puaVZIczJGRTVDR0JZcFY0a2RhZkl0VlF0WmFQVTdrRVoyWHF5SU1IcHFaMUpfTFRTZFg3TFg4RVFqMkRrcVp0ZEUtelpwV0dZem43UndzVTR5YnJjWnZjUDVlandZQQ?oc=5",
             "imagem": "",
-            "data": "17/12/2026 às 10:08",
+            "data": "18/12/2026 às 16:24",
             "relevancia": "Média"
         }
     ],
     "defesa_civil": [
         {
-            "titulo": "Temporais podem atingir Santa Catarina entre sexta-feira e sábado",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSU9qYnN2VElhaXUzY0xJeHE2SnVUSzJNOWpLODF1c3RrZDBxNTVQWG5GZWtsbU54QmxxalBsLVN1YUNjaGpOMVM3dWNZZEdFbktUUXY2ZWtlbHZwQ0RyUDdQY3V3XzM5OVdnMXZCd0VPaG1WNFFmb1pqVnpfb1BJdEVJTUhIZjc5blZ4cGZiUTk0Q1lKT21VNkRsLUw?oc=5",
-            "data": "18/12/2026 às 11:52",
+            "titulo": "Temporal com raios, rajadas de vento, granizo e alagamentos nas próximas 3 horas",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdk9CWlF4ZndudU1kSm9CcjBJNEdsTzh2dkQzcXVvcWN2Zzd6S3RHTXI5WWg4S05kRWc0ZDVscWNSOXJzLTI4dW0wcFcwb2hBRzNpaksyc0tZam1fRTBEc3JVenBHUlBiTHRWVzhYMGJ3cl9ZU0NDM2tyenEyUzdfeVd6S1QweGdpUkhyWERvZlFYOUljRVlmdFhBN0FTcnFBMDRpd2FFQlczZF9wcXc?oc=5",
+            "data": "19/12/2026 às 01:05",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporais e chuva intensa entre a noite desta sexta (18) e a madrugada de sábado (19)",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVXhIdVk3OFZkV1d4b3ZzV285bWw1eHc4Nkc1LWpxUkh4NktzWW1EWWdweXlwdGNfUDZNdzdPV1BwMFJ5bmswcWVMbzRDM0c5M0hRRFpMSjVTUThVMmx2WGNFa1RpUGFTaThpaURldUd5cmQzQjcyNXJyNGpmT0cxMGRVTDFhc01IQlRaV0pOR00xZElhVE1rakNza1Q4QnpNbEl3ODFXb3VfTGEzUW9HazhR?oc=5",
-            "data": "18/12/2026 às 10:02",
+            "titulo": "Chuva persistente com alagamentos, raios, granizo e risco de enxurradas nas próximas 2 horas",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNmhsREhwdUhSUGFtaDc1LTZLV05uYnBKTlhXREQ3bkNuN1hZcGVXQjY4ZHN6NFZwTXZsZUNHSnpJYVhaR0huRjlxSjJIbjluLXRKWC1pT3NkOUgyaTBBMVA3NXlYa0ppV1lXeXBEMDRGLVd1WjR6dzdnclZxcnQ5bjIxWDlEeV9jY0JiVVI1TlRKTENiSmR0ZjlXU1hmTlNhdFBTZ3lLVEZRZkdzMl9QcVU0U3hzenFjbzRvRFZ3?oc=5",
+            "data": "19/12/2026 às 00:50",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Verão com calor e temporais de fim de tarde em Santa Catarina",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRVlYS1ZISGliSVJ0azFXbDJpR3VKbkVjOFZINXdwdzBNdFcxZERqQXF6UHNOaGpTMGZqWnY4LWRacmV1bnVMRk5SRVpTMnZQclZmeHBpVjJGNDZub0VUMXRsdF9aaGo3UmdYdjFIUXNxeklrM3k0SlAwTnBSbHc4dGRTNVdIb0p1bEl3MDdncmpnaUxkdHlv?oc=5",
-            "data": "18/12/2026 às 09:01",
+            "titulo": "Temporais isolados com raios, rajadas de vento, alagamentos pontuais e risco de enxurrada nas próximas 3 horas",
+            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPeG11a0hWSkxVMHRqWmFubTlNbEowcnVsNkMtcnBvYmtQbFVIbFNrMHlZM1lvY2ZRRjNQQXhnX0EyYWRPMXNYMWdyZUJYNUhSUHAyVlhuVlR3UGNnZTIxZTUyaDhkdk9acUdGV3VVVW9xbWVFOGU4eVl1VDk4Qk9HOGJfaXJtcEY2TzFOV01qd0lDd2NadWN2UEEtbFhCSzNTdGc5T2F5d0ItVGxieHVPVHQxeHVuMXNvY1MzTkhPdDRIR3cwLTVjOXdTaU9nZmJvcEZ0ZDV3?oc=5",
+            "data": "18/12/2026 às 23:39",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "OBSERVAÇÃO – 14/12 03:50 – TEMPORAIS ISOLADOS de intensidade moderada a forte com RAIOS, RAJADAS DE VENTO, GRANIZO e ALAGAMENTOS pontuais nas próximas 4 horas.",
-            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNQ01xTTE4S2VEcjdwY0t3UnB0QXhQWGpQbm5sQnRGMG5VOUVjaGw3MVE5MTVaaTV6OUF5Q244Q0MtdVZVZFp0OWRuTEtjR2d5VjB1dE9xbkZ4dHRpZVFHT1hiZnhEWXJIQk9wNmlXd1A3TktlX3M4anhybjVQdlRqTzNsb0ZaUV9fUDVhakxiSUgxZFBHQzRxRElRamlwRUNQZkY5WDNjMUNpUUQyaFlFUHFGeUJZa0JJWFFTMDM4bWtPRVpEN0lPaFlxcG5FVlF3NkdxOTNGaU5kMjVvTDVKajRMaGZpcC0yUlNUY3hPWjVMeHU0OVBXUkduUGo3bndXc1ZVM3pSN0pPY2dhS0Fv?oc=5",
-            "data": "18/12/2026 às 05:26",
+            "titulo": "Temporais com raios, rajadas de vento, granizo, alagamentos e risco de enxurrada nas próximas 2 horas",
+            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNd0FZOU9IVnNjSmdBOUJ6N25xVjFDTDVvV2c2NGZwU3Bwc2lmVXBJWFBzWFF6WTZYX2IxRDdpZVpBR1E3VmdlSnBEMkx5eGY5dDZSOU1ucDRJclF4WGV5dXJFd19VZjBMWnEwVXVlcE9QT19EaGw0MHViVzctdy1zMXhnWE9SdkRQQ2JKNkpWalpFUzJIMW5jMzJIeUUweXBvQzFDaDNNTFFHRExPRU5MN2RYOWFlb1h1QVB4S1UzZTNDakw4QktiaQ?oc=5",
+            "data": "18/12/2026 às 22:54",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "OBSERVAÇÃO – 14/12 10:18 – TEMPORAIS ISOLADOS com RAJADAS DE VENTO, GRANIZO, RAIOS, ALAGAMENTOS pontuais e risco de ENXURRADAS nas próximas 6 horas. Ocorrências ligue 199 ou 193.",
-            "link": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQUmtfSjBERWJXM1pBUnl6R3ZSWU1PeFBwRjZkaG5MT1A0bzhDSTNLdUJoOU1YSk1VNGxkb2pOMlJtNmhvNUx4R3FQanNVM0c0Tm1XZEhjU3htRERtZkJLY0ZpcUIzdjVqbjBMV2pSX0l5MmlTNWpkR0pDcGNkQlV2SXFVQ0tjMXJLdndxZk5MRy1mODg5TDR6S1R1VXNaZEk2SE5qUE1tZ2VDRjFPaTJIamFCRktBV2UzR3M1aUNKaVFCeVVTUEZtVS1JMkgycEJtYXpDNXNBdTRIUE5HSURlODBJN2szN2RXM2lscVRhOVpwcEV6elUtMkdqSFdOQ3kyUzdtcWtVTHAwR2V5SDNHRld1SHMtQUY0Rm5iaTNtSWtCSWd5c2JWZA?oc=5",
-            "data": "17/12/2026 às 22:39",
+            "titulo": "Temporais com raios, alagamentos, rajadas de vento e granizo na próxima hora",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWnBFZWFUdzFTX0RrZVJuSXdJbHZfN29fZ19NR2RDYzk2NFFaV2FXSUFaZThlVGthX1ZhV1lTdmxMclRrZ19jQUR5LUN3SU1KMllNdWZhd0RGTnRZMHJwRm0xeXBEVTRsYzk3TDBTdndndmo1dlJZSHN6Wk9JQ2ozNjZ4RzZDcl9NUlVyVGlIa3lCRFBlTVlfZmxYRm10RDVZa0paUnNfS28?oc=5",
+            "data": "18/12/2026 às 22:43",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporais e chuva pontualmente intensa entre a noite da sexta-feira (18) e do sábado (19)",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOSHNJMV94VjJHQzQ2dXQ0LUpYTHNUNE9ZZTdEZlEtQkVqRFY1RWFERy1hWjlMR0xjWmx4TjQ0WlpYbEE4OE90bU5OZHVwOXhwVWV2Z2h3YWd5c2JFSWkzdE4zUnFvX3dNNnJDTWJ3UmR4dVF6MUtOMkJjTFZ2aEQ0X2hjbFdSRGx5dW9KdzU5cjBNSUJwb3pJTmRJRDV6X1hDczlESDFuR1ZEY0R5N19nMUdRMVdieVE?oc=5",
-            "data": "17/12/2026 às 22:01",
+            "titulo": "Temporais isolados com raios, rajadas de vento, alagamentos pontuais e granizo nas próximas 4 horas",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY3VDdnV2UlgyTmExSHB3T0dhbzZXWENSVFNVNllGLVMyQkxsUGllZUs2N1h1MlVDbmRBVXlsRkN4Q3BpWHljbXdBM2ZJWFVLbUJ5czE1dzBEeVl4QUp4RkNEWlJRQmZtbjBxV0gtbXVpT2ZabVljVXZDOWh5NlJ5Z2ZqVXcwYnhNQk9FTXc3VnlfQTBtbENTWlNZMEZOdkhFN2ZINThoWnREWUdCYWlYck1FcUpTVWVfemlVXw?oc=5",
+            "data": "18/12/2026 às 19:49",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         }
     ]
