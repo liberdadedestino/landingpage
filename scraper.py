@@ -27,6 +27,7 @@ import sys
 import time
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 import xml.etree.ElementTree as ET
 from datetime import datetime, timezone, timedelta
 from email.utils import parsedate_to_datetime
@@ -336,6 +337,79 @@ def montar_tags(noticias):
     return tags
 
 
+def _baixar_texto(url, limite=600_000):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; GuiaSCTurismo/2.0)"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        return resp.geturl(), resp.read(limite).decode("utf-8", "ignore")
+
+
+def resolver_link_original(link):
+    """Link do Google News -> URL da matéria original (decodificação oficial)."""
+    if "news.google.com" not in link:
+        return link
+    base = link.split("?")[0].rstrip("/").split("/")[-1]
+    _, pagina = _baixar_texto(link)
+    sg = re.search(r'data-n-a-sg="([^"]+)"', pagina)
+    ts = re.search(r'data-n-a-ts="([^"]+)"', pagina)
+    if not sg or not ts:
+        return link
+    payload = ('["garturlreq",[["X","X",["X","X"],null,null,1,1,"US:en",null,1,'
+               'null,null,null,null,null,0,1],"X","X",1,[1,1,1],1,1,null,0,0,null,0],'
+               f'"{base}",{ts.group(1)},"{sg.group(1)}"]')
+    corpo = urllib.parse.urlencode(
+        {"f.req": json.dumps([[["Fbv4je", payload, None, "generic"]]])}).encode()
+    req = urllib.request.Request(
+        "https://news.google.com/_/DotsSplashUi/data/batchexecute", data=corpo,
+        headers={"User-Agent": "Mozilla/5.0",
+                 "Content-Type": "application/x-www-form-urlencoded;charset=UTF-8"})
+    with urllib.request.urlopen(req, timeout=15) as resp:
+        texto = resp.read().decode("utf-8", "ignore")
+    m = re.search(r'garturlres\\",\\"(https?://[^\\"]+)', texto)
+    return m.group(1) if m else link
+
+
+def buscar_imagem_original(noticia):
+    """og:image da matéria original + crédito (autor/fotógrafo quando houver)."""
+    try:
+        original = resolver_link_original(noticia["link"])
+        url_final, pagina = _baixar_texto(original)
+    except Exception:
+        return
+    def meta(*nomes):
+        for nome in nomes:
+            m = re.search(
+                r'<meta[^>]+(?:property|name)=["\']' + re.escape(nome) +
+                r'["\'][^>]+content=["\']([^"\']+)["\']', pagina, re.I)
+            if not m:
+                m = re.search(
+                    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\']' +
+                    re.escape(nome) + r'["\']', pagina, re.I)
+            if m:
+                return html.unescape(m.group(1)).strip()
+        return ""
+    imagem = meta("og:image", "og:image:url", "twitter:image", "twitter:image:src")
+    if imagem:
+        imagem = urllib.parse.urljoin(url_final, imagem)
+    if not imagem.startswith(("http://", "https://")) or re.search(
+            r"(1x1|pixel|tracking|spacer|logo|icon|avatar)", imagem, re.I):
+        return
+    credito = meta("author", "article:author", "twitter:creator", "dc.creator")
+    noticia["imagem"] = imagem
+    noticia["imagem_credito"] = (
+        f"Foto: {credito} · {noticia['fonte']}" if credito and credito.lower() not in noticia["fonte"].lower()
+        else f"Foto: {noticia['fonte']}")
+
+
+def enriquecer_imagens(noticias):
+    """Card nunca sem foto: sem imagem do feed, busca a da matéria original."""
+    pendentes = [n for n in noticias if not n.get("imagem")]
+    if pendentes:
+        with ThreadPoolExecutor(max_workers=8) as pool:
+            list(pool.map(buscar_imagem_original, pendentes))
+    for n in noticias:
+        n.setdefault("imagem_credito", f"Foto: {n['fonte']}" if n.get("imagem") else "")
+
+
 def _chave_link(link):
     return (link or "").split("?")[0].split("#")[0].rstrip("/").lower()
 
@@ -487,6 +561,7 @@ def main():
         print("ERRO: nenhum feed RSS respondeu; dados.json anterior mantido.", file=sys.stderr)
         return 1
     selecionadas = selecionar(noticias)
+    enriquecer_imagens(selecionadas)
     if not selecionadas:
         print("ERRO: nenhuma notícia encontrada; dados.json anterior mantido.", file=sys.stderr)
         return 1

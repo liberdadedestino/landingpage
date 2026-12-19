@@ -46,7 +46,7 @@ h2::before{content:"";display:block;width:56px;height:5px;border-radius:99px;bac
 .card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(143,10,32,.14)}
 .card.destaque{border:2px solid var(--dourado)}
 .card .foto{position:relative}
-.card .foto img{height:190px;width:100%;object-fit:cover}
+.card .foto img{height:190px;width:100%;object-fit:cover;background:#fff}
 .card .foto .credito{position:absolute;right:.5rem;bottom:.4rem;font-size:.62rem;color:#fff;background:rgba(0,0,0,.45);padding:.1rem .45rem;border-radius:99px}
 .card .corpo{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
 .meta{font-size:.78rem;color:var(--muted);display:flex;flex-wrap:wrap;gap:.4rem;align-items:center}
@@ -267,16 +267,16 @@ let noticias=[],categoriaAtiva="Todas";
 function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 function linkSeguro(u){return /^https?:\/\//i.test(u||"")?u:"#";}
 function fotoNoticia(n){
-  if(n.imagem&&/^https?:\/\//i.test(n.imagem)&&!FOTOS_USADAS.has(n.imagem)){
-    FOTOS_USADAS.add(n.imagem);return{img:n.imagem,credito:"Foto: "+n.fonte};}
-  // Foto ilustrativa SÓ se a cidade/tema da matéria corresponder à foto.
-  // Sem correspondência verificada: card sem foto (nunca cidade errada).
+  if(n.imagem&&/^https?:\/\//i.test(n.imagem)){
+    FOTOS_USADAS.add(n.imagem);return{img:n.imagem,credito:n.imagem_credito||("Foto: "+n.fonte)};}
+  // 2) Foto ilustrativa SÓ se a cidade/tema corresponder (nunca cidade errada).
+  // A foto da matéria original (feed/og:image do scraper) já teve prioridade.
   const txt=((n.titulo||"")+" "+(n.resumo||"")+" "+(n.regiao||"")).toLowerCase();
   const ALIAS={"blumenau":["blumenau","oktoberfest","vila germânica","vila germanica","sommerfest"],
     "pomerode":["pomerode","osterfest","enxaimel"],
     "penha":["penha","beto carrero"],
     "balneário camboriú":["balneário camboriú","balneario camboriu","fg big wheel"],
-    "florianópolis":["florianópolis","florianopolis","floripa","ponte hercílio luz"],
+    "florianópolis":["florianópolis","florianopolis","floripa","ponte hercílio luz","lagoa da conceição","norte da ilha","sapiens parque"],
     "itapema":["itapema","píer oporto","pier oporto","it! wheel"],
     "bombinhas":["bombinhas"],
     "garopaba":["garopaba","praia do rosa"],
@@ -295,15 +295,17 @@ function fotoNoticia(n){
     const chave=Object.keys(ALIAS).find(k=>d.nome.toLowerCase().includes(k));
     if(!chave)continue;
     if(ALIAS[chave].some(a=>txt.includes(a))){
-      if(FOTOS_USADAS.has(d.img))return null; // já usada: sem foto, nunca outra cidade
-      FOTOS_USADAS.add(d.img);
+      FOTOS_USADAS.add(d.img); // já usada: repete a certa, nunca outra cidade
       return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · "+d.credito};}}
-  return null;
+  // 3) Ilustrativa temática da categoria (sem nomear cidade) — nunca sem foto.
+  const tema=FOTO_TEMA[n.categoria];
+  if(tema)return{img:tema.img,credito:"Foto ilustrativa · Wikimedia Commons"};
+  return{img:"logo-guia-sc.png",credito:"Guia SC Turismo",marca:true};
 }
 function cardHTML(n,edicao){
   const f=fotoNoticia(n),oficial=/\(oficial\)/.test(n.fonte||"");
   return '<article class="card'+(n.relevancia==="Alta"?" destaque":"")+'">'+
-    (f?'<div class="foto"><img src="'+esc(f.img)+'" alt="'+esc(n.titulo)+'" loading="lazy" onerror="this.parentNode.style.display=\'none\'">'+'<span class="credito">'+esc(f.credito)+"</span></div>":"")+
+    (f?'<div class="foto"><img src="'+esc(f.img)+'" alt="'+esc(n.titulo)+'" loading="lazy" onerror="this.onerror=null;this.src=\'logo-guia-sc.png\'">'+'<span class="credito">'+esc(f.credito)+"</span></div>":"")+
     '<div class="corpo"><div class="meta"><span class="selo">'+esc(n.categoria)+"</span>"+
     (n.relevancia==="Alta"?'<span class="selo alta">Destaque</span>':"")+
     (oficial?'<span class="selo oficial">Fonte oficial</span>':"")+
