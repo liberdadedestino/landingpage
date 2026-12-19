@@ -269,17 +269,36 @@ function linkSeguro(u){return /^https?:\/\//i.test(u||"")?u:"#";}
 function fotoNoticia(n){
   if(n.imagem&&/^https?:\/\//i.test(n.imagem)&&!FOTOS_USADAS.has(n.imagem)){
     FOTOS_USADAS.add(n.imagem);return{img:n.imagem,credito:"Foto: "+n.fonte};}
-  const pool=(FOTO_REGIAO[n.regiao]||[]).slice();
-  const resto=DESTINOS.map((d,i)=>i).filter(i=>!pool.includes(i));
-  const ordem=pool.concat(resto);
-  let i=hashTexto(n.titulo||n.link||"")%Math.max(ordem.length,1);
-  for(let k=0;k<ordem.length;k++){const d=DESTINOS[ordem[(i+k)%ordem.length]];
-    if(d&&!FOTOS_USADAS.has(d.img)){FOTOS_USADAS.add(d.img);
+  // Foto ilustrativa SÓ se a cidade/tema da matéria corresponder à foto.
+  // Sem correspondência verificada: card sem foto (nunca cidade errada).
+  const txt=((n.titulo||"")+" "+(n.resumo||"")+" "+(n.regiao||"")).toLowerCase();
+  const ALIAS={"blumenau":["blumenau","oktoberfest","vila germânica","vila germanica","sommerfest"],
+    "pomerode":["pomerode","osterfest","enxaimel"],
+    "penha":["penha","beto carrero"],
+    "balneário camboriú":["balneário camboriú","balneario camboriu","fg big wheel"],
+    "florianópolis":["florianópolis","florianopolis","floripa","ponte hercílio luz"],
+    "itapema":["itapema","píer oporto","pier oporto","it! wheel"],
+    "bombinhas":["bombinhas"],
+    "garopaba":["garopaba","praia do rosa"],
+    "urubici":["urubici","corvo branco","morro da igreja"],
+    "serra do rio do rastro":["rio do rastro","bom jardim da serra","lauro müller","lauro muller"],
+    "são joaquim":["são joaquim","sao joaquim"],
+    "laguna":["laguna","farol de santa marta"],
+    "joinville":["joinville","festival de dança","festival de danca"],
+    "chapecó":["chapecó","chapeco"],
+    "itajaí":["itajaí","itajai"],"criciúma":["criciúma","criciuma"],
+    "jaraguá do sul":["jaraguá do sul","jaragua do sul"],
+    "rio do sul":["rio do sul"],"timbó":["timbó","timbo"],
+    "canoinhas":["canoinhas"],"caçador":["caçador","cacador"]};
+  const todas=DESTINOS.concat(FOTOS_EXTRA);
+  for(const d of todas){
+    const chave=Object.keys(ALIAS).find(k=>d.nome.toLowerCase().includes(k));
+    if(!chave)continue;
+    if(ALIAS[chave].some(a=>txt.includes(a))){
+      if(FOTOS_USADAS.has(d.img))return null; // já usada: sem foto, nunca outra cidade
+      FOTOS_USADAS.add(d.img);
       return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · "+d.credito};}}
-  for(let k=0;k<FOTOS_EXTRA.length;k++){const d=FOTOS_EXTRA[(i+k)%FOTOS_EXTRA.length];
-    if(!FOTOS_USADAS.has(d.img)){FOTOS_USADAS.add(d.img);
-      return{img:d.img,credito:"Foto ilustrativa: "+d.nome+" · "+d.credito};}}
-  return null; // nunca repetir imagem
+  return null;
 }
 function cardHTML(n,edicao){
   const f=fotoNoticia(n),oficial=/\(oficial\)/.test(n.fonte||"");
