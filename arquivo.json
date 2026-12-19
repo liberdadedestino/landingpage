@@ -1,7 +1,7 @@
 {
     "atualizado_em": "19/12/2026 às 07:56",
     "retencao_dias": 30,
-    "total": 57,
+    "total": 52,
     "itens": [
         {
             "id": 2,
@@ -108,19 +108,6 @@
             "edicao": "2026-12-19"
         },
         {
-            "id": 11,
-            "fonte": "Prefeitura de Pomerode (oficial)",
-            "regiao": "Pomerode",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Mais mobilidade: acesso ao Morro da Turquia recebe concretagem e alargamento da via - pomerode.sc.gov.br",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSjdFQ3RnZVZLZzBZOUR1UEZCNHNOdXpoQllwaEI0VDNKUnZBR2tHalhQTVFwcHdnMlA4XzczSWY1MDhhM2pkdEVZelZZd3FOQjMzUG5hQkkybXVVbHk5dUhfWDRpY2s2MHN6OHlRNkJ1N05uTS1lS0RLcGUzbDkwTFByazRDZXV5NFByWFNfS2FNMnI0eS16dUxZWlczOXBROEZ4eEowSzV4YjZSWG5RTkJCTDNsaFFZY0NYUnQ3aV92dlQ0b0JLRw?oc=5",
-            "imagem": "",
-            "data": "18/12/2026 às 13:44",
-            "relevancia": "Alta",
-            "edicao": "2026-12-19"
-        },
-        {
             "id": 12,
             "fonte": "ND Mais",
             "regiao": "Estadual",
@@ -195,32 +182,6 @@
             "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0ZZWGN5UzV0TGFhM2NQbTl1OHNDVjFyam02TDlZaXZTazNoYmlVUzhwUEhKMVcwTFJmeEVtd2M2WGNaU21sSnZ1dU9hX19Zb3BTMlN5NjNqQjhlTEc3M2c0QnRKSkNYY2NaZkY2OS1FU3AzSkZwWUhiNFN3R0dmdDRsNTVXRmE0SGV4ZEFPMnBBa285UGxGNnhzU3o2WFR4eEhXd254T21fY2VrbHhRZTNfMFh6N3RBZ2M2NFdwUTRMd1Vi?oc=5",
             "imagem": "",
             "data": "17/12/2026 às 11:34",
-            "relevancia": "Alta",
-            "edicao": "2026-12-19"
-        },
-        {
-            "id": 19,
-            "fonte": "Governo de SC / Setur (oficial)",
-            "regiao": "Estadual",
-            "categoria": "Natureza",
-            "titulo": "BOLETIM - No aniversário do Sapiens Parque, governador destaca momento de expansão e inaugura auditório - Santa Catarina",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbmlmQlFERDd6a05aXzJFQVNrcE1OeW1JVEp3QThlLVkySGtaZkVsVFcwU3RzVzhkMXNtX3d2Yk11NS0tcE1hVHY0ZDZGSlVFVUk2dWVESmRmV0xyV19rdDlUeGNWMVJhREZOempKZEpNeUMwbzBGYURDWWM0elQxMEw0Q0haQjlTb2Rtc2lRU0F4VVFYcS1sWEFKc3ZFaDVObzR3WkdjMV92UWRsdlpHTWxDZGM0R2FrUUZ6V29CZmZtRElJZjBN?oc=5",
-            "imagem": "",
-            "data": "16/12/2026 às 12:35",
-            "relevancia": "Alta",
-            "edicao": "2026-12-19"
-        },
-        {
-            "id": 20,
-            "fonte": "Governo de SC / Setur (oficial)",
-            "regiao": "Serra Catarinense",
-            "categoria": "Natureza",
-            "titulo": "Governo de Santa Catarina detalha logística, estrutura e operação especial de trânsito para a inauguração da Serra do Corvo Branco - Santa Catarina",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNMTlRZTJRZXdQREZ0c1o5bEd3RlI4UlBDWERGaUlhbGgtS3IzTzhCYkdQaUdBSzNid1l4bklGa1ZHM2FzY21YMXotZlcxY0ZKU1k1REZldHZHM1l3UklISlZqcEdaQU04R3FhVnctUTcyN0xscEcxLUplclFGU2hrUnFXMXhPQXc5ZHBhd3QzVkx5NnUxWjJzbFJxNUlXWWlhTVB6OF9Iam5iTmVZUXJZR2U3S09wNm96N2l4bGtWLTFlYXFLNkJFbTRuWXl3VXo2Ylp6M0NZYlBsTUtmTWxRRXByWU4wcWE4ZDhkeDJB?oc=5",
-            "imagem": "",
-            "data": "10/12/2026 às 14:47",
             "relevancia": "Alta",
             "edicao": "2026-12-19"
         },
@@ -394,19 +355,6 @@
             "edicao": "2026-12-18"
         },
         {
-            "id": 16,
-            "fonte": "Santa Catarina",
-            "regiao": "Estadual",
-            "categoria": "Natureza",
-            "titulo": "No aniversário do Sapiens Parque, governador destaca momento de expansão e inaugura auditório",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPek1rOFQ3cVZXaG5lM3B3b0NHQjQwdlNhYWI3VU9Wb19qZXRLXzhqUlN2SXc3dnpPTzRHVi1mUmZORl9GUDVTZXgxZE8tWEV0blJ2LVNBYnV4bEFXd2hrUkNmdkhZOVQzWUlaYS1RdHlaV1RmMTdvam5CdjVvNkhsYkNJUlVQS05kUHg4YWVDd3l1Y1BwU3l1emNxbVJtTzgyeWg4bGhOZU56eElrd3F1MU9KMDRGYTFwdTFBcw?oc=5",
-            "imagem": "",
-            "data": "16/12/2026 às 11:25",
-            "relevancia": "Alta",
-            "edicao": "2026-12-18"
-        },
-        {
             "id": 19,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
@@ -494,19 +442,6 @@
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9pT2hYeWJ1ZEs1a2pCaXVSOW5reFl1d093YmFVVEdfV0cyTTg2M2NSd2o3cEU2bTdiM2dYWkJnTUFkMTBTWXN0eWxWeGUwTW8?oc=5",
             "imagem": "",
             "data": "17/12/2026 às 14:30",
-            "relevancia": "Alta",
-            "edicao": "2026-12-18"
-        },
-        {
-            "id": 16,
-            "fonte": "Deolhonailha",
-            "regiao": "Grande Floripa",
-            "categoria": "Natureza",
-            "titulo": "Sapiens Parque completa 24 anos em Florianópolis e inaugura auditório do InPETU Hub",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSGowQVJrWmd1eW5LZ1RnRU1tdnFIdWxYdDctaG9sZGI5SzhRM1dkN21yMmdCbzZHV01ReS1jVHZ6OGFEQV9MLXJSaTluWEhIX2VkcHB5NW53TEstWHQwNTQyNGl1SThKWVVsa2JneTZJTGR5a3BVak12V1lEQW5VMXFEM0E1OUVVaEEyNEgzYmliZmJfWkpoSHBHMUM5a25pS2g2aXUwOUM3NGhZNnkzV1hRMDZRbFhXaTUwVFhHSQ?oc=5",
-            "imagem": "",
-            "data": "16/12/2026 às 12:03",
             "relevancia": "Alta",
             "edicao": "2026-12-18"
         },

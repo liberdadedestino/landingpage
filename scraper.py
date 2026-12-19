@@ -213,7 +213,9 @@ PALAVRAS_FORA_DE_TURISMO = [
     "assassinato", "campeonato", "escolinha", "escolinhas", "recesso",
     "defesa civil", "concurso público", "guarda municipal", "licitação",
     "edital de chamamento", "restrição de trânsito", "interdição",
-    "combate policial", "o que você precisa saber",
+    "combate policial", "o que você precisa saber", "concretagem",
+    "alargamento da via", "boletim", "governador", "sapiens parque",
+    "operação especial de trânsito", "logística de trânsito",
 ]
 
 
