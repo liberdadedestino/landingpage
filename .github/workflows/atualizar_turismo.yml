@@ -2,8 +2,10 @@ name: Atualizacao Diaria Guia SC Turismo
 
 on:
   schedule:
-    # 09:00 UTC = 06:00 horário de Brasília
-    - cron: '0 9 * * *'
+    # 09:07 UTC = 06:07 horário de Brasília (fora do topo da hora, menos atraso no GitHub Actions)
+    - cron: '7 9 * * *'
+    # Reserva: 10:07 UTC = 07:07 horário de Brasília, caso a primeira seja atrasada/derrubada
+  - cron: '7 10 * * *'
   workflow_dispatch:
 
 permissions:
