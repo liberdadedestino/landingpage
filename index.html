@@ -12,8 +12,8 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;b
 a{color:var(--vermelho)}img{max-width:100%;display:block}
 .topbar{background:var(--branco);border-bottom:3px solid var(--vermelho);position:sticky;top:0;z-index:20;box-shadow:0 4px 24px rgba(143,10,32,.08)}
 .topo{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;padding:.8rem 1rem}
-.logo{font-weight:900;font-size:1.9rem;line-height:1.05;letter-spacing:-.02em;color:var(--grafite)}
-.logo span{color:var(--vermelho)} .logo small{display:block;font-size:.62rem;letter-spacing:.34em;white-space:nowrap;text-transform:uppercase;color:var(--muted);font-weight:700}
+.logo{font-weight:900;font-size:2.1rem;line-height:1.05;letter-spacing:-.02em;color:var(--grafite)}
+.logo span{color:var(--vermelho)} .logo>div{display:inline-block}.logo small{display:block;font-size:.58rem;letter-spacing:.16em;white-space:nowrap;text-transform:uppercase;color:var(--muted);font-weight:700;text-align:justify;text-align-last:justify}
 nav a{color:var(--grafite);text-decoration:none;margin-left:1.1rem;font-size:.95rem;font-weight:600}
 nav a:hover{color:var(--vermelho)}
 .hero{position:relative;color:#fff;overflow:hidden;background:var(--vermelho-escuro)}
@@ -100,10 +100,10 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 @keyframes ticker{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.ticker{overflow-x:auto}.ticker-trilho{animation:none}}
 .clima-wrap{grid-template-columns:280px 1fr!important;gap:1rem}
-.clima-grade{grid-template-columns:repeat(5,1fr)!important;gap:.7rem}@media(max-width:1000px){.clima-grade{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))!important}}
-.clima-card{padding:.8rem!important}
+.clima-grade{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:.6rem;width:100%}@media(max-width:1000px){.clima-grade{grid-template-columns:repeat(auto-fit,minmax(min(180px,100%),1fr))!important}}
+.clima-card{padding:.7rem!important;min-width:0;overflow:hidden}.clima-card h3,.clima-card .cidade,.clima-card .cond{overflow-wrap:break-word}.clima-card td,.clima-card th{overflow-wrap:break-word}
 .clima-card .agora{font-size:1.5rem!important}
-.clima-card table{font-size:.8rem!important}
+.clima-card table{font-size:.72rem!important;table-layout:fixed}.clima-card th,.clima-card td{padding:.25rem .1rem!important}
 .mapa-sc svg{max-height:240px}
 .busca-cidade{display:flex;gap:.5rem;flex-wrap:wrap;margin:.8rem 0}
 .busca-cidade input{flex:1;min-width:200px}
