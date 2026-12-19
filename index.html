@@ -190,14 +190,10 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
   </section>
 
   <section id="newsletter" class="newsletter-box">
-    <h2>Newsletter do Guia SC</h2>
-    <p class="sub">Receba as novidades de turismo, eventos e natureza de Santa Catarina no seu e-mail.</p>
-    <form id="newsletter-form" style="display:flex;flex-wrap:wrap;gap:.5rem;max-width:680px">
-      <input class="busca" style="flex:1;min-width:160px;margin:0" type="text" name="nome" placeholder="Seu nome" autocomplete="name">
-      <input class="busca" style="flex:2;min-width:220px;margin:0" type="email" name="email" placeholder="Seu e-mail" autocomplete="email" required>
-      <button class="btn primario" type="submit">Quero assinar</button>
-    </form>
-    <p class="sub" id="newsletter-msg" aria-live="polite"></p>
+    <h2>Sexta em SC — a revista do Guia SC Turismo</h2>
+    <p class="sub">Toda sexta-feira, uma revista de turismo de Santa Catarina no seu e-mail: as melhores e mais importantes notícias dos últimos 7 dias, eventos do fim de semana e roteiros rápidos. Grátis, sem spam.</p>
+    <p style="margin:1rem 0 .4rem"><a class="btn primario" style="display:inline-block;text-decoration:none" href="https://docs.google.com/forms/d/e/1FAIpQLSc3mcLrfzh2rN-Mu4Sf-CPRLtqoOU5aCJP5W7AVk7gbGkMjLw/viewform" target="_blank" rel="noopener">Quero assinar grátis</a></p>
+    <p class="sub">Só nome, WhatsApp, e-mail e cidade/estado. Cancele quando quiser respondendo SAIR.</p>
   </section>
 
   <section id="parcerias">
@@ -469,21 +465,6 @@ fetch("dados.json",{cache:"no-store"})
   }
   atualizar();setInterval(atualizar,60000);
 })();
-// Newsletter: cole o endpoint do provedor quando Luiz conectar a conta.
-// Vazio = guarda interesse só neste aparelho, sem fingir assinatura.
-const NEWSLETTER_ENDPOINT="";
-document.getElementById("newsletter-form").addEventListener("submit",async e=>{
-  e.preventDefault();
-  const fd=new FormData(e.target);
-  const nome=String(fd.get("nome")||"").trim(),email=String(fd.get("email")||"").trim();
-  const msg=document.getElementById("newsletter-msg");
-  if(!NEWSLETTER_ENDPOINT){
-    try{localStorage.setItem("guia-sc-newsletter",JSON.stringify({nome,email,em:new Date().toISOString()}));}catch(err){}
-    msg.textContent="Interesse registrado neste aparelho! A newsletter ainda está sendo conectada — em breve você poderá confirmar a assinatura de verdade.";
-    return;
-  }
-  try{
-    const r=await fetch(NEWSLETTER_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({nome,email})});
     msg.textContent=r.ok?"Assinatura registrada! Confira seu e-mail para confirmar.":"Não deu para assinar agora — tente de novo em instantes.";
     if(r.ok)e.target.reset();
   }catch(err){msg.textContent="Não deu para assinar agora — tente de novo em instantes.";}
