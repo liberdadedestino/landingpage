@@ -12,8 +12,8 @@ body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;b
 a{color:var(--vermelho)}img{max-width:100%;display:block}
 .topbar{background:var(--branco);border-bottom:3px solid var(--vermelho);position:sticky;top:0;z-index:20;box-shadow:0 4px 24px rgba(143,10,32,.08)}
 .topo{max-width:1180px;margin:auto;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:space-between;padding:.8rem 1rem}
-.logo{font-weight:900;font-size:1.45rem;letter-spacing:-.02em;color:var(--grafite)}
-.logo span{color:var(--vermelho)} .logo small{display:block;font-size:.62rem;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);font-weight:700}
+.logo{font-weight:900;font-size:1.9rem;line-height:1.05;letter-spacing:-.02em;color:var(--grafite)}
+.logo span{color:var(--vermelho)} .logo small{display:block;font-size:.62rem;letter-spacing:.34em;white-space:nowrap;text-transform:uppercase;color:var(--muted);font-weight:700}
 nav a{color:var(--grafite);text-decoration:none;margin-left:1.1rem;font-size:.95rem;font-weight:600}
 nav a:hover{color:var(--vermelho)}
 .hero{position:relative;color:#fff;overflow:hidden;background:var(--vermelho-escuro)}
@@ -193,7 +193,6 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
     <h2>Sexta em SC — a revista do Guia SC Turismo</h2>
     <p class="sub">Toda sexta-feira, uma revista de turismo de Santa Catarina no seu e-mail: as melhores e mais importantes notícias dos últimos 7 dias, eventos do fim de semana e roteiros rápidos. Grátis, sem spam.</p>
     <p style="margin:1rem 0 .4rem"><a class="btn primario" style="display:inline-block;text-decoration:none" href="https://docs.google.com/forms/d/e/1FAIpQLSc3mcLrfzh2rN-Mu4Sf-CPRLtqoOU5aCJP5W7AVk7gbGkMjLw/viewform" target="_blank" rel="noopener">Quero assinar grátis</a></p>
-    <p class="sub">Só nome, WhatsApp, e-mail e cidade/estado. Cancele quando quiser respondendo SAIR.</p>
   </section>
 
   <section id="parcerias">
@@ -221,7 +220,7 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 </main>
 <footer>
   <div class="wrap">
-    <p><img src="logo-guia-sc.png" alt="" style="height:54px;width:auto;vertical-align:middle;margin-right:.5rem"><strong>Guia SC Turismo</strong> — Conectando pessoas a destinos! 📍 EDT. <a href="https://www.instagram.com/destinoliberdade/" target="_blank" rel="noopener">@destinoliberdade</a></p>
+    <div style="display:flex;align-items:center;gap:.8rem"><img src="logo-guia-sc.png" alt="Logo Guia SC Turismo" style="height:64px;width:auto"><div style="text-align:left"><strong style="font-size:1.35rem">Guia SC Turismo</strong><div>Conectando pessoas a destinos! 📍 EDT. <a href="https://www.instagram.com/destinoliberdade/" target="_blank" rel="noopener">@destinoliberdade</a></div></div><a href="admin.html" aria-label="Área restrita" title="Área restrita" style="margin-left:auto;font-size:1.6rem;text-decoration:none">🔒</a></div>
     <p>
       <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">Instagram</a> ·
       <a href="https://www.facebook.com/guiascturismo" target="_blank" rel="noopener">Facebook</a> ·
@@ -465,10 +464,6 @@ fetch("dados.json",{cache:"no-store"})
   }
   atualizar();setInterval(atualizar,60000);
 })();
-    msg.textContent=r.ok?"Assinatura registrada! Confira seu e-mail para confirmar.":"Não deu para assinar agora — tente de novo em instantes.";
-    if(r.ok)e.target.reset();
-  }catch(err){msg.textContent="Não deu para assinar agora — tente de novo em instantes.";}
-});
 </script>
 <script src="monetizacao.js" defer></script>
 </body>
