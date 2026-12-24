@@ -163,12 +163,34 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 </style>
 <link rel="icon" type="image/png" href="logo-guia-sc.png">
 <meta name="google-adsense-account" content="ca-pub-7045596716232854">
+
+<style id="premium-descubra">
+.hero .conteudo{padding:5.2rem 1rem 4.2rem}
+.hero h1{font-size:clamp(2.6rem,7vw,4.6rem)}
+.hero-busca{display:flex;gap:.5rem;max-width:640px;margin-top:1.4rem;background:rgba(255,255,255,.96);padding:.45rem;border-radius:999px;box-shadow:0 18px 44px rgba(0,0,0,.25)}
+.hero-busca input{flex:1;border:0;background:transparent;padding:.7rem 1rem;font-size:1rem;min-width:0}
+.hero-busca input:focus{outline:none}
+.hero-busca button{border:0;background:var(--vermelho);color:#fff;font-weight:800;border-radius:999px;padding:.7rem 1.4rem;cursor:pointer}
+section{animation:sobe .7s ease both}
+@keyframes sobe{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){section{animation:none}}
+.eventos-trilho{display:flex;gap:1rem;overflow-x:auto;padding:.4rem .2rem 1.1rem;scroll-snap-type:x mandatory}
+.evento-card{min-width:280px;max-width:280px;scroll-snap-align:start;background:#fff;border:1px solid var(--linha);border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(34,36,42,.09);display:flex;flex-direction:column}
+.evento-topo{background:linear-gradient(135deg,var(--vermelho-escuro),var(--vermelho-vivo));color:#fff;padding:1.1rem}
+.evento-data{font-size:1.55rem;font-weight:900;line-height:1.05}
+.evento-preco{display:inline-block;margin-top:.5rem;background:#fff;color:var(--vermelho-escuro);font-weight:800;font-size:.78rem;border-radius:999px;padding:.18rem .65rem}
+.evento-corpo{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.evento-corpo h3{margin:0;font-size:1.05rem;line-height:1.35}
+.evento-corpo p{margin:0;color:var(--muted);font-size:.92rem;flex:1}
+.grade{scroll-behavior:smooth}
+@media(max-width:640px){.hero-busca{border-radius:20px;flex-direction:column}.evento-card{min-width:240px}}
+</style>
 </head>
 <body>
 <div class="topbar"><div class="topo">
   <div class="logo" style="display:flex;align-items:center;gap:.55rem"><img src="logo-guia-sc.png" alt="Logo Guia SC Turismo" style="height:46px;width:auto"><svg width="340" height="60" viewBox="0 0 340 60" role="img" aria-label="Guia SC Turismo — Conectando pessoas a destinos" style="display:block"><text x="0" y="30" textLength="340" lengthAdjust="spacingAndGlyphs" style="font:900 34px system-ui,sans-serif;fill:var(--grafite)">Guia <tspan fill="#c8102e">SC</tspan> Turismo</text><text x="0" y="52" textLength="340" lengthAdjust="spacingAndGlyphs" style="font:700 11.5px system-ui,sans-serif;letter-spacing:1px;fill:var(--muted)">CONECTANDO PESSOAS A DESTINOS</text></svg></div>
   <nav>
-    <a href="#alertas">⚠️ Alertas</a><a href="#hoje">Hoje em SC</a><a href="#mapa">🗺️ Mapa</a><a href="#video">Vídeo</a><a href="#parcerias">Parcerias</a>
+    <a href="#alertas">⚠️ Alertas</a><a href="#eventos">Eventos</a><a href="#hoje">Hoje em SC</a><a href="#mapa">🗺️ Mapa</a><a href="#video">Vídeo</a><a href="#parcerias">Parcerias</a>
     <a href="https://www.instagram.com/guiascturismo/" target="_blank" rel="noopener">Instagram</a>
   </nav>
 </div></div>
@@ -183,6 +205,7 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
       <span class="atualizado" id="contador" hidden></span>
     </div>
   </div>
+  <form class="hero-busca" id="hero-busca"><input id="hero-busca-input" type="search" placeholder="Para onde você quer ir em SC? Cidade, praia, festa…" aria-label="Buscar destino ou evento"><button type="submit">Explorar</button></form>
   <span class="credito-foto">Foto: Jessi.PJ, via Wikimedia Commons (Balneário Camboriú)</span>
 </header>
 <div class="faixa" aria-label="Destinos em destaque">
@@ -194,7 +217,13 @@ footer .wrap{max-width:1180px;margin:auto}footer a{color:#ffb3bc;font-weight:600
 <div class="ticker" aria-label="Previsão das próximas 24 horas em Santa Catarina"><div class="ticker-trilho" id="ticker">Carregando previsão das próximas 24h…</div></div>
 <main>
 
-  <section id="hoje">
+  
+<section id="eventos">
+<h2>Eventos em Santa Catarina</h2>
+<p class="sub">Próximos eventos do calendário oficial do turismo catarinense — 127 eventos listados no portal Descubra SC. Fonte: <a href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Descubra SC · Governo de Santa Catarina</a>, consultado em 23/12/2026. Confirme data e preço na página oficial antes de ir.</p>
+<div class="eventos-trilho" aria-label="Carrossel de eventos"><article class="evento-card"><div class="evento-topo"><div class="evento-data">Até 05 jan</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>Viva o Natal Balneário Camboriú</h3><p><strong>Balneário Camboriú · Costa Verde & Mar</strong><br>A orla iluminada e a programação natalina da cidade mais vertical do litoral.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">Até 03 jan</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>Natal em Pomerode</h3><p><strong>Pomerode · Vale Europeu</strong><br>Tradição alemã, decoração e clima de vila europeia no coração do Vale.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">Até 09 jan</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>Natal em Blumenau</h3><p><strong>Blumenau · Vale Europeu</strong><br>Vila Germânica em clima natalino, com feira, luzes e gastronomia típica.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">25 dez – 30 jan</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>Arena Verão · Navegantes</h3><p><strong>Navegantes · Costa Verde & Mar</strong><br>Programação de verão na praia: esporte, shows e atividades para a família.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">26 dez</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>26ª Corrida de São Silvelho</h3><p><strong>Laguna · Encantos do Sul</strong><br>A corrida de fim de ano do centro histórico de Anita Garibaldi.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">26–27 dez</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>4º Festival Cervejeiro Navega Beer</h3><p><strong>Navegantes · Costa Verde & Mar</strong><br>Cervejas artesanais catarinenses e gastronomia à beira-mar.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">27 dez</div><span class="evento-preco">R$ 225</span></div><div class="evento-corpo"><h3>Verão Palhoça 2027 · Abertura</h3><p><strong>Palhoça · Grande Florianópolis</strong><br>Abertura oficial da temporada nas praias do sul da Grande Floripa.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">30–31 dez</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>Réveillon em Blumenau</h3><p><strong>Blumenau · Vale Europeu</strong><br>Virada de ano no Vale Europeu, com festa na Vila Germânica.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">31 dez</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>Réveillon 2026/2027 · Florianópolis</h3><p><strong>Florianópolis · Grande Florianópolis</strong><br>Fogos e festa da virada na Ilha da Magia.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">13–24 jan</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>42ª Festa Pomerana</h3><p><strong>Pomerode · Vale Europeu</strong><br>A maior festa de Pomerode: chope, desfiles, música e tradição alemã.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">21–22 jan</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>Sommer Festival</h3><p><strong>Blumenau · Vale Europeu</strong><br>O verão da Vila Germânica, com cerveja artesanal e shows.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article><article class="evento-card"><div class="evento-topo"><div class="evento-data">04–08 fev</div><span class="evento-preco">GRÁTIS</span></div><div class="evento-corpo"><h3>Carnaval de Floripa 2027</h3><p><strong>Florianópolis · Grande Florianópolis</strong><br>Escolas de samba, blocos e a festa mais animada da Ilha.</p><a class="btn secundario" href="https://descubra.sc.gov.br" target="_blank" rel="noopener">Ver no portal oficial</a></div></article></div>
+</section>
+<section id="hoje">
     <h2>Hoje em SC</h2>
     <p class="sub">Destaques e novidades do setor, atualizados toda manhã com fontes oficiais e da imprensa. </p>
     <div class="filtros" id="filtros" role="group" aria-label="Filtrar por categoria">
@@ -614,5 +643,9 @@ fetch("dados.json",{cache:"no-store"})
 })();
 </script>
 <script src="monetizacao.js" defer></script>
+
+<script>
+document.getElementById("hero-busca").addEventListener("submit",function(e){e.preventDefault();var q=document.getElementById("hero-busca-input").value;var b=document.getElementById("busca");if(b){b.value=q;b.dispatchEvent(new Event("input"));}document.getElementById("hoje").scrollIntoView({behavior:"smooth"});});
+</script>
 </body>
 </html>
