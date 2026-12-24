@@ -216,6 +216,10 @@ PALAVRAS_FORA_DE_TURISMO = [
     "combate policial", "o que você precisa saber", "concretagem",
     "alargamento da via", "boletim", "governador", "sapiens parque",
     "operação especial de trânsito", "logística de trânsito",
+    "paraná", "parana", "rio grande do sul", "furto", "furtos", "furtado",
+    "uti", "utis", "motolância", "motolancia", "forças de segurança",
+    "forcas de seguranca", "bem-estar animal", "certificação", "certificacao",
+    "empregos", "rs terá", "segurança e trânsito", "serviços de saúde", "secretaria municipal", "meio ambiente e desenvolvimento sustentável",
 ]
 
 
@@ -346,6 +350,14 @@ def selecionar(noticias):
             escolhidas.add(id(n))
     # Destaques (Alta) primeiro na página, depois por data.
     selecionadas.sort(key=lambda n: (n["relevancia"] == "Alta", n["_dt"]), reverse=True)
+    # Giro de regiões (Luiz, 18/12): nunca duas seguidas da mesma região
+    # quando houver alternativa na fila.
+    ordenadas, resto = [], list(selecionadas)
+    while resto:
+        ultima = ordenadas[-1]["regiao"] if ordenadas else None
+        idx = next((i for i, n in enumerate(resto) if n["regiao"] != ultima), 0)
+        ordenadas.append(resto.pop(idx))
+    selecionadas = ordenadas
     resultado = []
     for i, n in enumerate(selecionadas, start=1):
         n = dict(n)
