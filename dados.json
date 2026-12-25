@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "23/12/2026 às 22:12",
+    "atualizado_em": "25/12/2026 às 08:08",
     "top_tags": [
         {
             "tag": "#BalnearioCamboriu",
@@ -7,7 +7,7 @@
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#Florianopolis",
+            "tag": "#Blumenau",
             "volume": "Alto",
             "tendencia": "🔥 Alta"
         },
@@ -17,17 +17,22 @@
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#Blumenau",
+            "tag": "#Florianopolis",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#TurismoSC",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#OktoberfestBlumenau",
             "volume": "Médio",
             "tendencia": "↗️ Subindo"
         },
         {
             "tag": "#NaturezaSC",
-            "volume": "Médio",
-            "tendencia": "↗️ Subindo"
-        },
-        {
-            "tag": "#TurismoSC",
             "volume": "Médio",
             "tendencia": "↗️ Subindo"
         },
@@ -45,16 +50,71 @@
             "tag": "#BetoCarrero",
             "volume": "Baixo",
             "tendencia": "↔️ Estável"
-        },
-        {
-            "tag": "#OktoberfestBlumenau",
-            "volume": "Baixo",
-            "tendencia": "↔️ Estável"
         }
     ],
     "noticias": [
         {
             "id": 1,
+            "fonte": "Aconteceu em Joinville",
+            "regiao": "Estadual",
+            "categoria": "Eventos",
+            "titulo": "Retrospectiva 2026: Fundação Catarinense de Cultura destaca alcance do Festival Santa Catarina Canta e investimentos no setor",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbHdhRm9lcElDaHpvVm9Qb0o0Y2Vtd2dIa0tHbzRNbGRidXBJSzYzZzE3ZjR3SWhwUW55UjFYNU1EM3owYWZEaVNWZnVuQWJDMzdkWnM3U3ktWGl0WlRpSlNXZmVScEEtSGNkUkJNQ3FjYzdyLW5INWFSdmpSOXJzTWVDU3k5WGxaX2FsdVU5MDMtcmpEUGZPblI5UVJpdUpaNEY3aGFKX1RlSUtmVzh3VURHc0hjZnRuRkZfU3JwUmpVQmd3a2RsMGJRVFpUSmJXUFh1bDFadDZZckc0bnJiSjFXUVBoR0s2UFluTk5xVjVvNjQ?oc=5",
+            "imagem": "",
+            "data": "25/12/2026 às 08:04",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 2,
+            "fonte": "OCP News",
+            "regiao": "Vale Europeu",
+            "categoria": "Eventos",
+            "titulo": "Oktoberfest Blumenau tem superávit milionário e já define investimentos para 2027",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQZXFEMjNpalNwN3I0dnB6T1VrcTlOdC1yM0ZOMkhfbmI2aUZuMGVtRlFVOHpUTTdhMlROcElNaUQtWFFZVzFWaFVOTFpvNWJOUWtUS0tJTWY5dTlESVQ0UmIwOUpnQUtEOS03elUyOG9EaUpCdmdMbUlQTWZnNzgwZW95NjVOLTJfcWhfTDFwcnhZd3RzQjFVcWxfb3VlQnljT0hfM21uSkZ1TFE?oc=5",
+            "imagem": "",
+            "data": "24/12/2026 às 14:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 3,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Réveillon de Balneário Camboriú terá espetáculo inédito de 20 minutos de fogos - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9nWG90TVRXYnZCOE9zeXJma2p2UEg5U2UzZlNjNGNndnA5YzIwa0VldFg3V09GVWl3VG5WNGR4Z1Z5VU1Mc3JIa0lNR0diUzQ?oc=5",
+            "imagem": "",
+            "data": "24/12/2026 às 12:34",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 4,
+            "fonte": "Site GLP4",
+            "regiao": "Vale Europeu",
+            "categoria": "Eventos",
+            "titulo": "Da primeira Oktoberfest à Festitália, exposição gratuita revisita as festas de Blumenau até janeiro",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkpwYVlLemhyZWtqV1NpR0hkQVZqUHF5SDk1YkhYbW9GNkJBRUxZY2Ztelc0LVp5M2tsVFlyeWNKaWZ5WW5TS3FNaHlsOFNWS2VJZy1oVXVod0ptdlF4NV9nSnU0ZmVrQmcwRjdBS090REZSN1phUE9fWHU3WVRya0lSOWIxcmRvOGY2ZWJHZmNNaDdLUU1WTGQyMWhQT2NtdUNwR2hLS3I4Njd6SEo4anNBT1U3b0liV01LLUFlcXo?oc=5",
+            "imagem": "",
+            "data": "23/12/2026 às 20:39",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 5,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Turismo",
+            "titulo": "Balneário Camboriú já recebeu mais de 37 mil visitantes nesta temporada de cruzeiros - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qRUU0QWdSbUtfSElUNGRrNGFydTQzVlNObUNqM2FTT05EaGVNY25wQ3ZGdnl1MUZiNUZkcmdvOUFaYzI4X1VnVGRvSUc4R1k?oc=5",
+            "imagem": "",
+            "data": "24/12/2026 às 11:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 6,
             "fonte": "ND Mais",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -63,24 +123,22 @@
             "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcjRsa3kyU3F2aTloR3pTbDJHQVdrd0RxR1lsU2FJMjlrLTRHZm94NWh5M25QWjB1c1k0VEpreEdZYW4zWnBtWkhuOEdfUTEwRk9taXFCSXR5ZkhTOTZzc2tkaEQtUEJkRmRXY05hT3lzMkhXVExpWXBCOFhJdE04cFdhNE0zdkF6UEc3YU9QM0Jva2tuSU1EcjRxVW5DVXBFcHVnVmNPbk9XeVUxZy1PMm1XaVBxNmREdXRBREJDdXMzQV83c05NUGlZa3NpdzhseTFaUjJBTUxBLURUMmtuZUlhTkc?oc=5",
             "imagem": "",
             "data": "23/12/2026 às 18:53",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "relevancia": "Alta"
         },
         {
-            "id": 2,
+            "id": 7,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
-            "titulo": "Bairro Vila Real celebra Natal com premiação das casas mais decoradas - Prefeitura de Balneário Camboriú",
+            "titulo": "GPS do Papai Noel registra mais de 70 mil visualizações nos desfiles de Natal - Prefeitura de Balneário Camboriú",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLNDFudzhDMnpWNFY0ZXI5emNUaHJXT2czMzRCdW9CMExTRGR4YWdPNDEtMGxGcVN6aFl2dnRGSlZTMG1rRVAtZ3dmQ0FPN0U?oc=5",
-            "imagem": "https://sim.bc.sc.gov.br/public/portal-municipio/noticias/foto/28897.jpg",
-            "data": "23/12/2026 às 12:14",
-            "relevancia": "Alta",
-            "imagem_credito": "Foto: Prefeitura de Balneário Camboriú (oficial)"
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5ReFNINnZqRnl3VkNjVlNuRmxFakhiNVM0R1lDY2FaUHFXdTZfUFR2MmUzV3FWRkNMLXZhbUNSS0I1RWl2ZHNINDJzTUlOaEE?oc=5",
+            "imagem": "",
+            "data": "24/12/2026 às 07:12",
+            "relevancia": "Alta"
         },
         {
-            "id": 3,
+            "id": 8,
             "fonte": "NSC Total",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -89,24 +147,22 @@
             "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRVN3Z2EtZUUzY0tPdlhHVkk1TzV4bUdKYWNPSVdIdG12X2d5UjZ6S2NBNkl0MnFENDFzSVJDWElsajNoSk1FOV84MGVzUmlSMTg5VFVoZGlrU2NSM2VnN1FHM0Y5T2oxaGdBNmlxQTNfSVdLQXIwd2ZTWWhvbGwxX3hmWEhkVTY5bnpTU1E3ZmNnZF9ua3NLN19UdmFpLXdOSDYwRkpjaW5kWlk5R1pPQktmdG9FRTdyTkg4SGNzc3JFMVNTejJCMDRYUF9KOXl3cWdlOF9LZGxSNDRyNUJkX2F3SmNSMU93RWFJ?oc=5",
             "imagem": "",
             "data": "23/12/2026 às 18:15",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "relevancia": "Alta"
         },
         {
-            "id": 4,
-            "fonte": "Jornal Folha do Litoral",
+            "id": 9,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
-            "categoria": "Turismo",
-            "titulo": "Temporada de cruzeiros aquece o turismo em Balneário Camboriú",
+            "categoria": "Eventos",
+            "titulo": "Bairro Vila Real celebra Natal com premiação das casas mais decoradas - Prefeitura de Balneário Camboriú",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3VYSFN2Z3J6QkFqeFZJTElLbm05MDNjejZMZjFZczZLa1ZnV1JST0V1VHZQUEd0c2Z6UmhxUUFWS05uZkUtWUJ6VFhsWTVPeVpINHNQMjRHaHBZM3dwaVpNQ2hiT292cElBTHNrM29YR2tmWHF5c1BjSFZ6cHF4RUhVSGI3MGNBeTVVM21ZREs5V1ZYWkVDYXYyMjA?oc=5",
-            "imagem": "https://jornalfolhalitoral.com.br/wp-content/uploads/2026/12/IMG-20261213-WA0009-650x433.jpg",
-            "data": "22/12/2026 às 20:30",
-            "relevancia": "Alta",
-            "imagem_credito": "Foto: @jornalfolhadolitoralsc · Jornal Folha do Litoral"
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLNDFudzhDMnpWNFY0ZXI5emNUaHJXT2czMzRCdW9CMExTRGR4YWdPNDEtMGxGcVN6aFl2dnRGSlZTMG1rRVAtZ3dmQ0FPN0U?oc=5",
+            "imagem": "",
+            "data": "23/12/2026 às 12:14",
+            "relevancia": "Alta"
         },
         {
-            "id": 5,
+            "id": 10,
             "fonte": "ND Mais",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -115,63 +171,22 @@
             "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlRMYTl6anFMT1pwVDhpVkZaRUVwckloc1ZHLS1qVlEydDRBVEc3QXJrN3dEWnZRMVU5QkE4X1hYMUVYVElfOVpKYXdPX3RYVGppUnlnVkZTVjFLdDlWRjVtaVNBb1FlaVVYQzdZUGxfdVNYc0dQUGZmQ3ZLSDRwQlVCYkFKcVgzWjhuSGJrbGx0cmI3QUNON3F3?oc=5",
             "imagem": "",
             "data": "21/12/2026 às 20:51",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "relevancia": "Alta"
         },
         {
-            "id": 6,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "id": 11,
+            "fonte": "CLICSC",
             "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Balneário Camboriú realiza último desfile de Natal nesta quarta-feira (23) - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tbUFRYWtZMDBoc3Y4UkJmZUFyS01SQVNWUHFSQVNLak9sVHY3WmhGOFVXM2lMcmNYN2h6QjZuZ1JjY3NzVDBXN19VX3gwcWM?oc=5",
-            "imagem": "https://sim.bc.sc.gov.br/public/portal-municipio/noticias/foto/28867.jpg",
-            "data": "22/12/2026 às 13:26",
-            "relevancia": "Alta",
-            "imagem_credito": "Foto: Prefeitura de Balneário Camboriú (oficial)"
-        },
-        {
-            "id": 7,
-            "fonte": "Floripa.com",
-            "regiao": "Grande Floripa",
             "categoria": "Turismo",
-            "titulo": "Vento Sul: o que o turista precisa saber sobre o vento que já é parte do folclore de Florianópolis?",
-            "resumo": "Conhecido pelos manezinhos como “vento suli”, o fenômeno pode mudar rapidamente as condições do tempo, influenciar a escolha das praias e transformar a paisagem da Ilha de Santa Catarina. O post Vento Sul: o que o turista precisa saber sobre o vento que já é parte do folclore…",
-            "link": "https://floripa.com/a-cidade/almanaque/vento-sul-em-florianopolis/",
-            "imagem": "https://floripa.com/wp-content/uploads/2025/04/kite-surfe.png",
-            "data": "21/12/2026 às 16:38",
-            "relevancia": "Alta",
-            "imagem_credito": "Foto: Floripa.com"
-        },
-        {
-            "id": 8,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Feira de Verão de Balneário Camboriú tem edição extra nesta segunda e terça-feira - Prefeitura de Balneário Camboriú",
+            "titulo": "Porto Belo proíbe ônibus de turismo estacionados nas ruas até depois do Carnaval",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDdG80dl9KamFmd0FtYnRyUGVJZTR0V2MtWGY1WkpzZUpHNm9GLXJHWlpDMTJORXVHMG5wbVdLR3dHYTZaeXlvdkt1SVV5Ukk?oc=5",
-            "imagem": "https://sim.bc.sc.gov.br/public/portal-municipio/noticias/foto/28832.jpg",
-            "data": "21/12/2026 às 18:37",
-            "relevancia": "Alta",
-            "imagem_credito": "Foto: Prefeitura de Balneário Camboriú (oficial)"
-        },
-        {
-            "id": 9,
-            "fonte": "Governo de SC / Setur (oficial)",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Verão começa com onda de calor e possibilidade de temporais isolados em Santa Catarina - Santa Catarina",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTUhzaC1LeEk1RmZOX1ZkbFAySmNPZlA4WTNwcDFkeU1nalh3WGdkLTc0QXR0ZEJIWUg4ZmlNcWFlby1uNzNIVjdVQnpfMUJQbU80aWpmUjdicmFqdEsycHBwQ0h1c1RfaVVtMUhNVFdpT0Y4dXhMeFVDUDFuZmpLUklTRlBaMHN2Sk5fYkhhQXhjUGZhcHJCWV9mLWdqaFNlWmdzcE12ZkprSjk2VmZLT2stczU?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOc0N5WndTOEptMC1nZVluQjBGSE9jdFFJUlVqNWo4dWM0YWRsSWRmQk5aS2stbjYtYTgwakxzekp0bjlmM1hUNXdTaE0wZ1JmRGktVUtRMGxHSFN2VGttbFk2azk5cTYtb3YxZ1FDclJMUzlTSFJLLTIxekE5U21vYTE4S3lWdnNYWGc?oc=5",
             "imagem": "",
-            "data": "21/12/2026 às 14:57",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "data": "23/12/2026 às 12:13",
+            "relevancia": "Alta"
         },
         {
-            "id": 10,
+            "id": 12,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Norte do Estado",
             "categoria": "Natureza",
@@ -180,47 +195,19 @@
             "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeURTX19uZ0xmeXJ3U1ZMdllBclFmN1hPZmw4M3NLYTlmQjB4Rnp1aldOZGFxb1dsU2ZUMG1lYUdySVJUSzJ4a0taZDJ4a1ZmNnVweEM5VktES1lpTU95eFR1Q2hFaG1Wa29WMklUMUNNanZleEdzN21rU04xZWxteGxWQ3k0LTN3ZTZrUW90aGZqaXhKV2toNkpFZ2pQa0c1RUtjcjZ1M09heERBeDZmRHpFbG11aGVabFVqM2RmeGhUemdaaVZ6dThUMUNSdw?oc=5",
             "imagem": "",
             "data": "21/12/2026 às 12:14",
-            "relevancia": "Alta",
-            "imagem_credito": ""
-        },
-        {
-            "id": 11,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Estrangeiros prestigiam os desfiles de Natal em Balneário Camboriú - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE43N3lHYVloRDVQaXVrMTRpYnpfMy1ZRW5SZDF6dFNEdWdISTR3em0yMzJSZUYwMzFWc1J5MVVObldsTVF3bTlwQmxqQjlpVVk?oc=5",
-            "imagem": "https://sim.bc.sc.gov.br/public/portal-municipio/noticias/foto/28785.jpg",
-            "data": "20/12/2026 às 22:30",
-            "relevancia": "Alta",
-            "imagem_credito": "Foto: Prefeitura de Balneário Camboriú (oficial)"
-        },
-        {
-            "id": 12,
-            "fonte": "Governo de SC / Setur (oficial)",
-            "regiao": "Estadual",
-            "categoria": "Eventos",
-            "titulo": "Previsão do tempo para o fim de semana e segunda-feira, 19/12 a 21/12/2026 - Santa Catarina",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZUhWWnVCMWdfVldLY08xbGczVEVGS3RleGJJOV9fQTJiUzk0Y2gtVE9FaUY1RVVLRXFwdXFWWTUzbGQ1NVM4dnF3UlRDUkVwNFduZ1FTcFdNTkVxN2gzMXBOT2g0U3pEem51Mm84a3BJbkRTMmJwLU11TzZ6TFllTGNyNWk4U0xnUC03WHg5S0RYdnJwLTZtcUFyTEUzR3k5YUZn?oc=5",
-            "imagem": "",
-            "data": "20/12/2026 às 11:36",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "relevancia": "Alta"
         },
         {
             "id": 13,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "fonte": "Jornal Folha do Litoral",
             "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "As nove balsas para o show de fogos já estão em Balneário Camboriú - Prefeitura de Balneário Camboriú",
+            "categoria": "Turismo",
+            "titulo": "Temporada de cruzeiros aquece o turismo em Balneário Camboriú",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE01ejFQRkg1Q0JmZDB6WGlLMnBla1RJaERJc2xMWWsteXM5c1Vha3ZlUVo0Xzdfc2hnbjlCSG5uNk11Smhob016LVRYYzhZbzg?oc=5",
-            "imagem": "https://sim.bc.sc.gov.br/public/portal-municipio/noticias/foto/28697.jpg",
-            "data": "20/12/2026 às 12:00",
-            "relevancia": "Alta",
-            "imagem_credito": "Foto: Prefeitura de Balneário Camboriú (oficial)"
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3VYSFN2Z3J6QkFqeFZJTElLbm05MDNjejZMZjFZczZLa1ZnV1JST0V1VHZQUEd0c2Z6UmhxUUFWS05uZkUtWUJ6VFhsWTVPeVpINHNQMjRHaHBZM3dwaVpNQ2hiT292cElBTHNrM29YR2tmWHF5c1BjSFZ6cHF4RUhVSGI3MGNBeTVVM21ZREs5V1ZYWkVDYXYyMjA?oc=5",
+            "imagem": "",
+            "data": "22/12/2026 às 20:30",
+            "relevancia": "Alta"
         },
         {
             "id": 14,
@@ -232,8 +219,7 @@
             "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTk1yN2hWeHI1SDM4dDhzTS0wbjVpQW1ETXo3a01yU3VBRjJ4UUVETEhtSHlkcjJHeDN2WGNkUkxDQXlOc094ZkpEQzkySXRyZU5ldjdreFNxMFN5Y2JaZTJ2Y0o5QUJidnlqcmV6dDkzcGFRck9iamgxcXozamNnMGRidFJzdHUtOFR1cDFOdUtIYnItVzA5Vk9Vdw?oc=5",
             "imagem": "",
             "data": "19/12/2026 às 11:22",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "relevancia": "Alta"
         },
         {
             "id": 15,
@@ -245,8 +231,7 @@
             "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85dXI3ZWIwV1NpMzR4M2dRcnBzUEsxTHB4ZkxwUlgtSjdweDE5UjlKdnd5SDNhdV9sNXBoWS1mNEQwckROcDNKVVg2ZmYwMC1SbnlkVGJxWXBvb0xJZFFTVEVXbko?oc=5",
             "imagem": "",
             "data": "11/12/2026 às 02:50",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "relevancia": "Alta"
         },
         {
             "id": 16,
@@ -258,8 +243,7 @@
             "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZlREZG5sSUhDTGk0YUpvSnd2aS1RWkVVY3JNWldUakRLTmJwemlaVGl0VThNc3lTTUhNVmlfTjBhNThfVi1ia1g4ZjBTSU1MbGRneEZlbnBpbEJJZ1ZlS1FoMXN2RmFfNGxsOWx2c0U0Znl2TDUyUmFWRWFpZ0lOZ2V1el9jSGRjbS1XeUZnWWIyam1qVHJNaktNYWFrMUF4WmNHOElDTFFlVDhYcEZkOUgzd2owVzVvQndCaE8xQjhnS05OVkhwdjFnRFFOandyTUo4clpySkZvWTk2eUJCQVlSOV9qYXRqWnc?oc=5",
             "imagem": "",
             "data": "18/12/2026 às 17:09",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "relevancia": "Alta"
         },
         {
             "id": 17,
@@ -269,10 +253,9 @@
             "titulo": "Bandeira Azul é hasteada em Balneário Camboriú para temporada 2026/2027 - Prefeitura de Balneário Camboriú",
             "resumo": "Leia a matéria completa na fonte.",
             "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE02eU9QS1Jxc2E5RzZDS1B5Q2NscDVXRUZxVVJUcDRMVkd6RUtfeFZyaFJCNW01QjduNnJVQ3FjSTFXUmZDbkI0YURPVFRveTA?oc=5",
-            "imagem": "https://sim.bc.sc.gov.br/public/portal-municipio/noticias/foto/28309.jpg",
+            "imagem": "",
             "data": "10/12/2026 às 05:00",
-            "relevancia": "Alta",
-            "imagem_credito": "Foto: Prefeitura de Balneário Camboriú (oficial)"
+            "relevancia": "Alta"
         },
         {
             "id": 18,
@@ -284,37 +267,10 @@
             "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmpmNjVTUkJyTlY1enR0NGJiaVE4cnZONDl1RUY4SFBoZEQwMklPXzN3Y1c0aHpmcjdiM0dRRWFISk5tdWhMTWd2a1BCQjc2LTVTVXc3SXp0eGV1akJReGVfSTRDejRRRFJtQzRyMWRIcVB3Uk9DOUhCQzVDV2FnQ25lZlo1OGlYUVJGNlk5a3hCVGVzaVRXVDVWOXZJdUROejRxY0twN3ZTMEZZWmc?oc=5",
             "imagem": "",
             "data": "17/12/2026 às 16:59",
-            "relevancia": "Alta",
-            "imagem_credito": ""
+            "relevancia": "Alta"
         },
         {
             "id": 19,
-            "fonte": "Santa Catarina em Pauta",
-            "regiao": "Litoral Norte",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Balneário Camboriú prepara esquema especial de segurança e mobilidade para o Réveillon 2026/2027",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaTh3bjhCUXpvNERMaG9GV2EzVXhLYW12d2hDRHJMem8tR0p1aEVKSEV3Y205QUp6ZFREaFZFaE02UVVjRk9tNWpmd1RLbEFLQUlFb1JKV2E2ejdwTW83T0R6dmJrS20tZ015emlLWUtKNlAxcFp5dVFyaEZfNjJJOEFqZGtzQmE5NTBIc3VaekJVaGpUOC04THhrdk1UTG43X2c0UDBSVm4tTXVwdHlkb3ZpU2tLNDlqNGlvemlVT1ZvSnhuY19MUWQ3Umd3ZE5HSjlTQmpINTAwY3dxVjN6SHVR?oc=5",
-            "imagem": "https://www.santacatarinaempauta.com.br/wp-content/uploads/2026/12/Foto-PMBC.jpg",
-            "data": "23/12/2026 às 11:00",
-            "relevancia": "Média",
-            "imagem_credito": "Foto: Redação Santa Catarina em Pauta · Santa Catarina em Pauta"
-        },
-        {
-            "id": 20,
-            "fonte": "Santa Catarina em Pauta",
-            "regiao": "Estadual",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Casos de Mpox aumentam 64% em Santa Catarina e Ministério da Saúde reforça alerta para o verão e o Carnaval",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNbFpJSHlPU2FWbnEyamxmeG1oTXc2eTZ6Zno4cHZ2enJudVBSY2hMT3VNOGZKWTRoRUJjeVNLcnZwaEpSc1AzOGp4LXRlZGVDU2F5QVAzX2tRXzhGYVZlMk15RjdadGlBcGxNU0FDLUgxQTM3X0FrcXoyR3JwNjJtUDhHZ1ZBMDFVeHhjb0hSeHdLQUZwNU10eGktQnMyMGZFdzhpQmIzd3R5ekwwd0hRVVplSjRQdUdJelNOa2plbnk4cXpmUjkzQWZic1BtZlUyTTBMNjByV1hHTTA1SC1QQVpPck1yMVdRYXQyN0JrZw?oc=5",
-            "imagem": "https://www.santacatarinaempauta.com.br/wp-content/uploads/2026/12/Foto-Mpox-1.jpg",
-            "data": "23/12/2026 às 07:30",
-            "relevancia": "Média",
-            "imagem_credito": "Foto: Redação Santa Catarina em Pauta · Santa Catarina em Pauta"
-        },
-        {
-            "id": 21,
             "fonte": "Canal Rural",
             "regiao": "Grande Floripa",
             "categoria": "Qualidade de Vida",
@@ -323,84 +279,104 @@
             "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOF9PdjhrSEdyVG1CeGVjSy1FMFdZY0RidDNPeTlfNU8xOVFhMW9NWXBOc0t2bGE2RXcxUHZoX0ZWbjJKdjF5emVfcDROQ3M4X3hNWjB3WWFGRXQ2MWxwUGdVRVU5WnJKbFQ4RnU3dWt2dlFfNjVtQnN3TTlIRUxPazFKWjM3WlZFdnU0TUVtb0ZoSDRtbGE4WUpuWENpT2loblpuSFc0NjA5bHVtZmNnV213b3hHZGpoWS1VM1lxZmtlWVBjemlRcW1ZeXlLR1NkY1BRWExzWWtCNWpxUlJWWHFnNVRSMVBmNnRsVkRxNXlqVXZmeUpCVDdDOGNyUFVZUlcxTW1tMm5WN2EybldFXzk0Wi12cE0?oc=5",
             "imagem": "",
             "data": "23/12/2026 às 07:07",
-            "relevancia": "Média",
-            "imagem_credito": ""
+            "relevancia": "Média"
         },
         {
-            "id": 22,
-            "fonte": "Portal Upiara",
+            "id": 20,
+            "fonte": "Revista Oeste",
             "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
-            "titulo": "A regionalização do saneamento e as oportunidades para Santa Catarina. Por Gabriel Carvalho Quaresma",
+            "titulo": "Só 20 cidades catarinenses têm qualidade de vida melhor que esta, fundada a 838 metros por imigrantes que subiram a serra a pé em 1873",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTkJ2QlV6c2c5dmdqUEFXd2dCc1JpS1N1VjdMWlBQZUFpYV9KUTB1NExGYnpyRXI4amR4YW5OcUpXRzBoVFFSVzlRZV9BeWtZZWJWYU83LTBVQ0xwRS1pcklLT1lyejZuUmlCeWRDaldGTjF4V3BzYXRuM1ZWVDBGVFpnWWR3QV93SG9tOEQ0cG13UFBka2tjemdWeEhtV0dwWHJGVmxTZXBNM3BVS1JTSnQ0dFVyVU5idHpnSG5JVkV1SVNNX3paNWt3?oc=5",
-            "imagem": "https://upiara.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-10-12-at-20.07.53-1.jpeg",
-            "data": "23/12/2026 às 07:06",
-            "relevancia": "Média",
-            "imagem_credito": "Foto: Artigo · Portal Upiara"
+            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNThTOUxDcUFsVV9oS29GYTBmUXNXcHhwYTFocjZpRVlOXy05Mk1aZEU5UXhtU3hmcUg0Sk9ob1VjTk1VTUMxSzVjRWFmcDZ2aG1HMVlPUzhPYnN3MkFFMnVvaUZGeHM5MVJFSHp2Ym9yTDdJZzl1ZW0ycXFCNkdzQTEwVnVvby1nQ3J2X1pGRnpkNTg5NmxIeXhpdDBMNDFKNk85M1BtTXFPQTl5NHZQRWhXUWpaTDdsTmlqTHFUTWtrQkRXVmtYdzczLUxqRnBXeWNiOWpuVUlPMnpxTTNnbkZtZjdOLUc4QnJxdFk3aFVVSkJWS09zMExyTXVSRkM5VUtmbFRYOEZ6b0diLXc?oc=5",
+            "imagem": "",
+            "data": "22/12/2026 às 14:31",
+            "relevancia": "Média"
         },
         {
-            "id": 23,
+            "id": 21,
             "fonte": "Rádio Centro Oeste",
             "regiao": "Grande Floripa",
             "categoria": "Qualidade de Vida",
             "titulo": "Na Ilha une celebração, atividade física e bem-estar em Florianópolis",
             "resumo": "Leia a matéria completa na fonte.",
             "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbURlZzAtQ1drODlDOTdseGdRc3l6d1Q1cVJnNG1wQWFESi1JSGwzbldZd1hFRnRaWTdrWVB2dlp5Q0FiUnFQTHhCRTNJd0hpX3dxMHFOY1ItWDZVY1B2bVJ6SzNvR3hNX25UZ2l1a1pDUHBUSjh1NUd2UGwxRzRsMFNGeXFDNXJLam11bnJJcUF1V3pUUjFWUTE5Tmt0T29UMkVOaUF4WnRFdlpQdXpTZA?oc=5",
-            "imagem": "https://portal-rco-api.rco.com.br/public/share-image/uploads/img/680fa814d4a12becca1f2688b52e04f2e5b79db1.jpg",
+            "imagem": "",
             "data": "22/12/2026 às 21:44",
-            "relevancia": "Média",
-            "imagem_credito": "Foto: Rádio Centro Oeste"
+            "relevancia": "Média"
+        },
+        {
+            "id": 22,
+            "fonte": "ND Mais",
+            "regiao": "Litoral Norte",
+            "categoria": "Qualidade de Vida",
+            "titulo": "Além das praias: Balneário Camboriú reúne opções de lazer para a família nas férias de verão",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMlNPNGQ4eUIyY0lYeXlzTlhFYjhONEdXNnAzSS1ZcXc2Z1k5dzdHSkoxanNFUFl3WHBnLXZDbnlxaGZrb3B0VXppQ0pReUR0cXhxNm1JeUl3a3MwWVF3eXJlbXM2dXduNlRsMEYydUpnSElkQ3lzTW1Eam5Pa1JtNEFqckdZWW05WjVEYTJnclZnM3AxTXBEcnFVTTAwLVdHQUdIYnhSODJxMkRGY3hUWVQ2N1U1ZG54b3NpNGYzOA?oc=5",
+            "imagem": "",
+            "data": "21/12/2026 às 08:16",
+            "relevancia": "Média"
+        },
+        {
+            "id": 23,
+            "fonte": "Correio Braziliense",
+            "regiao": "Grande Floripa",
+            "categoria": "Qualidade de Vida",
+            "titulo": "A 80 km de Florianópolis, a cidade colonizada por imigrantes do norte da Itália em 1875 tem qualidade de vida melhor que a de 17 capitais",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNY2hCczVfVE5jYng2ZWRyTS1QUU5VVnhvLUt6ejBsa0NRQTlwMGgzLUd2LWFZZ19ZcF9VVFVzR05lcXdiY2RkNElocDZaXy1QczJYNjZEdFFPNUdjN3FBX2NSVE9YanNJbEhxellnWUhvbDBtaWNaQjhZTkI2TkZKc2s2V1MwbHBaZlhLbWRqVTd2NkZmaWx2OTZOaHVqLUthYjdadkVESWJxeWg0cXYzUDh2alRESWFEMERYQzlvV2pqOHlmQTdiZmhaNnZDc25rVVF2eDZQU2ZLVzdRQzY2c1dwd0VMY2wzbjgyeE1CZVV0V1p0WmxRUF9HbkJyQUZfTXpiUmlTVmM0WDZFYlBrcA?oc=5",
+            "imagem": "",
+            "data": "22/12/2026 às 14:30",
+            "relevancia": "Média"
         },
         {
             "id": 24,
-            "fonte": "Correio Braziliense",
+            "fonte": "O Antagonista",
             "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
-            "titulo": "A cidade do Maior São João do Mundo tem qualidade de vida melhor que a de 20 capitais brasileiras, inclusive a do próprio estado",
+            "titulo": "Colonizada por famílias de origem alemã a partir de 1915, a cidade de menos de 6 mil moradores tem a melhor qualidade de vida de Santa Catarina",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPcWl5dkRrSjJ1ZUdsb3FRdndqQ0NPMFRvS2FvOWlFSjBMRkJMNXJGRlFCRzl6aTlXVFB0S1JyUmNybkd1LU5Ra3k5SUpVbjlUem5LZDZaX3gwTV9ENVVXa2x0T1dxYkdRWnRXV1o4VW8tVVFKWGExNWNWM1VITGwtVGVJRlctU2g0LURRTWcxaUJhQW1uS2Y0VFBhWTNzUW84ck9mQVFEcmNyNzU0MFdQY2NMai11OW00RWFSdEtXdjAwM2pBeXJ5WUphY0d2dTNrRGpRMldmQXo1Mmplclo5b3p5dnFDQ3B6SzRMRFNCSlNYMUZVVDVPWFFoa1dGeW45WjlBZQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMmRYWDQwbnpUaGY0ajFfcmtseEktX0MzYi1hc0JsYWxKYUZVa1NneHBaTGJPNVFaZThLWGdKVUx6dHQtRVNrS2RoWnY1SktiTlJ5Vmd4VmtlV2RzUl92WlZydi1pMmtwM2tiblZQLTRNMHg1MjBjZWxyVmZrX0RRNTFoTlktVktoZDhDSVhVUW5mX3lsWEpwVVREZFdaX1NWalFjVUNJSDJYMWtjazNrT0xoRExxMTBKRkxhSHRfUzd3N25RVlhDRFg2YzE4RWlsR3lLdHVBVkxFaW5mbWR4QlN1Z3lKdEs0THdlLTlTamdRaDNZdVUxY3AzeWJiYzV5Q2tza0ljekVkSV8zSFk1VUdCdHA?oc=5",
             "imagem": "",
-            "data": "22/12/2026 às 21:10",
-            "relevancia": "Média",
-            "imagem_credito": ""
+            "data": "20/12/2026 às 19:23",
+            "relevancia": "Média"
         }
     ],
     "defesa_civil": [
         {
-            "titulo": "Temporais isolados com raios, rajadas de vento e alagamentos pontuais nas próximas 2 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTR2ZFVtdmdQY0FUb2FyLTNOWThrZU1iNS1GYlBmNDNPRXFOQnIzeEtlUlIwWnpYcXhoRndTN19tSm0wRHBqYURzcnRSWERHRWVvUUd2Wl9ORkFQTmFkYXBqVmd2V29PNDhybTFSMTRaNWlDU1k0WXRGbWo1SURFb1R4Vm1oSWNMalhsRU15eGR5Ny03TU9BalBWMnJpOW9Zb29fRFlEbFN2NzJienQ1M19zZk44VUV5cmVzYXRWTQ?oc=5",
-            "data": "23/12/2026 às 17:54",
+            "titulo": "NOTA METEOROLÓGICA SDC/SC 24/12 - Temporais e rajadas de vento marcam a véspera de Natal em Santa Catarina - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlBaTUR6c19sbUJObEF0LWVobGhoLUZhalhWT2ozVVFwSURmOHZBR2c4blFqN2xtYWgwdkFfUHN3dU9yWl9qTW9lSlhzLUJFLUhleldmeEU4czVtXzUtbURuanYyMW1PdmVfamlvNENkaTJUZ2kwYk5hd3NiYjAySlROZWRib0ctdTktTFVKVHloMGVKT2tRY1hPOWN6OVQtSzVnWEM1SUZQYzg2V29oZFFlRmlkZHRjNTBmUjJsMm10T3JDX2toMkVER21kOVcz?oc=5",
+            "data": "24/12/2026 às 20:08",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporal com raios, rajadas de vento e alagamentos nas próximas 2 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVE9UQ1JaLTVEWENJUGlsbTBYY29kOUFmSWp0M2IwMTRUUi1iOTVkdXJ3VzF0bERnSkd4SUZwcWZNcE5uaVFXVlZid0hzM3dFNDYxVUNqV2FPcTVGRjlfQkNTYmNUaktmN3lucmRGUXM0eE9uWEI5dVdZYXYtbU5FWWhTWUpkYzVNZnh0dHplSkFvaVBZbE9kYXFxXzY3MHpfeWdSRjdB?oc=5",
-            "data": "23/12/2026 às 16:24",
+            "titulo": "Temporais com rajadas de vento e chuva pontualmente intensa no sábado (26) - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmdIMllBNmJzanZ6Zll1V2VpN1pndF9aa3NKOEFwdlVqY2hTYzZFb1JURURLQ2lpZ2FCRVc1NnlHbnVGNTFDXy1LZHNxS3c0U3ctQkN4S1BfNlh0VzNzdGEzTkJvTllicm1kOVF5NHY4a2pIZmhINHVIc2ZMeUtQbWVxdmRibWVTcUpXT005WVF0MGlGR2ZudVU1cndlQ1NJMzFwS013?oc=5",
+            "data": "24/12/2026 às 19:35",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas 3 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxON3M2YzJJNEFLU1NZazNFZS1qbjhtaEtyRnRXVUZ3emZrODRmNkNzZDZUdkh6Vm5xejI5QU1kNXNMYkNpOU4xaXZySEoxbXNRVUxiZFk3Q3k3dUN2UGZ1clcxMlZubVJBMGNPa0V5elhXeEpqNGJzU2VXXzJRdGwtVDNCTTRyUHk3cU5rLUNiZFRSRy1XbmpoYzJVTktJX2lvaHh0bjJRcUY1UWhuV1dsZzRiNGYtZERxTnJ2blBKYm8zWVYwNHBXVTF3?oc=5",
-            "data": "23/12/2026 às 15:50",
+            "titulo": "Tempestade severa com raios, rajadas de vento, granizo e alagamentos na próxima hora - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUNFUWttNklDXzFwQXUxWk9nbkdfTFFBOWNBdG9sakhoX051Z3VVTU9NYmhld2ppdlRZdUo5YlJBX0k2c2ExdDJ2eHhNcDcwZGdtOFZmUjQ3YmU5dHBMWGJoQTNVVzFQeDI1dnNjajVxT2NmV3NGaTFtclRXZllfdDRQMkswdjlOX1hfNndQRmVXbzh1WGM2SFJSMWNZUnpZY1dGVnFwQjJUei0ydWE0RlhKTVE1Zw?oc=5",
+            "data": "24/12/2026 às 17:14",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Onda de calor segue até o próximo sábado (26) - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1UZndCc0VaVmo4X19Kbk93NUtNRFFhbS1fYTR5a0xlZWpOSjhRVDVVVlZ4WTJzUFVUU25GRW1mWjdCSzJtZ3ZsOXNOeGhNNmhvVzZOdDhsMG1LNnl4VWJMWHVfS0tzQWM4ejE0TXBKME9aWi16SUxfejVnZk1KcVE?oc=5",
-            "data": "23/12/2026 às 11:49",
+            "titulo": "Temporais isolados com raios, rajadas de vento e alagamentos pontuais nas próximas 4 horas - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcktMSDh4b3RZVkJzVkdSSWM5R1JIWWxmbkxwNENfX1BCOE5hU0ttTGRWMnFELTMzanRKaUU3QzU5TU8zQVA2YWJZX19ma3pIdUZXN0s0a2pxc2ZfQ1I3UXRiWXFoeF9nVWV3bExrdXNjRWVaSlVfWXBnQlFBQ2IyU2RwaDZ2ZmIxNFlEQ2tncU9YMmY0VUc4Nnh1T2FjU1BvQ0x1WjJwTGhtd05YVXVxYXhXQTE3SWVSaUh4QzNGcw?oc=5",
+            "data": "24/12/2026 às 16:25",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Atualização: Temporais isolados entre as tardes e noites de quarta (23) a sexta-feira (25) - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPN2lzREtwS2Q5UXRmN2VqOUZZMV9IcnJ5cGp2M1dpbHF1WUlsVGM1dzlhSTM5bk56MXhuM1FnTFZRR1M4aU9DajY2a2t2YXYxQVIzUkhueUp6TFZWWkYtYXo3TVh5eFhYbS1zRGp1OFhsVWppV0tyTjV6TFU3eVVuNjJERTV1NGx0RFZ1X3RTVkd4UEJlV09yaEhwcXZYYVphNXBGb21rcVVwRHlYVDNzU3lEX08xaUU?oc=5",
-            "data": "23/12/2026 às 10:46",
+            "titulo": "Temporais com raios, rajadas de vento e alagamentos nas próximas 2 horas - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFNHZVhzU1pVZ0ctMkw4ZDF1a2dQT214NVNkR1RLWkxOSkJYekhjcUtQTzlrLS1lR1A3UlNIUHVyeTlCVkZVcGNGZkxscE5IZExHNHRJdG9hQkg0ajhHenJWM0NKX2hMSm1lRnRpeFByWk1BWjlaX1kyYkE1ZE5QdlVhY1ZONHZOQ1puWFE2a1hPODFsWkRPcUtFMTctNFlWTnNzWXJoQQ?oc=5",
+            "data": "24/12/2026 às 15:44",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Retrospectiva meteorológica - Abril foi marcado por chuva intensa em parte do Litoral, volumes abaixo da média e temperaturas negativas na Serra - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxObVQtMjN0WGxxV1ZEc0h6N2RlZWRvTXlsTXBwWVpjNXVTTHFtOGZJdUx5VmlEdHlMV1dXR2lMWWZPYUNtblFJbGxodUNRdHJTQ29CdW5nZzlsaW1nSVZYYlgyUDBmeVB1Q0lZU1ppbHpQLWVnemlUUFZISFpocTJ4OXh4UFdHWjJFb3dJdVV1WWkyYUVJQXMxdXpyZU9lMXFpS3ZCYU9aaG1EdTdDak1fOWtpSmMtVmw0ZlRJY29DMXMxaG5CdWJXTVdfd2VndEN5Q3ZWbFJKVVBkdXpzVG0zcjNadFJuVUVOUVJqQnNPWGhZUmplVUhIdjZPTEdHcjNZaHc?oc=5",
-            "data": "23/12/2026 às 10:39",
+            "titulo": "Arquivo de Alerta - Página 572 de 572 - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42Sk1DdWxQcVczWmRIM2tSR3ctcEJvbjg5OUwxUzJBc3R5Q3k3UUwzUHpJNERjVFBVVnBrTlhrZEx2ZVp1MlZJZndVSy1mM2w3bDlYcXZxc0EwR3E0aExPRUljUWZETEU?oc=5",
+            "data": "24/12/2026 às 15:31",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         }
     ]
