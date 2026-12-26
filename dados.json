@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "25/12/2026 às 08:08",
+    "atualizado_em": "26/12/2026 às 06:20",
     "top_tags": [
         {
             "tag": "#BalnearioCamboriu",
@@ -17,22 +17,22 @@
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#Florianopolis",
-            "volume": "Alto",
-            "tendencia": "🔥 Alta"
-        },
-        {
             "tag": "#TurismoSC",
             "volume": "Alto",
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#OktoberfestBlumenau",
-            "volume": "Médio",
-            "tendencia": "↗️ Subindo"
+            "tag": "#Florianopolis",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
         },
         {
             "tag": "#NaturezaSC",
+            "volume": "Alto",
+            "tendencia": "🔥 Alta"
+        },
+        {
+            "tag": "#OktoberfestBlumenau",
             "volume": "Médio",
             "tendencia": "↗️ Subindo"
         },
@@ -55,18 +55,30 @@
     "noticias": [
         {
             "id": 1,
-            "fonte": "Aconteceu em Joinville",
-            "regiao": "Estadual",
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
             "categoria": "Eventos",
-            "titulo": "Retrospectiva 2026: Fundação Catarinense de Cultura destaca alcance do Festival Santa Catarina Canta e investimentos no setor",
+            "titulo": "Viva o Natal BC: Vila de Natal na Praça Higino Pio atrai o público - Prefeitura de Balneário Camboriú",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbHdhRm9lcElDaHpvVm9Qb0o0Y2Vtd2dIa0tHbzRNbGRidXBJSzYzZzE3ZjR3SWhwUW55UjFYNU1EM3owYWZEaVNWZnVuQWJDMzdkWnM3U3ktWGl0WlRpSlNXZmVScEEtSGNkUkJNQ3FjYzdyLW5INWFSdmpSOXJzTWVDU3k5WGxaX2FsdVU5MDMtcmpEUGZPblI5UVJpdUpaNEY3aGFKX1RlSUtmVzh3VURHc0hjZnRuRkZfU3JwUmpVQmd3a2RsMGJRVFpUSmJXUFh1bDFadDZZckc0bnJiSjFXUVBoR0s2UFluTk5xVjVvNjQ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2Rno3N1R5emV6Umc3bk1RUkN4eFAzTDBEQ21naHRUNnViVURQeXJxajZZeXVLLXFuZGp1Yi10dGk4eXV2Tm1mVXp1UUdhTkE?oc=5",
             "imagem": "",
-            "data": "25/12/2026 às 08:04",
+            "data": "25/12/2026 às 09:00",
             "relevancia": "Alta"
         },
         {
             "id": 2,
+            "fonte": "ND Mais",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Forquilhinha aposta em parque temático para fortalecer economia e turismo",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU3NIUzg2dEJ5b0pybVRRV2EzbUhYMWxnaEZVSXl4SklQSFhNMUh4eS1rSDVOSUNEbHdubjJDY3Y3SW00RDBaU2VUQ3Frc3dMRm9mOWRXQTAyMUhpU20zXzNISHB3djFhVmtrQWZpanZhQ0lkelVRNDVBY3FGMWh1SXQ5RFJPbTdTSFNzV1VKTmIxWndZbmQ0MURUd0J5SjdiLVQ0Vw?oc=5",
+            "imagem": "",
+            "data": "25/12/2026 às 08:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 3,
             "fonte": "OCP News",
             "regiao": "Vale Europeu",
             "categoria": "Eventos",
@@ -78,7 +90,19 @@
             "relevancia": "Alta"
         },
         {
-            "id": 3,
+            "id": 4,
+            "fonte": "Santa Catarina",
+            "regiao": "Estadual",
+            "categoria": "Eventos",
+            "titulo": "Retrospectiva 2026: Fundação Catarinense de Cultura destaca alcance do Festival Santa Catarina Canta e investimentos no setor",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMmdjTVFqeGU5dGZSSkJGb0xOUTBBZWw0S09LWDdJVG9QcnRJTDVYbGx2VWtxNEZ5RVFCVGJiVGdfcElCV2VaQ3dpMnJ6WlRnYlFkTUg3cjVrUy04Nlc2TkdadmJ3Q2lSUDUxVFFrOXlZTFhCLWlqTVdLcXd1LW5YRjVEQV82RGtqNXpFVjBlVGQya09odU9RUEUwMG1uUzZXTnBDcTdDUVJfRGQwcXBWU1REdjRsWHIxSEQ1STFCaGJmeGkycWZpbzBYbnRWUHpWdXA2UlNpMVRuMGRBczBGZ0oyWmVFcnc?oc=5",
+            "imagem": "",
+            "data": "25/12/2026 às 07:28",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 5,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -90,7 +114,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 4,
+            "id": 6,
             "fonte": "Site GLP4",
             "regiao": "Vale Europeu",
             "categoria": "Eventos",
@@ -99,30 +123,6 @@
             "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkpwYVlLemhyZWtqV1NpR0hkQVZqUHF5SDk1YkhYbW9GNkJBRUxZY2Ztelc0LVp5M2tsVFlyeWNKaWZ5WW5TS3FNaHlsOFNWS2VJZy1oVXVod0ptdlF4NV9nSnU0ZmVrQmcwRjdBS090REZSN1phUE9fWHU3WVRya0lSOWIxcmRvOGY2ZWJHZmNNaDdLUU1WTGQyMWhQT2NtdUNwR2hLS3I4Njd6SEo4anNBT1U3b0liV01LLUFlcXo?oc=5",
             "imagem": "",
             "data": "23/12/2026 às 20:39",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 5,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Turismo",
-            "titulo": "Balneário Camboriú já recebeu mais de 37 mil visitantes nesta temporada de cruzeiros - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qRUU0QWdSbUtfSElUNGRrNGFydTQzVlNObUNqM2FTT05EaGVNY25wQ3ZGdnl1MUZiNUZkcmdvOUFaYzI4X1VnVGRvSUc4R1k?oc=5",
-            "imagem": "",
-            "data": "24/12/2026 às 11:00",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 6,
-            "fonte": "ND Mais",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Pequeno paraíso de SC com 39 praias terá verdadeira ‘invasão’ de turistas com volume 6.000% maior que a população no verão",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcjRsa3kyU3F2aTloR3pTbDJHQVdrd0RxR1lsU2FJMjlrLTRHZm94NWh5M25QWjB1c1k0VEpreEdZYW4zWnBtWkhuOEdfUTEwRk9taXFCSXR5ZkhTOTZzc2tkaEQtUEJkRmRXY05hT3lzMkhXVExpWXBCOFhJdE04cFdhNE0zdkF6UEc3YU9QM0Jva2tuSU1EcjRxVW5DVXBFcHVnVmNPbk9XeVUxZy1PMm1XaVBxNmREdXRBREJDdXMzQV83c05NUGlZa3NpdzhseTFaUjJBTUxBLURUMmtuZUlhTkc?oc=5",
-            "imagem": "",
-            "data": "23/12/2026 às 18:53",
             "relevancia": "Alta"
         },
         {
@@ -139,42 +139,18 @@
         },
         {
             "id": 8,
-            "fonte": "NSC Total",
+            "fonte": "ND Mais",
             "regiao": "Estadual",
             "categoria": "Turismo",
-            "titulo": "Cidade com 32 km de praias e à espera de 1 milhão de turistas começa verão com 100% dos pontos próprios para banho em SC",
+            "titulo": "Pequeno paraíso de SC com 39 praias terá verdadeira ‘invasão’ de turistas com volume 6.000% maior que a população no verão",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRVN3Z2EtZUUzY0tPdlhHVkk1TzV4bUdKYWNPSVdIdG12X2d5UjZ6S2NBNkl0MnFENDFzSVJDWElsajNoSk1FOV84MGVzUmlSMTg5VFVoZGlrU2NSM2VnN1FHM0Y5T2oxaGdBNmlxQTNfSVdLQXIwd2ZTWWhvbGwxX3hmWEhkVTY5bnpTU1E3ZmNnZF9ua3NLN19UdmFpLXdOSDYwRkpjaW5kWlk5R1pPQktmdG9FRTdyTkg4SGNzc3JFMVNTejJCMDRYUF9KOXl3cWdlOF9LZGxSNDRyNUJkX2F3SmNSMU93RWFJ?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcjRsa3kyU3F2aTloR3pTbDJHQVdrd0RxR1lsU2FJMjlrLTRHZm94NWh5M25QWjB1c1k0VEpreEdZYW4zWnBtWkhuOEdfUTEwRk9taXFCSXR5ZkhTOTZzc2tkaEQtUEJkRmRXY05hT3lzMkhXVExpWXBCOFhJdE04cFdhNE0zdkF6UEc3YU9QM0Jva2tuSU1EcjRxVW5DVXBFcHVnVmNPbk9XeVUxZy1PMm1XaVBxNmREdXRBREJDdXMzQV83c05NUGlZa3NpdzhseTFaUjJBTUxBLURUMmtuZUlhTkc?oc=5",
             "imagem": "",
-            "data": "23/12/2026 às 18:15",
+            "data": "23/12/2026 às 18:53",
             "relevancia": "Alta"
         },
         {
             "id": 9,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Bairro Vila Real celebra Natal com premiação das casas mais decoradas - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLNDFudzhDMnpWNFY0ZXI5emNUaHJXT2czMzRCdW9CMExTRGR4YWdPNDEtMGxGcVN6aFl2dnRGSlZTMG1rRVAtZ3dmQ0FPN0U?oc=5",
-            "imagem": "",
-            "data": "23/12/2026 às 12:14",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 10,
-            "fonte": "ND Mais",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Verão 2026/2027: turismo em SC tem expectativa de menos visitantes",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlRMYTl6anFMT1pwVDhpVkZaRUVwckloc1ZHLS1qVlEydDRBVEc3QXJrN3dEWnZRMVU5QkE4X1hYMUVYVElfOVpKYXdPX3RYVGppUnlnVkZTVjFLdDlWRjVtaVNBb1FlaVVYQzdZUGxfdVNYc0dQUGZmQ3ZLSDRwQlVCYkFKcVgzWjhuSGJrbGx0cmI3QUNON3F3?oc=5",
-            "imagem": "",
-            "data": "21/12/2026 às 20:51",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 11,
             "fonte": "CLICSC",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -186,19 +162,19 @@
             "relevancia": "Alta"
         },
         {
-            "id": 12,
-            "fonte": "Governo de SC / Setur (oficial)",
-            "regiao": "Norte do Estado",
-            "categoria": "Natureza",
-            "titulo": "Retrospectiva 2026: Porto de São Francisco do Sul amplia ações de preservação ambiental e sustentabilidade - Santa Catarina",
+            "id": 10,
+            "fonte": "NSC Total",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Cidade com 32 km de praias e à espera de 1 milhão de turistas começa verão com 100% dos pontos próprios para banho em SC",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeURTX19uZ0xmeXJ3U1ZMdllBclFmN1hPZmw4M3NLYTlmQjB4Rnp1aldOZGFxb1dsU2ZUMG1lYUdySVJUSzJ4a0taZDJ4a1ZmNnVweEM5VktES1lpTU95eFR1Q2hFaG1Wa29WMklUMUNNanZleEdzN21rU04xZWxteGxWQ3k0LTN3ZTZrUW90aGZqaXhKV2toNkpFZ2pQa0c1RUtjcjZ1M09heERBeDZmRHpFbG11aGVabFVqM2RmeGhUemdaaVZ6dThUMUNSdw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRVN3Z2EtZUUzY0tPdlhHVkk1TzV4bUdKYWNPSVdIdG12X2d5UjZ6S2NBNkl0MnFENDFzSVJDWElsajNoSk1FOV84MGVzUmlSMTg5VFVoZGlrU2NSM2VnN1FHM0Y5T2oxaGdBNmlxQTNfSVdLQXIwd2ZTWWhvbGwxX3hmWEhkVTY5bnpTU1E3ZmNnZF9ua3NLN19UdmFpLXdOSDYwRkpjaW5kWlk5R1pPQktmdG9FRTdyTkg4SGNzc3JFMVNTejJCMDRYUF9KOXl3cWdlOF9LZGxSNDRyNUJkX2F3SmNSMU93RWFJ?oc=5",
             "imagem": "",
-            "data": "21/12/2026 às 12:14",
+            "data": "23/12/2026 às 18:15",
             "relevancia": "Alta"
         },
         {
-            "id": 13,
+            "id": 11,
             "fonte": "Jornal Folha do Litoral",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -207,6 +183,30 @@
             "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZ3VYSFN2Z3J6QkFqeFZJTElLbm05MDNjejZMZjFZczZLa1ZnV1JST0V1VHZQUEd0c2Z6UmhxUUFWS05uZkUtWUJ6VFhsWTVPeVpINHNQMjRHaHBZM3dwaVpNQ2hiT292cElBTHNrM29YR2tmWHF5c1BjSFZ6cHF4RUhVSGI3MGNBeTVVM21ZREs5V1ZYWkVDYXYyMjA?oc=5",
             "imagem": "",
             "data": "22/12/2026 às 20:30",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 12,
+            "fonte": "ND Mais",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Verão 2026/2027: turismo em SC tem expectativa de menos visitantes",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPWlRMYTl6anFMT1pwVDhpVkZaRUVwckloc1ZHLS1qVlEydDRBVEc3QXJrN3dEWnZRMVU5QkE4X1hYMUVYVElfOVpKYXdPX3RYVGppUnlnVkZTVjFLdDlWRjVtaVNBb1FlaVVYQzdZUGxfdVNYc0dQUGZmQ3ZLSDRwQlVCYkFKcVgzWjhuSGJrbGx0cmI3QUNON3F3?oc=5",
+            "imagem": "",
+            "data": "21/12/2026 às 20:51",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 13,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Norte do Estado",
+            "categoria": "Natureza",
+            "titulo": "Retrospectiva 2026: Porto de São Francisco do Sul amplia ações de preservação ambiental e sustentabilidade - Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeURTX19uZ0xmeXJ3U1ZMdllBclFmN1hPZmw4M3NLYTlmQjB4Rnp1aldOZGFxb1dsU2ZUMG1lYUdySVJUSzJ4a0taZDJ4a1ZmNnVweEM5VktES1lpTU95eFR1Q2hFaG1Wa29WMklUMUNNanZleEdzN21rU04xZWxteGxWQ3k0LTN3ZTZrUW90aGZqaXhKV2toNkpFZ2pQa0c1RUtjcjZ1M09heERBeDZmRHpFbG11aGVabFVqM2RmeGhUemdaaVZ6dThUMUNSdw?oc=5",
+            "imagem": "",
+            "data": "21/12/2026 às 12:14",
             "relevancia": "Alta"
         },
         {
@@ -238,11 +238,11 @@
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Serra Catarinense",
             "categoria": "Natureza",
-            "titulo": "Serra do Corvo Branco: 10 curiosidades para ler antes da inauguração da pavimentação de um dos principais cartões-postais de SC - Santa Catarina",
+            "titulo": "Serra do Corvo Branco: uma história que começou com picareta, facão e muita coragem - noticias.sc.gov.br",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOZlREZG5sSUhDTGk0YUpvSnd2aS1RWkVVY3JNWldUakRLTmJwemlaVGl0VThNc3lTTUhNVmlfTjBhNThfVi1ia1g4ZjBTSU1MbGRneEZlbnBpbEJJZ1ZlS1FoMXN2RmFfNGxsOWx2c0U0Znl2TDUyUmFWRWFpZ0lOZ2V1el9jSGRjbS1XeUZnWWIyam1qVHJNaktNYWFrMUF4WmNHOElDTFFlVDhYcEZkOUgzd2owVzVvQndCaE8xQjhnS05OVkhwdjFnRFFOandyTUo4clpySkZvWTk2eUJCQVlSOV9qYXRqWnc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmpmNjVTUkJyTlY1enR0NGJiaVE4cnZONDl1RUY4SFBoZEQwMklPXzN3Y1c0aHpmcjdiM0dRRWFISk5tdWhMTWd2a1BCQjc2LTVTVXc3SXp0eGV1akJReGVfSTRDejRRRFJtQzRyMWRIcVB3Uk9DOUhCQzVDV2FnQ25lZlo1OGlYUVJGNlk5a3hCVGVzaVRXVDVWOXZJdUROejRxY0twN3ZTMEZZWmc?oc=5",
             "imagem": "",
-            "data": "18/12/2026 às 17:09",
+            "data": "17/12/2026 às 16:59",
             "relevancia": "Alta"
         },
         {
@@ -262,11 +262,11 @@
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Serra Catarinense",
             "categoria": "Natureza",
-            "titulo": "Serra do Corvo Branco: uma história que começou com picareta, facão e muita coragem - noticias.sc.gov.br",
+            "titulo": "SONORA - Com expectativa de grande público, inauguração da pavimentação da Serra do Corvo Branco muda para espaço mais amplo no pé da serra - Governo de Santa Catarina",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmpmNjVTUkJyTlY1enR0NGJiaVE4cnZONDl1RUY4SFBoZEQwMklPXzN3Y1c0aHpmcjdiM0dRRWFISk5tdWhMTWd2a1BCQjc2LTVTVXc3SXp0eGV1akJReGVfSTRDejRRRFJtQzRyMWRIcVB3Uk9DOUhCQzVDV2FnQ25lZlo1OGlYUVJGNlk5a3hCVGVzaVRXVDVWOXZJdUROejRxY0twN3ZTMEZZWmc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1FZMUdLRWFzMmpiSmI1OUF0Uy1qdEFzRnNTZEtESmFIeVFMRk1aRXpBR0g4bGY3MXhCQkhlTWZDamlDVy05MXpUYVBtVDh5X21QTGtTT0IzSU43WTE1NS04b3VmcFY0cXg3aHlPYjNVVm5CTWJXMDlSZUJYOV9UTWdONW55c3Vfc3l3WFl5RlpqVnRsbVY3ZXJOTVUyb1h4YWR2OEhCLWU2MnlhZmxoeVBmRVprekRNdFUyTG8yU0ZFeEFReDFHSkNvRkd4a1pWcnpCcVNkbjlVOXNQSFdRT1FjR2w0NWItOUUtV2V0TUFuS1FVTW9j?oc=5",
             "imagem": "",
-            "data": "17/12/2026 às 16:59",
+            "data": "08/12/2026 às 05:00",
             "relevancia": "Alta"
         },
         {
@@ -283,14 +283,14 @@
         },
         {
             "id": 20,
-            "fonte": "Revista Oeste",
-            "regiao": "Estadual",
+            "fonte": "Crusoé",
+            "regiao": "Litoral Norte",
             "categoria": "Qualidade de Vida",
-            "titulo": "Só 20 cidades catarinenses têm qualidade de vida melhor que esta, fundada a 838 metros por imigrantes que subiram a serra a pé em 1873",
+            "titulo": "Em Balneário Camboriú, três praias de mar aberto mantêm a Bandeira Azul em 2026/2027 longe dos prédios da orla central",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNNThTOUxDcUFsVV9oS29GYTBmUXNXcHhwYTFocjZpRVlOXy05Mk1aZEU5UXhtU3hmcUg0Sk9ob1VjTk1VTUMxSzVjRWFmcDZ2aG1HMVlPUzhPYnN3MkFFMnVvaUZGeHM5MVJFSHp2Ym9yTDdJZzl1ZW0ycXFCNkdzQTEwVnVvby1nQ3J2X1pGRnpkNTg5NmxIeXhpdDBMNDFKNk85M1BtTXFPQTl5NHZQRWhXUWpaTDdsTmlqTHFUTWtrQkRXVmtYdzczLUxqRnBXeWNiOWpuVUlPMnpxTTNnbkZtZjdOLUc4QnJxdFk3aFVVSkJWS09zMExyTXVSRkM5VUtmbFRYOEZ6b0diLXc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3MlZEOTNDalZfdnRPaXEtanRqcWFUMUZISkVURDNXMUwwdWctcTVzSXV6MDVYMm1FalZ6NmtIQVVod2lBNXVPaWJVYlliMFBxMVE5X3dMYTlWZnR0RkVNMXhrYUVJTDFwRkhoOWUzMVczLWE4QklzNy13?oc=5",
             "imagem": "",
-            "data": "22/12/2026 às 14:31",
+            "data": "22/12/2026 às 21:53",
             "relevancia": "Média"
         },
         {
@@ -344,39 +344,39 @@
     ],
     "defesa_civil": [
         {
-            "titulo": "NOTA METEOROLÓGICA SDC/SC 24/12 - Temporais e rajadas de vento marcam a véspera de Natal em Santa Catarina - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQlBaTUR6c19sbUJObEF0LWVobGhoLUZhalhWT2ozVVFwSURmOHZBR2c4blFqN2xtYWgwdkFfUHN3dU9yWl9qTW9lSlhzLUJFLUhleldmeEU4czVtXzUtbURuanYyMW1PdmVfamlvNENkaTJUZ2kwYk5hd3NiYjAySlROZWRib0ctdTktTFVKVHloMGVKT2tRY1hPOWN6OVQtSzVnWEM1SUZQYzg2V29oZFFlRmlkZHRjNTBmUjJsMm10T3JDX2toMkVER21kOVcz?oc=5",
-            "data": "24/12/2026 às 20:08",
+            "titulo": "Temporais com raios, rajadas de vento e granizo nas próximas hora - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOV2VPX2xuQWpfdlFXQUtTUE5NdENIZUVJTGQ4UEJ1UURoV0N2V1RUc0pPV1liY1Y3WEJQUFFSUFVhMU5MbXRRdm9kWFFzNFpDaC1UZW9UVUlhRkJiQ0Q4RnBOVHJBeEQwZmVuSkxXT2dodU1lUWYzS1J1RjgyejV3ZEpXVVBWSnZkLXNSQ1pteWhUUkNPRUMxUGxBckdjY1gtc2c?oc=5",
+            "data": "25/12/2026 às 19:44",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporais com rajadas de vento e chuva pontualmente intensa no sábado (26) - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONmdIMllBNmJzanZ6Zll1V2VpN1pndF9aa3NKOEFwdlVqY2hTYzZFb1JURURLQ2lpZ2FCRVc1NnlHbnVGNTFDXy1LZHNxS3c0U3ctQkN4S1BfNlh0VzNzdGEzTkJvTllicm1kOVF5NHY4a2pIZmhINHVIc2ZMeUtQbWVxdmRibWVTcUpXT005WVF0MGlGR2ZudVU1cndlQ1NJMzFwS013?oc=5",
-            "data": "24/12/2026 às 19:35",
+            "titulo": "Tempestade severa com raios, rajadas de vento e granizo na próxima hora - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONlJIRndKRlMwdmpBbThEMGNKYWgzOFVFeDAyMlpockhPT1piaV9oYWR3eTl5S0lYTUJVWEE2VzBwS1Y3V3lxeHRvLTB1ZXZMZGhxSXB4eGdfNHVTak0xT21hcU1adUVUTzNrZ29ObU5HUEtjT2dEUzg5QkN3dFV4ZlJDZ18yVkFDRlhTZ0Vqdm14Rmx4TWFDbHBkNkE4X3FIQW5z?oc=5",
+            "data": "25/12/2026 às 19:20",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Tempestade severa com raios, rajadas de vento, granizo e alagamentos na próxima hora - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbUNFUWttNklDXzFwQXUxWk9nbkdfTFFBOWNBdG9sakhoX051Z3VVTU9NYmhld2ppdlRZdUo5YlJBX0k2c2ExdDJ2eHhNcDcwZGdtOFZmUjQ3YmU5dHBMWGJoQTNVVzFQeDI1dnNjajVxT2NmV3NGaTFtclRXZllfdDRQMkswdjlOX1hfNndQRmVXbzh1WGM2SFJSMWNZUnpZY1dGVnFwQjJUei0ydWE0RlhKTVE1Zw?oc=5",
-            "data": "24/12/2026 às 17:14",
+            "titulo": "Temporais isolados com raios, rajadas de vento e granizo nas próximas 4 horas - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWGdGbmpicUpYdVdVSk0zRGpiN1FCSURqcFBNeEhnU1FTTDl3QXFreXRMWUJ3TzcyWlp5RlJuR0k5Ynp1UFZVNjJPeG4zSmdRWFFSckFEWS1XcHZuSkl1bUpweENiYmkxMVg3UWM4cmhyUVFfZVZjbFJheHFHVjB1SG03Y3JyLTUwekFSZDRpaTJGQzljdkFxWmlpWHpYaDNxMUVIeEFSTjVlTHM?oc=5",
+            "data": "25/12/2026 às 19:02",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporais isolados com raios, rajadas de vento e alagamentos pontuais nas próximas 4 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcktMSDh4b3RZVkJzVkdSSWM5R1JIWWxmbkxwNENfX1BCOE5hU0ttTGRWMnFELTMzanRKaUU3QzU5TU8zQVA2YWJZX19ma3pIdUZXN0s0a2pxc2ZfQ1I3UXRiWXFoeF9nVWV3bExrdXNjRWVaSlVfWXBnQlFBQ2IyU2RwaDZ2ZmIxNFlEQ2tncU9YMmY0VUc4Nnh1T2FjU1BvQ0x1WjJwTGhtd05YVXVxYXhXQTE3SWVSaUh4QzNGcw?oc=5",
-            "data": "24/12/2026 às 16:25",
+            "titulo": "Arquivo de Alerta - Página 574 de 574 - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAwV0x0MHhqU3p3b18yUXYwR01TOTJZSldzQ3JqaVMyZVVFZDd0eThPWFpCVDhxVzdjQXZfekQzS0U1enY1RUUyeGszVUhHb1hhQWp4YzNzWHlBMmthRml4OWlfaVdORG8?oc=5",
+            "data": "25/12/2026 às 17:04",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporais com raios, rajadas de vento e alagamentos nas próximas 2 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcFNHZVhzU1pVZ0ctMkw4ZDF1a2dQT214NVNkR1RLWkxOSkJYekhjcUtQTzlrLS1lR1A3UlNIUHVyeTlCVkZVcGNGZkxscE5IZExHNHRJdG9hQkg0ajhHenJWM0NKX2hMSm1lRnRpeFByWk1BWjlaX1kyYkE1ZE5QdlVhY1ZONHZOQ1puWFE2a1hPODFsWkRPcUtFMTctNFlWTnNzWXJoQQ?oc=5",
-            "data": "24/12/2026 às 15:44",
+            "titulo": "Temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas 3 horas - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPT1VDQ2hnWlZEZERRblBNT1hjdlRCNjdhR2RKLTZEWXNLaXI1aHpidEg1X09FdnJUQjBDUmlUM0E3UEF0bUdGRkJINTBiSmhaZE01VjJaTHpnM090ZE02ZWFrcXM4Si1CUGxjdWdDMzU3OWtGSTF3QmZWVmpPQTNXTUlCSkxiMnRPUDByM01RMG1ja0RhbVpFRGxOeGxBVW5scUlpbHVSdUdPUFpFN2Z2S3VrWEVkakNCMkZpc19SMXpwUjNfVEVqaDhB?oc=5",
+            "data": "25/12/2026 às 16:22",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Arquivo de Alerta - Página 572 de 572 - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42Sk1DdWxQcVczWmRIM2tSR3ctcEJvbjg5OUwxUzJBc3R5Q3k3UUwzUHpJNERjVFBVVnBrTlhrZEx2ZVp1MlZJZndVSy1mM2w3bDlYcXZxc0EwR3E0aExPRUljUWZETEU?oc=5",
-            "data": "24/12/2026 às 15:31",
+            "titulo": "Temporais com raios, rajadas de vento e granizo nas próximas 2 horas - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNclNRTzZQU1U3c25waXQxUnQ5M2dtaTZGMTZMRUk4M2RrLUl4TUlIZ200bEF5Q1VXczR3ckthdUJEUUNtN3I0cG5wZXJPcHJ5WGpjUThYaVRmWGVKR0RCN0xzZUlpRTlnTU1UMHRJX3BNdFlFSFBjY29YOEUzVkMxeVUwMTFFaDlDNFl1V0E1c1EzWVhwSHhaQU9IVng5QjdWT0E?oc=5",
+            "data": "25/12/2026 às 15:35",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         }
     ]
