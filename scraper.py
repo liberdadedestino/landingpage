@@ -508,6 +508,50 @@ def defesa_civil_anterior():
     return []
 
 
+def prerender_index(payload):
+    """Embute as noticias do dia no HTML da home (visivel sem JavaScript,
+    para buscadores/AdSense). O JS da pagina substitui pelos cards com foto
+    quando carrega. Falha aqui nao invalida a edicao."""
+    import html as _html
+    index = BASE / "index.html"
+    try:
+        pagina = index.read_text(encoding="utf-8")
+    except OSError:
+        return False
+    itens = []
+    for n in payload.get("noticias", [])[:24]:
+        titulo = _html.escape(str(n.get("titulo", "")).strip())
+        if not titulo:
+            continue
+        link = str(n.get("link", "")).strip()
+        if not link.startswith(("http://", "https://")):
+            link = "#hoje"
+        meta = " · ".join(x for x in [str(n.get("categoria", "")).strip(),
+                                      str(n.get("regiao", "")).strip(),
+                                      str(n.get("data", "")).strip()] if x)
+        fonte = _html.escape(str(n.get("fonte", "")).strip())
+        itens.append(
+            '<article class="card prerender"><div class="corpo">'
+            f'<div class="meta"><span class="selo">{_html.escape(meta)}</span></div>'
+            f'<h3><a href="{_html.escape(link, quote=True)}" target="_blank" rel="noopener">{titulo}</a></h3>'
+            f'<p>Fonte: {fonte}. Curadoria do Guia SC Turismo: turismo, eventos e lazer em Santa Catarina.</p>'
+            '</div></article>')
+    bloco = "<!--PRERENDER:NOTICIAS-->" + "".join(itens) + "<!--/PRERENDER:NOTICIAS-->"
+    import re as _re
+    if "<!--PRERENDER:NOTICIAS-->" in pagina:
+        pagina = _re.sub(r"<!--PRERENDER:NOTICIAS-->.*?<!--/PRERENDER:NOTICIAS-->",
+                         lambda m: bloco, pagina, flags=_re.S)
+    else:
+        pagina = pagina.replace('<div class="grade" id="noticias"></div>',
+                                '<div class="grade" id="noticias">' + bloco + "</div>", 1)
+    atualizado = _html.escape(str(payload.get("atualizado_em", "")))
+    pagina = _re.sub(r'(<span class="atualizado" id="atualizado">).*?(</span>)',
+                     lambda m: m.group(1) + "Atualizado em " + atualizado + m.group(2),
+                     pagina, count=1, flags=_re.S)
+    index.write_text(pagina, encoding="utf-8")
+    return True
+
+
 def main():
     feeds_ok, noticias = coletar()
     if feeds_ok == 0:
@@ -533,6 +577,11 @@ def main():
     temporario = SAIDA.with_suffix(".json.tmp")
     temporario.write_text(json.dumps(payload, ensure_ascii=False, indent=4) + "\n", encoding="utf-8")
     temporario.replace(SAIDA)
+    try:
+        if prerender_index(payload):
+            print("index.html pre-renderizado com as noticias do dia (HTML estatico).")
+    except Exception as exc:
+        print(f"AVISO: nao foi possivel pre-renderizar index.html: {exc}", file=sys.stderr)
     # Arquivo de edições anteriores: falha aqui não invalida a edição do dia.
     try:
         total_arquivo = arquivar_edicao(selecionadas, agora_dt.date())
