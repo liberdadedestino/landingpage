@@ -268,7 +268,11 @@ def coletar():
                  # Fora de tema vistos na auditoria de 26/12/2026:
                  "procon", "trocar seu presente", "troca de presente",
                  "cursos gratuitos", "curso gratuito", "futuros médicos",
-                 "médicos aprendem", "medicina"]):
+                 "médicos aprendem", "medicina",
+                 # Fora de tema vistos na auditoria de 27/12/2026:
+                 "furtado", "furtada", "roubado", "roubada", "upa",
+                 "unidade de pronto atendimento", "aviso de pauta",
+                 "curitiba", "diversão e arte", "itapetininga"]):
                 continue
             palavras_titulo = set(re.findall(r"[a-zà-ÿ]{4,}", titulo_baixo))
             if any(len(palavras_titulo & outro) / max(1, min(len(palavras_titulo), len(outro))) > 0.8
