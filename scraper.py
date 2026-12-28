@@ -272,10 +272,14 @@ def coletar():
                  # Fora de tema vistos na auditoria de 27/12/2026:
                  "furtado", "furtada", "roubado", "roubada", "upa",
                  "unidade de pronto atendimento", "aviso de pauta",
-                 "curitiba", "diversão e arte", "itapetininga"]):
+                 "curitiba", "diversão e arte", "itapetininga",
+                 # Fora de tema vistos na auditoria de 28/12/2026:
+                 "alagoas", "reservação de água", "emasa",
+                 "restrição à navegação", "capitania dos portos",
+                 "produtor de água", "abordagem da polícia", "polícia"]):
                 continue
             palavras_titulo = set(re.findall(r"[a-zà-ÿ]{4,}", titulo_baixo))
-            if any(len(palavras_titulo & outro) / max(1, min(len(palavras_titulo), len(outro))) > 0.8
+            if any(len(palavras_titulo & outro) / max(1, min(len(palavras_titulo), len(outro))) > 0.6
                    for outro in titulos_vistos):
                 continue
             chave = link.split("?")[0].rstrip("/").lower()
