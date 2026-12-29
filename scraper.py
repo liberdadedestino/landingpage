@@ -276,7 +276,14 @@ def coletar():
                  # Fora de tema vistos na auditoria de 28/12/2026:
                  "alagoas", "reservação de água", "emasa",
                  "restrição à navegação", "capitania dos portos",
-                 "produtor de água", "abordagem da polícia", "polícia"]):
+                 "produtor de água", "abordagem da polícia", "polícia",
+                 # Fora de tema vistos na auditoria de 29/12/2026:
+                 "incêndio", "incendio", "cepon", "oncológico", "oncologico",
+                 "pacientes", "bloqueio", "bloqueios", "educação especial",
+                 "parques tecnológicos", "parque tecnológico",
+                 "dores de cabeça", "cidade mineira", "minas gerais",
+                 "redemoinho", "tempestade de areia", "interditado",
+                 "interditados", "interditada", "interditadas"]):
                 continue
             palavras_titulo = set(re.findall(r"[a-zà-ÿ]{4,}", titulo_baixo))
             if any(len(palavras_titulo & outro) / max(1, min(len(palavras_titulo), len(outro))) > 0.6

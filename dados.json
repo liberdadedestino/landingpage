@@ -1,23 +1,8 @@
 {
-    "atualizado_em": "28/12/2026 às 06:26",
+    "atualizado_em": "29/12/2026 às 06:19",
     "top_tags": [
         {
             "tag": "#BalnearioCamboriu",
-            "volume": "Alto",
-            "tendencia": "🔥 Alta"
-        },
-        {
-            "tag": "#Blumenau",
-            "volume": "Alto",
-            "tendencia": "🔥 Alta"
-        },
-        {
-            "tag": "#NaturezaSC",
-            "volume": "Alto",
-            "tendencia": "🔥 Alta"
-        },
-        {
-            "tag": "#TurismoSC",
             "volume": "Alto",
             "tendencia": "🔥 Alta"
         },
@@ -27,14 +12,29 @@
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#SerraCatarinense",
+            "tag": "#TurismoSC",
             "volume": "Alto",
             "tendencia": "🔥 Alta"
         },
         {
+            "tag": "#Blumenau",
+            "volume": "Médio",
+            "tendencia": "↗️ Subindo"
+        },
+        {
+            "tag": "#SerraCatarinense",
+            "volume": "Médio",
+            "tendencia": "↗️ Subindo"
+        },
+        {
             "tag": "#OktoberfestBlumenau",
-            "volume": "Alto",
-            "tendencia": "🔥 Alta"
+            "volume": "Médio",
+            "tendencia": "↗️ Subindo"
+        },
+        {
+            "tag": "#NaturezaSC",
+            "volume": "Médio",
+            "tendencia": "↗️ Subindo"
         },
         {
             "tag": "#Pomerode",
@@ -55,6 +55,18 @@
     "noticias": [
         {
             "id": 1,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Balneário Camboriú oferece abafadores de ruído para pessoas com hipersensibilidade auditiva no Réveillon - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9wVFJGOHgtQXZ2RG1Rd0UwSWtLS0NnNEcxUEs1TmRXTGZ1dVVId1V6YnJGVzVfaC1QLVNXRW40Um4zX0Y1RXplSWdkYTFrajQ?oc=5",
+            "imagem": "",
+            "data": "28/12/2026 às 17:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 2,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Estadual",
             "categoria": "Eventos",
@@ -66,19 +78,19 @@
             "relevancia": "Alta"
         },
         {
-            "id": 2,
-            "fonte": "Santa Catarina em Pauta",
+            "id": 3,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Balneário Camboriú inaugura primeira praça pública de lazer do Bairro Ariribá nesta terça-feira",
+            "categoria": "Turismo",
+            "titulo": "Inscrições para oficinas de verão seguem abertas em Balneário Camboriú até dia 30 - Prefeitura de Balneário Camboriú",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQUmpLZkZhcVJ6VDZHLXR4aGgwVDNfZm80RkNFREREd3FXaXd5YjU1bEpyZ3NuSDEwSXBuYmdNaU1vUEh4cHFIT2VpR1dUM2tMZUhtaXhaZGM4Mk1PTk5LTGtuQjB6blE1M2FlQjlDYlltOUlOV3hwc3kzaEJLa2E1alY5OVdhbndaeUI0MS1MOWs2enc4aGFtZTQzX3FWWFBUb3hEdHJfUTdQZ3RtN1JXLWZVcnFXdExvbE9IOGx1ejVqcUVJY0d5b0h2RXgtNWFGQ1k1YnY0c0ZMOWx1MkdIRA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1yb01HOEtSRDJmU2JzRk5CaGk0Z1JmNEp0Rzd4NloxX2dKM1dJM1BFN29vSkozblJMRk5ZaHdmNXU4dVZKWUNzNDZoUnQta1E?oc=5",
             "imagem": "",
-            "data": "27/12/2026 às 13:49",
+            "data": "28/12/2026 às 16:07",
             "relevancia": "Alta"
         },
         {
-            "id": 3,
+            "id": 4,
             "fonte": "Jornal Trindade",
             "regiao": "Vale Europeu",
             "categoria": "Eventos",
@@ -90,7 +102,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 4,
+            "id": 5,
             "fonte": "Live Marketing News",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -102,19 +114,19 @@
             "relevancia": "Alta"
         },
         {
-            "id": 5,
-            "fonte": "ND Mais",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Destino Verão traz dicas de gastronomia, lazer e turismo em SC",
+            "id": 6,
+            "fonte": "Amo Meu Pet",
+            "regiao": "Grande Floripa",
+            "categoria": "Natureza",
+            "titulo": "A uma hora de voltar para casa, turista encontra vira-lata caramelo em praia de Florianópolis e tem ideia genial para sua adoção",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGQ3bkNBam12RFFiYTA4dXIzOXN0TEk2Tzd1M2J5WVJTRlVmWXktaWUwRG9ObndGQzdXQzJoeFdfMExlNnVRTHFLNmtGMzIwQWNBZkdxbVhJbnlVT3B1dmR3NTVOTGZZMk5LZ0twdHBWcFVKeUJXa0hGal9DTnFrS1FFaE9Kc0MycmU4dTNYZGpCQ2kw?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQLXcwbHlqeUZPSXFZaXlkMkY2bWxlaHVYOVVGMkl2WG5lVHNqd3Z2am1QYklvdFBNT2VEZXpHalE4bFhDdU9lNjdnUnZ1ZFRWUHpYdGtmODE2OXd4eFFsLTkzNWxvZFhhMF91Qm9YR1NzRjJobTlENzc0QVJHbFp2WFM3T3ZoQlNTWFRqVXFfWnBIdGxjV2FoQzI5RndzRjV2Q0pSN2pCYy16T1U3c0dGWFFOUXdNYWE0QW5VZXFNVk1yU0VDSmM3ZDdxUUQxTmlsaGJPUkh4T3BvdDRzb3ZESU4zRi1qQdIB6wFBVV95cUxOVXZ3UVNwVXZOMHpzZ3loalA1N3RsQlZrSDdZSmdwYkYyNnR1UmpFLVp6RG9QcnphWEVaUWMzUDhURU5KWlhlTE82all6TklHVVR5NmtPRlVBSU0xbTU5alhrRjczWkJrVDliVkZVRjBYN0JvQkxETlNMR1ozZllDVHNqY0lrYlFVbXhEV01ycUdkenRIbFg4SkloSXZuaWRQLTBESWU4ZXRrc01Gc2JlN3JWY0tGX2RoblZBNTZZaTE2ZGtWaXlvcVBjbnVuc2h0ME1kZE5EWmRPbTdEZHBxUWNycFNNMTNkV2JJ?oc=5",
             "imagem": "",
-            "data": "26/12/2026 às 12:29",
+            "data": "26/12/2026 às 12:52",
             "relevancia": "Alta"
         },
         {
-            "id": 6,
+            "id": 7,
             "fonte": "Página 3",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -126,7 +138,31 @@
             "relevancia": "Alta"
         },
         {
-            "id": 7,
+            "id": 8,
+            "fonte": "ND Mais",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Destino Verão traz dicas de gastronomia, lazer e turismo em SC",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGQ3bkNBam12RFFiYTA4dXIzOXN0TEk2Tzd1M2J5WVJTRlVmWXktaWUwRG9ObndGQzdXQzJoeFdfMExlNnVRTHFLNmtGMzIwQWNBZkdxbVhJbnlVT3B1dmR3NTVOTGZZMk5LZ0twdHBWcFVKeUJXa0hGal9DTnFrS1FFaE9Kc0MycmU4dTNYZGpCQ2kw?oc=5",
+            "imagem": "",
+            "data": "26/12/2026 às 12:29",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 9,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Primeiro espaço público de lazer do Bairro Ariribá será inaugurado nesta terça-feira (29) - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5wLXBCamhzR0tadmQzYTlZeUdaLU5VOHJKbTZYRnljNDY3aXdxS2I5RGJQZkhrUFJET2NjVjR6X2Q3ZVlrR0dnYTMta3J6X00?oc=5",
+            "imagem": "",
+            "data": "26/12/2026 às 12:26",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 10,
             "fonte": "ND Mais",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -138,7 +174,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 8,
+            "id": 11,
             "fonte": "Site GLP4",
             "regiao": "Vale Europeu",
             "categoria": "Eventos",
@@ -150,7 +186,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 9,
+            "id": 12,
             "fonte": "Santa Catarina",
             "regiao": "Estadual",
             "categoria": "Eventos",
@@ -162,55 +198,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 10,
-            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
-            "regiao": "Litoral Norte",
-            "categoria": "Eventos",
-            "titulo": "Balneário Camboriú realiza último desfile de Natal nesta quarta-feira (23) - Prefeitura de Balneário Camboriú",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE4tbUFRYWtZMDBoc3Y4UkJmZUFyS01SQVNWUHFSQVNLak9sVHY3WmhGOFVXM2lMcmNYN2h6QjZuZ1JjY3NzVDBXN19VX3gwcWM?oc=5",
-            "imagem": "",
-            "data": "22/12/2026 às 13:26",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 11,
-            "fonte": "ND Mais",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Pequeno paraíso de SC com 39 praias terá verdadeira ‘invasão’ de turistas com volume 6.000% maior que a população no verão",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcjRsa3kyU3F2aTloR3pTbDJHQVdrd0RxR1lsU2FJMjlrLTRHZm94NWh5M25QWjB1c1k0VEpreEdZYW4zWnBtWkhuOEdfUTEwRk9taXFCSXR5ZkhTOTZzc2tkaEQtUEJkRmRXY05hT3lzMkhXVExpWXBCOFhJdE04cFdhNE0zdkF6UEc3YU9QM0Jva2tuSU1EcjRxVW5DVXBFcHVnVmNPbk9XeVUxZy1PMm1XaVBxNmREdXRBREJDdXMzQV83c05NUGlZa3NpdzhseTFaUjJBTUxBLURUMmtuZUlhTkc?oc=5",
-            "imagem": "",
-            "data": "23/12/2026 às 18:53",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 12,
-            "fonte": "Live Marketing News",
-            "regiao": "Vale Europeu",
-            "categoria": "Eventos",
-            "titulo": "Oktoberfest Blumenau: patrocínio supera a bilheteria",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYlAwT2Y3YXU1c2dGa2VHRkJlWldiWGRaX1NiYnJFc0gxUEtPbmV6anc1T1lzWmNzNV83RmpFVzhnWlMzM19mMWlzZWxDeXpqV2YxNS1GZWY2SGpDRDZCS240Q2xZR09KZnB5Vkw1SUhTQks5SDdCSWVnekVFalBhNA?oc=5",
-            "imagem": "",
-            "data": "21/12/2026 às 18:30",
-            "relevancia": "Alta"
-        },
-        {
             "id": 13,
-            "fonte": "NSC Total",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Cidade com 32 km de praias e à espera de 1 milhão de turistas começa verão com 100% dos pontos próprios para banho em SC",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPRVN3Z2EtZUUzY0tPdlhHVkk1TzV4bUdKYWNPSVdIdG12X2d5UjZ6S2NBNkl0MnFENDFzSVJDWElsajNoSk1FOV84MGVzUmlSMTg5VFVoZGlrU2NSM2VnN1FHM0Y5T2oxaGdBNmlxQTNfSVdLQXIwd2ZTWWhvbGwxX3hmWEhkVTY5bnpTU1E3ZmNnZF9ua3NLN19UdmFpLXdOSDYwRkpjaW5kWlk5R1pPQktmdG9FRTdyTkg4SGNzc3JFMVNTejJCMDRYUF9KOXl3cWdlOF9LZGxSNDRyNUJkX2F3SmNSMU93RWFJ?oc=5",
-            "imagem": "",
-            "data": "23/12/2026 às 18:15",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 14,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Norte do Estado",
             "categoria": "Natureza",
@@ -222,31 +210,19 @@
             "relevancia": "Alta"
         },
         {
-            "id": 15,
-            "fonte": "Governo de SC / Setur (oficial)",
-            "regiao": "Serra Catarinense",
-            "categoria": "Natureza",
-            "titulo": "Serra do Corvo Branco: uma história que começou com picareta, facão e muita coragem - noticias.sc.gov.br",
+            "id": 14,
+            "fonte": "ND Mais",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Pequeno paraíso de SC com 39 praias terá verdadeira ‘invasão’ de turistas com volume 6.000% maior que a população no verão",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbmpmNjVTUkJyTlY1enR0NGJiaVE4cnZONDl1RUY4SFBoZEQwMklPXzN3Y1c0aHpmcjdiM0dRRWFISk5tdWhMTWd2a1BCQjc2LTVTVXc3SXp0eGV1akJReGVfSTRDejRRRFJtQzRyMWRIcVB3Uk9DOUhCQzVDV2FnQ25lZlo1OGlYUVJGNlk5a3hCVGVzaVRXVDVWOXZJdUROejRxY0twN3ZTMEZZWmc?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcjRsa3kyU3F2aTloR3pTbDJHQVdrd0RxR1lsU2FJMjlrLTRHZm94NWh5M25QWjB1c1k0VEpreEdZYW4zWnBtWkhuOEdfUTEwRk9taXFCSXR5ZkhTOTZzc2tkaEQtUEJkRmRXY05hT3lzMkhXVExpWXBCOFhJdE04cFdhNE0zdkF6UEc3YU9QM0Jva2tuSU1EcjRxVW5DVXBFcHVnVmNPbk9XeVUxZy1PMm1XaVBxNmREdXRBREJDdXMzQV83c05NUGlZa3NpdzhseTFaUjJBTUxBLURUMmtuZUlhTkc?oc=5",
             "imagem": "",
-            "data": "17/12/2026 às 05:00",
+            "data": "23/12/2026 às 18:53",
             "relevancia": "Alta"
         },
         {
-            "id": 16,
-            "fonte": "Prefeitura de Blumenau (oficial)",
-            "regiao": "Vale Europeu",
-            "categoria": "Natureza",
-            "titulo": "Parque Ramiro Ruediger passa por revitalização - Prefeitura de Blumenau",
-            "resumo": "Parque Ramiro Ruediger passa por revitalização Prefeitura de Blumenau",
-            "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE85dXI3ZWIwV1NpMzR4M2dRcnBzUEsxTHB4ZkxwUlgtSjdweDE5UjlKdnd5SDNhdV9sNXBoWS1mNEQwckROcDNKVVg2ZmYwMC1SbnlkVGJxWXBvb0xJZFFTVEVXbko?oc=5",
-            "imagem": "",
-            "data": "11/12/2026 às 02:50",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 17,
+            "id": 15,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Serra Catarinense",
             "categoria": "Natureza",
@@ -258,19 +234,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 18,
-            "fonte": "ingressomais.com.br",
-            "regiao": "Estadual",
-            "categoria": "Natureza",
-            "titulo": "Kharma Festival 2027: Música Eletrônica e Natureza em SC",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zbkpKMjlUcTI3RVA3Slg3WWlzSXZlVVoxSVVsT2tualpXRnJrd3p5UTdpNFpEWkRNeERhWDlzNC14eDZwajZvVXpxUnBhVXR6VE8xdTNmTDBzN3lkRmhXdGZGWm9IM05q?oc=5",
-            "imagem": "",
-            "data": "04/12/2026 às 05:00",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 19,
+            "id": 16,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Natureza",
@@ -282,7 +246,31 @@
             "relevancia": "Alta"
         },
         {
-            "id": 20,
+            "id": 17,
+            "fonte": "Crusoé",
+            "regiao": "Estadual",
+            "categoria": "Natureza",
+            "titulo": "Nesta ilha de águas claras em Santa Catarina, o banho é proibido dentro da reserva e o mergulho recreativo tem endereço certo",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBmQ1dIOVMzUkVFQXNrUmVJdnk2cUhqT1V3Zk1kQWNtY2pkcHpFREltWlFaS2tCX1FSRUZza1RLNkdJOElkUVVELTBqQ1FjQ3RxeldMcnh0ZFRURGdCOHB3a3pZTERyNmpTR2dtTmViTVhzLXVyNWM2WHk2UQ?oc=5",
+            "imagem": "",
+            "data": "28/12/2026 às 13:20",
+            "relevancia": "Média"
+        },
+        {
+            "id": 18,
+            "fonte": "SC Todo Dia",
+            "regiao": "Litoral Norte",
+            "categoria": "Natureza",
+            "titulo": "Atleta vende trufas na praia de Balneário Camboriú para realizar sonho paralímpico",
+            "resumo": "Aos 23 anos, Vyctor Matias dos Anjos acumula medalhas no atletismo e mira o pódio das Paralimpíadas, enquanto concilia treinos e renda extra",
+            "link": "https://sctd.com.br/esporte/atleta-vende-trufas-na-praia-de-balneario-camboriu-para-realizar-sonho-paralimpico/",
+            "imagem": "",
+            "data": "28/12/2026 às 16:05",
+            "relevancia": "Média"
+        },
+        {
+            "id": 19,
             "fonte": "Correio Braziliense",
             "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
@@ -294,7 +282,7 @@
             "relevancia": "Média"
         },
         {
-            "id": 21,
+            "id": 20,
             "fonte": "Canal Rural",
             "regiao": "Grande Floripa",
             "categoria": "Qualidade de Vida",
@@ -306,19 +294,19 @@
             "relevancia": "Média"
         },
         {
-            "id": 22,
-            "fonte": "ND Mais",
+            "id": 21,
+            "fonte": "CLICSC",
             "regiao": "Litoral Norte",
             "categoria": "Qualidade de Vida",
-            "titulo": "Além das praias: Balneário Camboriú reúne opções de lazer para a família nas férias de verão",
+            "titulo": "Balneário Camboriú: trecho da nova orla na Barra Sul recebe decks e iluminação na reta final da obra",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMlNPNGQ4eUIyY0lYeXlzTlhFYjhONEdXNnAzSS1ZcXc2Z1k5dzdHSkoxanNFUFl3WHBnLXZDbnlxaGZrb3B0VXppQ0pReUR0cXhxNm1JeUl3a3MwWVF3eXJlbXM2dXduNlRsMEYydUpnSElkQ3lzTW1Eam5Pa1JtNEFqckdZWW05WjVEYTJnclZnM3AxTXBEcnFVTTAwLVdHQUdIYnhSODJxMkRGY3hUWVQ2N1U1ZG54b3NpNGYzOA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMWVnQS1BMm5weXN3MUlUc0N3VHZCcEtDSWFCMmJWSmZBbHZUaXB3ME5qc1RNbUlYTW8yQUZ6aUw2bW42M1VOelp6aGY2OTlacll4Znh6YjVIR0MtZHZnMkd6cU1yd29IZ0ZMNFY3a0U3aFRaTUMwYnZ0cnhDeVhjOVJ1RWFsZW8xYnpMbDhRMktKZlJ0YTNR?oc=5",
             "imagem": "",
-            "data": "21/12/2026 às 08:16",
+            "data": "16/12/2026 às 22:31",
             "relevancia": "Média"
         },
         {
-            "id": 23,
+            "id": 22,
             "fonte": "Rádio Centro Oeste",
             "regiao": "Grande Floripa",
             "categoria": "Qualidade de Vida",
@@ -327,6 +315,18 @@
             "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbURlZzAtQ1drODlDOTdseGdRc3l6d1Q1cVJnNG1wQWFESi1JSGwzbldZd1hFRnRaWTdrWVB2dlp5Q0FiUnFQTHhCRTNJd0hpX3dxMHFOY1ItWDZVY1B2bVJ6SzNvR3hNX25UZ2l1a1pDUHBUSjh1NUd2UGwxRzRsMFNGeXFDNXJLam11bnJJcUF1V3pUUjFWUTE5Tmt0T29UMkVOaUF4WnRFdlpQdXpTZA?oc=5",
             "imagem": "",
             "data": "22/12/2026 às 21:44",
+            "relevancia": "Média"
+        },
+        {
+            "id": 23,
+            "fonte": "Visor Notícias",
+            "regiao": "Litoral Norte",
+            "categoria": "Qualidade de Vida",
+            "titulo": "Nova orla da Barra Sul em Balneário Camboriú entra no acabamento e vai ter mais que o dobro de árvores",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLV9jWWxOZl9hemRTTGwwQ2hiZXh1T04tcVlXZ19Xbk9xYnVlRUktRWVoVmd6MlNvYk14dVBKcmhlTVkzNnBIYTY2QzBmeGY3QXVWZV9heHBqcDNDYW1OUHYtWnhkU1FYNF9EZU5NZHlXV3A3T2Z2NUY3cDh5dTBZNUpuNU05Sk5feGpHYnhvX3dnTzJmZHpndXotOW5zX2FQc3FyUjJQVlMxYkU?oc=5",
+            "imagem": "",
+            "data": "16/12/2026 às 22:29",
             "relevancia": "Média"
         },
         {
@@ -344,9 +344,21 @@
     ],
     "defesa_civil": [
         {
-            "titulo": "Atualização: Temporais com chuva pontualmente intensa no domingo (27) e temporais isolados na segunda (28) e terça-feira (29) - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNb01PajFwQ3N2Ml9Pd2dTRGJkamdQYzc3MkdrdDRKeEpXc0w0S2VIWmdRVGc1UDI1eVEyc3d3cTh6NGRpR3VJNWF1YzAtTFlBdVdVWlRwZFFRRUJWd2FlVi10ZzJnQjRHU1Itd0FPVVJERElyMVU0S0lWSE1pdFpXaEdfUlhfaXdKalp1VTRZYW5HSkRxcWZaVXItS1k0bjdLZWc4TGF4b0taZmIxWHpVNTc3VWRIXy1GM00tZF9Wb2d4ZmJldVVXa0RMR1Foc3FWbmJfeER6ektfRTFKVjRwUWF1NA?oc=5",
-            "data": "27/12/2026 às 11:19",
+            "titulo": "Temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas 5 horas - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPcFctUUxMMEI3ZUlkaEdyMzFmTTZ3cUltZnoxdUlCcnBvRG1KQ0JRSG91U0F1ZkRncHlud3VLd1lkcWVEZFBST1pqNFJ4UWp2N1FxTnJFMDI2d2U1R3ZSeVRRMzJUV0o2Tk5Uclh6OGFWSkZOSngxUzBiWGI0MVJCWWZUc01INmlheVpjRWdxZ0R0U1lrVlJvcTF5M0Y5Nk9EX20wbUVpVlJVc1FJMk9URGduWWZiZEVFWk9kdmlOOHE1bUhTbTYyd0pFOA?oc=5",
+            "data": "28/12/2026 às 18:22",
+            "fonte": "Defesa Civil de Santa Catarina (oficial)"
+        },
+        {
+            "titulo": "Chuva acima da média, tornado e tsunami meteorológico marcaram setembro em Santa Catarina - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUUlBMVBtVWI5R2NEcWRkTUhsb3FHaWFtS1BSUFpTcmtxczdrb2pQWHJhQUpnOFhfQ0JUQjRJdndxMHlhWG4tamtWbkR4QTJIOWpUcWgxQXp2R2hCbENWQWZMVlBYaEhvel9lQm5LeXNQMWkzYTJpem5NSURHcUpiTnJsSkRwcnhFYXhkLUVUR0s5WnZ6ek1qcEs3UWI2VjBtX0FhZjFLdmhpWlBadU1GVGE1WHVBTG1CUldROTlocFhXRDByenJJX2xzNnNYVGoyZGUxRmhrWmVsN18yU3BIRw?oc=5",
+            "data": "28/12/2026 às 11:13",
+            "fonte": "Defesa Civil de Santa Catarina (oficial)"
+        },
+        {
+            "titulo": "Temporais isolados e chuva pontualmente intensa entre as tardes e noite de segunda (28) a quarta-feira (30) - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQaTZGSlhJX2xTWDkwak9DZ1VudXBMVEI2UjRrYnRLQnRFbndKYkE2WmhYRGdFZThQV1g1ZlB2anE2dXhkYWppUDY5Zkx5RExjY0tLRUljMUFoaXh6dVFxaC1OeEJaRHFHbVZFWjQ2ZnpFdTFXQ1BWQVJQUWNPMkdScFlLRndZREh4dGFYTlVyQjVtWDlhcFpIbHhpOHNCaDFmOVV4OVhacWpBLW8zdVA1bnlXVGxDVk5iSmkwYS1lMko1X3JHSWdGSlhJWlFFaUk?oc=5",
+            "data": "28/12/2026 às 10:27",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         }
     ]
