@@ -283,10 +283,18 @@ def coletar():
                  "parques tecnológicos", "parque tecnológico",
                  "dores de cabeça", "cidade mineira", "minas gerais",
                  "redemoinho", "tempestade de areia", "interditado",
-                 "interditados", "interditada", "interditadas"]):
-                continue
+                 "interditados", "interditada", "interditadas",
+                 # Fora de tema vistos na auditoria de 30/12/2026:
+                 "pega fogo", "pegou fogo", "exportações", "exportacoes",
+                 "floram -", "fundação municipal do meio ambiente",
+                 "pega jacaré", "troca beijos", "crescimento econômico",
+                 "contas em dia", "funchal",
+                 "parque de santa catarina"]) or "funchal" in fonte.lower():
+                continue  # Funchal/Portugal: "Santa Catarina" fora de SC
             palavras_titulo = set(re.findall(r"[a-zà-ÿ]{4,}", titulo_baixo))
-            if any(len(palavras_titulo & outro) / max(1, min(len(palavras_titulo), len(outro))) > 0.6
+            # 0.5 (era 0.6): em 30/12/2026 a mesma história de Cabeçudas
+            # entrou 2x com títulos diferentes (sobreposição 0,56).
+            if any(len(palavras_titulo & outro) / max(1, min(len(palavras_titulo), len(outro))) > 0.5
                    for outro in titulos_vistos):
                 continue
             chave = link.split("?")[0].rstrip("/").lower()
@@ -346,11 +354,38 @@ def selecionar(noticias):
     selecionadas.sort(key=lambda n: (n["relevancia"] == "Alta", n["_dt"]), reverse=True)
     # Giro de regiões (regra do Luiz, 18/12/2026): nunca duas seguidas da
     # mesma região quando houver alternativa, preservando a ordem acima.
-    giradas, restantes = [], list(selecionadas)
-    while restantes:
-        idx = next((i for i, n in enumerate(restantes)
-                    if not giradas or n["regiao"] != giradas[-1]["regiao"]), 0)
-        giradas.append(restantes.pop(idx))
+    # Busca com retrocesso (30/12/2026): o giro guloso encalhava duas
+    # "Estadual" seguidas no fim mesmo havendo arranjo válido. Tenta os
+    # itens na ordem original e poda quando uma região passa da metade
+    # do que resta; se não houver arranjo, cai no guloso.
+    def girar(restantes, ultima, orcamento):
+        if not restantes:
+            return []
+        if orcamento[0] <= 0:
+            return None
+        orcamento[0] -= 1
+        contagens = {}
+        for n in restantes:
+            contagens[n["regiao"]] = contagens.get(n["regiao"], 0) + 1
+        if max(contagens.values()) > (len(restantes) + 1) // 2:
+            return None
+        vistos_regiao = set()
+        for i, n in enumerate(restantes):
+            if n["regiao"] == ultima or n["regiao"] in vistos_regiao:
+                continue
+            vistos_regiao.add(n["regiao"])
+            resto = girar(restantes[:i] + restantes[i + 1:], n["regiao"], orcamento)
+            if resto is not None:
+                return [n] + resto
+        return None
+
+    giradas = girar(list(selecionadas), None, [20000])
+    if giradas is None:
+        giradas, restantes = [], list(selecionadas)
+        while restantes:
+            idx = next((i for i, n in enumerate(restantes)
+                        if not giradas or n["regiao"] != giradas[-1]["regiao"]), 0)
+            giradas.append(restantes.pop(idx))
     selecionadas = giradas
     resultado = []
     for i, n in enumerate(selecionadas, start=1):
