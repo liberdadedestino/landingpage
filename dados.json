@@ -1,5 +1,5 @@
 {
-    "atualizado_em": "30/12/2026 às 06:22",
+    "atualizado_em": "31/12/2026 às 06:20",
     "top_tags": [
         {
             "tag": "#BalnearioCamboriu",
@@ -12,14 +12,14 @@
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#Florianopolis",
+            "tag": "#SerraCatarinense",
             "volume": "Alto",
             "tendencia": "🔥 Alta"
         },
         {
-            "tag": "#OktoberfestBlumenau",
-            "volume": "Alto",
-            "tendencia": "🔥 Alta"
+            "tag": "#Florianopolis",
+            "volume": "Médio",
+            "tendencia": "↗️ Subindo"
         },
         {
             "tag": "#Blumenau",
@@ -27,7 +27,12 @@
             "tendencia": "↗️ Subindo"
         },
         {
-            "tag": "#SerraCatarinense",
+            "tag": "#Pomerode",
+            "volume": "Médio",
+            "tendencia": "↗️ Subindo"
+        },
+        {
+            "tag": "#OktoberfestBlumenau",
             "volume": "Médio",
             "tendencia": "↗️ Subindo"
         },
@@ -35,11 +40,6 @@
             "tag": "#NaturezaSC",
             "volume": "Médio",
             "tendencia": "↗️ Subindo"
-        },
-        {
-            "tag": "#Pomerode",
-            "volume": "Baixo",
-            "tendencia": "↔️ Estável"
         },
         {
             "tag": "#PraiaDoRosa",
@@ -55,6 +55,66 @@
     "noticias": [
         {
             "id": 1,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Réveillon de BC: Passarela da Barra e molhes terão acesso restrito - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1IaV9qcjY2cm4xdjBiS3lNTnNkcGF3RjZma1dhNk9IWUtmXzNzTUhLaFdWVnJZbmhWa0FucmFjNkxzYTRhcV93QlNyYno3ZjA?oc=5",
+            "imagem": "",
+            "data": "30/12/2026 às 18:59",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 2,
+            "fonte": "Jornal de Pomerode",
+            "regiao": "Pomerode",
+            "categoria": "Turismo",
+            "titulo": "Festa Pomerana, gastronomia e turismo estão entre os assuntos mais buscados sobre Pomerode no Google em 2026",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxObW41TEViUVRtTWI5Z0ItYWIzX29kejFYSENfLW1MQzcyS250alU4MzN1cVVjSWFLb25UWTRqODR1c1k4SEF3REJBM0UzQXF3OS10WVd2LS1ieVNUVmI1TGxlU0p5TkxDYWtLUjVHVkVBQVBFU25Dd2JNMnhHb2l1SFR1WHVBcllQTklwZzhiWnhVYmJRXzlzVXZZT2tuaDNNekpCQ1JRcVM3N0Z4Wmt2ZlpKU2FyZmFqeXRWeUZLUG5va1dEMmxublBZT05wR3l1bTVyUldTQXh1UnNQ?oc=5",
+            "imagem": "",
+            "data": "30/12/2026 às 13:54",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 3,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Eventos",
+            "titulo": "Centro de Controle Operacional de BC terá funcionamento especial no Réveillon 2026/2027 - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9iTk82Z2RUYW5PdDZKeFA1ZDBtVEdCelNIVndoTVd4SzRLbXVqZlJoU29CUTZKVGtIZ2FHc3lBX3NCZFczYjNLWXpEQTM2OU0?oc=5",
+            "imagem": "",
+            "data": "30/12/2026 às 12:43",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 4,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Estadual",
+            "categoria": "Turismo",
+            "titulo": "Estação Verão: CBMSC alerta para os riscos em piscinas e água doce no fim de ano - Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzd1M29vdmVscVFvM2hJWDdEdnhVenRVYkw5NllOMkpZTmJoMmwyaTJsY2YwYnAyMUNFMUcxQnhLZHVFdXh0dWlNUy1fd1NMSUw4SUpnTlpaaGJHYWplZTlXNUViYmhSTU94SFRZTDktTGF2a3h5R2wxTm1aVUJKakdmWG5ZeVgxcjY2YUFIZVFneklfbkpUeEVZSXJsTUFsTEo3alJfRjYzOXc?oc=5",
+            "imagem": "",
+            "data": "30/12/2026 às 10:31",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 5,
+            "fonte": "Prefeitura de Balneário Camboriú (oficial)",
+            "regiao": "Litoral Norte",
+            "categoria": "Natureza",
+            "titulo": "Ambiental orienta sobre descarte correto de resíduos na praia - Prefeitura de Balneário Camboriú",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1vVndpSXNCMXZfV2NRT1hVUlIzcTZycW9tN1lmbE4zYVprS1N4U001SXpORXZMcXJneC1QZHN0MUJyUTN1Sy1ReWpFMWl4NW8?oc=5",
+            "imagem": "",
+            "data": "30/12/2026 às 09:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 6,
             "fonte": "NSC Total",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -66,19 +126,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 2,
-            "fonte": "Jornal do Vale do Itapocu",
-            "regiao": "Norte do Estado",
-            "categoria": "Eventos",
-            "titulo": "Fenômeno da Oktoberfest, banda alemã fará três shows pertinho de Jaraguá do Sul em janeiro; veja os horários e quem entra de graça",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBQOWN1T2cyZG5TNkUwWUxwazloOHItTEhQMnNGdVB5TkJDWEtlZTRJNERKMlpYbHhPT0JmQ3RuTW9MQk9BdmtfUlNuUHdYTnN0QVQ1bUFYWmNOa00zTjRJQVR3?oc=5",
-            "imagem": "",
-            "data": "29/12/2026 às 13:13",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 3,
+            "id": 7,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -90,7 +138,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 4,
+            "id": 8,
             "fonte": "ND Mais",
             "regiao": "Serra Catarinense",
             "categoria": "Turismo",
@@ -102,7 +150,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 5,
+            "id": 9,
             "fonte": "ND Mais",
             "regiao": "Estadual",
             "categoria": "Turismo",
@@ -114,7 +162,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 6,
+            "id": 10,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Eventos",
@@ -126,7 +174,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 7,
+            "id": 11,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Estadual",
             "categoria": "Eventos",
@@ -138,7 +186,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 8,
+            "id": 12,
             "fonte": "Santa Catarina em Pauta",
             "regiao": "Litoral Norte",
             "categoria": "Qualidade de Vida",
@@ -150,7 +198,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 9,
+            "id": 13,
             "fonte": "Jornal Trindade",
             "regiao": "Vale Europeu",
             "categoria": "Eventos",
@@ -162,7 +210,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 10,
+            "id": 14,
             "fonte": "Página 3",
             "regiao": "Litoral Norte",
             "categoria": "Turismo",
@@ -170,11 +218,11 @@
             "resumo": "Leia a matéria completa na fonte.",
             "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQYmRCZzZCWm9sZGxxT0VITEFXSWxFWnctbVA4RHg3YnRYQWM4Z2FDY3I3dkZmZGhsNFoxWkJoWmpOV0Y1aGowdXdfbl9Jcjc5cmZHWkFQWUZwV2E4VE5nRmlNa1M2dnBiZHhpTzFuUzE4U29MZEhzcFJFRzFFOTdMQUxuUEZPXzVGOFlWWEFGWDdmMTdFdWFOVTNmeXRIVEt4Y0phUUgwVjc5RnZrOXdfR0NyM1NZdlJyRUdIcmZWVUs1c2Vn?oc=5",
             "imagem": "",
-            "data": "26/12/2026 às 18:01",
+            "data": "26/12/2026 às 18:00",
             "relevancia": "Alta"
         },
         {
-            "id": 11,
+            "id": 15,
             "fonte": "Amo Meu Pet",
             "regiao": "Grande Floripa",
             "categoria": "Natureza",
@@ -186,43 +234,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 12,
-            "fonte": "ND Mais",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Destino Verão traz dicas de gastronomia, lazer e turismo em SC",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGQ3bkNBam12RFFiYTA4dXIzOXN0TEk2Tzd1M2J5WVJTRlVmWXktaWUwRG9ObndGQzdXQzJoeFdfMExlNnVRTHFLNmtGMzIwQWNBZkdxbVhJbnlVT3B1dmR3NTVOTGZZMk5LZ0twdHBWcFVKeUJXa0hGal9DTnFrS1FFaE9Kc0MycmU4dTNYZGpCQ2kw?oc=5",
-            "imagem": "",
-            "data": "26/12/2026 às 12:29",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 13,
-            "fonte": "Site GLP4",
-            "regiao": "Vale Europeu",
-            "categoria": "Eventos",
-            "titulo": "Da primeira Oktoberfest à Festitália, exposição gratuita revisita as festas de Blumenau até janeiro",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTkpwYVlLemhyZWtqV1NpR0hkQVZqUHF5SDk1YkhYbW9GNkJBRUxZY2Ztelc0LVp5M2tsVFlyeWNKaWZ5WW5TS3FNaHlsOFNWS2VJZy1oVXVod0ptdlF4NV9nSnU0ZmVrQmcwRjdBS090REZSN1phUE9fWHU3WVRya0lSOWIxcmRvOGY2ZWJHZmNNaDdLUU1WTGQyMWhQT2NtdUNwR2hLS3I4Njd6SEo4anNBT1U3b0liV01LLUFlcXo?oc=5",
-            "imagem": "",
-            "data": "23/12/2026 às 20:39",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 14,
-            "fonte": "ND Mais",
-            "regiao": "Estadual",
-            "categoria": "Turismo",
-            "titulo": "Pequeno paraíso de SC com 39 praias terá verdadeira ‘invasão’ de turistas com volume 6.000% maior que a população no verão",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOcjRsa3kyU3F2aTloR3pTbDJHQVdrd0RxR1lsU2FJMjlrLTRHZm94NWh5M25QWjB1c1k0VEpreEdZYW4zWnBtWkhuOEdfUTEwRk9taXFCSXR5ZkhTOTZzc2tkaEQtUEJkRmRXY05hT3lzMkhXVExpWXBCOFhJdE04cFdhNE0zdkF6UEc3YU9QM0Jva2tuSU1EcjRxVW5DVXBFcHVnVmNPbk9XeVUxZy1PMm1XaVBxNmREdXRBREJDdXMzQV83c05NUGlZa3NpdzhseTFaUjJBTUxBLURUMmtuZUlhTkc?oc=5",
-            "imagem": "",
-            "data": "23/12/2026 às 18:53",
-            "relevancia": "Alta"
-        },
-        {
-            "id": 15,
+            "id": 16,
             "fonte": "Governo de SC / Setur (oficial)",
             "regiao": "Norte do Estado",
             "categoria": "Natureza",
@@ -234,7 +246,31 @@
             "relevancia": "Alta"
         },
         {
-            "id": 16,
+            "id": 17,
+            "fonte": "Governo de SC / Setur (oficial)",
+            "regiao": "Serra Catarinense",
+            "categoria": "Natureza",
+            "titulo": "SONORA - Com expectativa de grande público, inauguração da pavimentação da Serra do Corvo Branco muda para espaço mais amplo no pé da serra - Governo de Santa Catarina",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPa1FZMUdLRWFzMmpiSmI1OUF0Uy1qdEFzRnNTZEtESmFIeVFMRk1aRXpBR0g4bGY3MXhCQkhlTWZDamlDVy05MXpUYVBtVDh5X21QTGtTT0IzSU43WTE1NS04b3VmcFY0cXg3aHlPYjNVVm5CTWJXMDlSZUJYOV9UTWdONW55c3Vfc3l3WFl5RlpqVnRsbVY3ZXJOTVUyb1h4YWR2OEhCLWU2MnlhZmxoeVBmRVprekRNdFUyTG8yU0ZFeEFReDFHSkNvRkd4a1pWcnpCcVNkbjlVOXNQSFdRT1FjR2w0NWItOUUtV2V0TUFuS1FVTW9j?oc=5",
+            "imagem": "",
+            "data": "08/12/2026 às 05:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 18,
+            "fonte": "Gazeta do Povo",
+            "regiao": "Norte do Estado",
+            "categoria": "Qualidade de Vida",
+            "titulo": "Joinville aposta no turismo de lazer com mirante na Babitonga",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNc2FabmVFRmVQM1U5MTh1OFdVNzJDODVTcWRkMXIzNmNWYUtxQV84bUdJdnB5VXpCdVZGQ3hhVUIzbmMwWTQwUXhpV2lWRUJ3VWlNaUdHLTQyby1FdEVzUS1TdHFLcnFCeDlyUzduVUVqSm1TQXNPQXhKdUwxZVp2VzRheGxfT1dqTGJLdmRWTFg1OUNfQjE5RGNKQUg?oc=5",
+            "imagem": "",
+            "data": "06/12/2026 às 05:00",
+            "relevancia": "Alta"
+        },
+        {
+            "id": 19,
             "fonte": "topingressos.com.br",
             "regiao": "Estadual",
             "categoria": "Natureza",
@@ -246,7 +282,7 @@
             "relevancia": "Alta"
         },
         {
-            "id": 17,
+            "id": 20,
             "fonte": "Prefeitura de Balneário Camboriú (oficial)",
             "regiao": "Litoral Norte",
             "categoria": "Natureza",
@@ -258,55 +294,31 @@
             "relevancia": "Alta"
         },
         {
-            "id": 18,
-            "fonte": "Jornal do Vale do Itapocu",
-            "regiao": "Estadual",
-            "categoria": "Natureza",
-            "titulo": "Santa Catarina já tem 27 meias maratonas marcadas para 2027, da serra às praias; veja qual fica mais perto de você",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNT1hFMHRLRHphRkpfbnNTSXVJSE1oc1Y0XzBFMmR0cEYyMmEyemJ1OWxHcndfak54bHdVUDJXb3dWLWRZVFJLWDRub2VFMnE3NzduVWFCTGlSVEhiMzVzZEhXODRLRUREemJR?oc=5",
-            "imagem": "",
-            "data": "29/12/2026 às 15:03",
-            "relevancia": "Média"
-        },
-        {
-            "id": 19,
-            "fonte": "Canal Rural",
-            "regiao": "Grande Floripa",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Os 17 alemães que subiram o rio de canoa em 1850 deram origem à cidade catarinense que hoje supera Florianópolis em qualidade de vida",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOF9PdjhrSEdyVG1CeGVjSy1FMFdZY0RidDNPeTlfNU8xOVFhMW9NWXBOc0t2bGE2RXcxUHZoX0ZWbjJKdjF5emVfcDROQ3M4X3hNWjB3WWFGRXQ2MWxwUGdVRVU5WnJKbFQ4RnU3dWt2dlFfNjVtQnN3TTlIRUxPazFKWjM3WlZFdnU0TUVtb0ZoSDRtbGE4WUpuWENpT2loblpuSFc0NjA5bHVtZmNnV213b3hHZGpoWS1VM1lxZmtlWVBjemlRcW1ZeXlLR1NkY1BRWExzWWtCNWpxUlJWWHFnNVRSMVBmNnRsVkRxNXlqVXZmeUpCVDdDOGNyUFVZUlcxTW1tMm5WN2EybldFXzk0Wi12cE0?oc=5",
-            "imagem": "",
-            "data": "23/12/2026 às 07:07",
-            "relevancia": "Média"
-        },
-        {
-            "id": 20,
-            "fonte": "Misturebas News",
-            "regiao": "Estadual",
-            "categoria": "Natureza",
-            "titulo": "Tobogã Vertigem, de 42 metros, fica em parque de Alfredo Wagner aberto até 17 de janeiro",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83Y3NrN2haYzczLWRaSzhjVGZoTkc5VUl1MXF5akxRTHZ5eGJlNFJXRl80blFGRHNla2dRcmVRLUZzX2YxbzZiZGltX0xTa3pJc0wxU3FBLWIyMTVUUy10X0JNX0tPT1BwMXhqVjEwLVpYNUNXQTJr?oc=5",
-            "imagem": "",
-            "data": "29/12/2026 às 08:02",
-            "relevancia": "Média"
-        },
-        {
             "id": 21,
-            "fonte": "Rádio Centro Oeste",
-            "regiao": "Grande Floripa",
+            "fonte": "SC Hoje",
+            "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
-            "titulo": "Na Ilha une celebração, atividade física e bem-estar em Florianópolis",
+            "titulo": "Feira da Orla muda horário e funcionará das 16h às 23h",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbURlZzAtQ1drODlDOTdseGdRc3l6d1Q1cVJnNG1wQWFESi1JSGwzbldZd1hFRnRaWTdrWVB2dlp5Q0FiUnFQTHhCRTNJd0hpX3dxMHFOY1ItWDZVY1B2bVJ6SzNvR3hNX25UZ2l1a1pDUHBUSjh1NUd2UGwxRzRsMFNGeXFDNXJLam11bnJJcUF1V3pUUjFWUTE5Tmt0T29UMkVOaUF4WnRFdlpQdXpTZA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPal9LanE2Tmk3ZVV1c0l4aHMwamwyN28xMnl6aTVGVnZITW1oOWlDSGZFWGNEc1dTVEFDdU81NktVR3VzM3hEN1BoSzRBcUtobHlqb1V6VW9xMWFDeHhMQ1FuRDBqS05acFBYVE5OSFd3SzZwUTN6eVRGUjBaNEZCUA?oc=5",
             "imagem": "",
-            "data": "22/12/2026 às 21:44",
+            "data": "30/12/2026 às 17:47",
             "relevancia": "Média"
         },
         {
             "id": 22,
+            "fonte": "No Ponto SC",
+            "regiao": "Litoral Norte",
+            "categoria": "Qualidade de Vida",
+            "titulo": "Feira da Orla de Balneário Camboriú passa a funcionar até as 23h durante o verão",
+            "resumo": "Leia a matéria completa na fonte.",
+            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONjZrXzlpczV2U25sNmJtbk5Lc1poVVN2bmZBQXY5NW1YbWY3Q19iblAyUWIzS3lxN1Zfck8yYWh0WkZTRmVqbGh6TnhKTlZOMXpJclVFaEU0RlNXWHlGMWNncjlZeVB2SDBsVm5EOVZyWDlBc1lwb0JTZXVDTHZza1ZkdGIxWi1ZSTJ1TUFEWHRvZ1lMVnA4SEx5OGdFaWJkZ2hIRV9wR3BwWVkxaDBxUGlVdmNPNU1j?oc=5",
+            "imagem": "",
+            "data": "30/12/2026 às 18:19",
+            "relevancia": "Média"
+        },
+        {
+            "id": 23,
             "fonte": "Correio Braziliense",
             "regiao": "Estadual",
             "categoria": "Qualidade de Vida",
@@ -318,65 +330,53 @@
             "relevancia": "Média"
         },
         {
-            "id": 23,
-            "fonte": "CLICSC",
-            "regiao": "Litoral Norte",
-            "categoria": "Qualidade de Vida",
-            "titulo": "Balneário Camboriú: trecho da nova orla na Barra Sul recebe decks e iluminação na reta final da obra",
-            "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMWVnQS1BMm5weXN3MUlUc0N3VHZCcEtDSWFCMmJWSmZBbHZUaXB3ME5qc1RNbUlYTW8yQUZ6aUw2bW42M1VOelp6aGY2OTlacll4Znh6YjVIR0MtZHZnMkd6cU1yd29IZ0ZMNFY3a0U3aFRaTUMwYnZ0cnhDeVhjOVJ1RWFsZW8xYnpMbDhRMktKZlJ0YTNR?oc=5",
-            "imagem": "",
-            "data": "16/12/2026 às 22:31",
-            "relevancia": "Média"
-        },
-        {
             "id": 24,
-            "fonte": "O Antagonista",
-            "regiao": "Estadual",
+            "fonte": "Canal Rural",
+            "regiao": "Grande Floripa",
             "categoria": "Qualidade de Vida",
-            "titulo": "Colonizada por famílias de origem alemã a partir de 1915, a cidade de menos de 6 mil moradores tem a melhor qualidade de vida de Santa Catarina",
+            "titulo": "Os 17 alemães que subiram o rio de canoa em 1850 deram origem à cidade catarinense que hoje supera Florianópolis em qualidade de vida",
             "resumo": "Leia a matéria completa na fonte.",
-            "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPMmRYWDQwbnpUaGY0ajFfcmtseEktX0MzYi1hc0JsYWxKYUZVa1NneHBaTGJPNVFaZThLWGdKVUx6dHQtRVNrS2RoWnY1SktiTlJ5Vmd4VmtlV2RzUl92WlZydi1pMmtwM2tiblZQLTRNMHg1MjBjZWxyVmZrX0RRNTFoTlktVktoZDhDSVhVUW5mX3lsWEpwVVREZFdaX1NWalFjVUNJSDJYMWtjazNrT0xoRExxMTBKRkxhSHRfUzd3N25RVlhDRFg2YzE4RWlsR3lLdHVBVkxFaW5mbWR4QlN1Z3lKdEs0THdlLTlTamdRaDNZdVUxY3AzeWJiYzV5Q2tza0ljekVkSV8zSFk1VUdCdHA?oc=5",
+            "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOOF9PdjhrSEdyVG1CeGVjSy1FMFdZY0RidDNPeTlfNU8xOVFhMW9NWXBOc0t2bGE2RXcxUHZoX0ZWbjJKdjF5emVfcDROQ3M4X3hNWjB3WWFGRXQ2MWxwUGdVRVU5WnJKbFQ4RnU3dWt2dlFfNjVtQnN3TTlIRUxPazFKWjM3WlZFdnU0TUVtb0ZoSDRtbGE4WUpuWENpT2loblpuSFc0NjA5bHVtZmNnV213b3hHZGpoWS1VM1lxZmtlWVBjemlRcW1ZeXlLR1NkY1BRWExzWWtCNWpxUlJWWHFnNVRSMVBmNnRsVkRxNXlqVXZmeUpCVDdDOGNyUFVZUlcxTW1tMm5WN2EybldFXzk0Wi12cE0?oc=5",
             "imagem": "",
-            "data": "20/12/2026 às 19:23",
+            "data": "23/12/2026 às 07:07",
             "relevancia": "Média"
         }
     ],
     "defesa_civil": [
         {
-            "titulo": "Temporais com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZXZUcWlOZG16ajU5N2NxNjNpZm1IZll4R0JqT1kzMzU0RTRyLXBUb0hDNmFQX0FjNXBjUGU0V3ZlU1hwTWVCNkdtcExLUmFaZzJfM3JHTlJuVmNJTDR5UXlVSDZ6U0FVbkZFTjV5TW5xMTNSMHJyN1kwX2ZUdm15MGpSM3FBMEphdXNlc1RtTzMzWVFkdDRzQlQ5dlZ3SFY2WS1UWW9tSnJ5bm5sZ2Ezeng5dw?oc=5",
-            "data": "30/12/2026 às 02:58",
+            "titulo": "Arquivo de Alerta - Página 428 de 587 - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE54a2NnLTVXcllYdjJJcERCZ2tXbGZCU0pVdjVlOFBTZUhDUUNfRXBmZ2prS3dHR0NvT1F1dnFYdllpZEVNVXdhVzVqX3pJSXo5Y0xpdjJPS1RsOFR4YWdad2JrTnhFODQ?oc=5",
+            "data": "31/12/2026 às 02:21",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporal com raios, rajadas de vento, granizo e alagamentos nas próximas 2 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNkFaOUlYUjV5V3NKVHgxZUo4X01La3ZUT0h2djZxamppZC1ENUkxNExYZC1vN1o4SmhMTUlVR3VuMk1WbEtaS25IWXdmblJfYUI0bkhmalExU2wyd0o3RDMyVVQ0OW1oNTk5VVpXZDZiM1VscEI5QUs3LTJuZGt2QW85M3g3VmotUWdpelItUFdaNGNtMkVmM3RIcmtRWVpkRC1fcXRZS1UtZ1lYZ2hZNl9B?oc=5",
-            "data": "30/12/2026 às 02:43",
+            "titulo": "Arquivo de Alerta - Página 90 de 587 - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBwdV94RE8xRm5rVHEzV3FqVFBZSHY4YnpBeVd0WEhEc05NT1IyR2F0bExsdEJvdXIwT2RzNWtWbnJwUVJfSTFYTlZIdG84S3FKTE5HMi1TQVo5N1JuRDZzWHBaN3hNUQ?oc=5",
+            "data": "31/12/2026 às 02:16",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas 4 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQcm05X3BkRTBMR0U4YlR3bDZiX3k1cDlmMjA5bWZua0h4YW92SlVnUG1FWVZaQWhBaEh1ZDJLcnBXVFpyWDgyNDk1dVdjTWk0Qy1XOGtpYlk1QnVWNnVVRm5SOTFyT19KOUE4V08yZmhSdE1obVF2SkVqRi1SUGlDc2tUTjNLQUNYam52TE1NWURjazFqX2tNTzNTSzFPNVZkX2ZCTHlyZHJXVG9iTWNvRFlQdlFsbmpLWkRHQ2wzWXhCVnNLeWl2V2Vn?oc=5",
-            "data": "30/12/2026 às 02:20",
+            "titulo": "Temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas 2 horas - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNUWZLcV9KcDNfWmVaMEwyUF96Skw0eWVSTzRtTVVDSVNIU2hnWWJPZmE3LW5Yd2NUdUpyaktxdEZubDVJLUlvT1M0Q2NGLTE3Wno5dWZLeHV0Y0FGMUFCUUxkWVIySHVmSjRzdXhiWnRsczZrQjBQelJVN0JsT1B4TUlabWVzT0FZZ0R4LUgxQnVrSG4yVmtBY3pfS19sYlVKREZSc0ZramNBaEk5UzZpWmJHTXZwV0d1UDZ1OVFFcVdVajJhYjNRdnNyNGJjMW1XRlVz?oc=5",
+            "data": "30/12/2026 às 21:46",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporal com raios, rajadas de vento, granizo e alagamentos na próxima hora - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ3E0WkFUVEdIN1V5N1d0MlJCN3ZXNGIxM2ZtZ3Q4ekRubi0zbWlaaWVSeDRRWFhiemxYQ1ozQ2Z5YU1CbTB3d3ZZS0JyNUt5VURXQTZDdWswZlpDT2g5NzROclRDWnduZTF2aDI4RDFMdDNvTDlxN0JPNkhPaEhSUzVmOEw3aktjZGx2emIzbEJISnR3MGw4UUw5dFF6d1VHN0RsVjJnQWxaZw?oc=5",
-            "data": "30/12/2026 às 02:16",
+            "titulo": "Temporal com raios, alagamentos, rajadas de vento e granizo na próxima hora - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVzZoZEQtV2VIZV94bGg3RWpYR2pHajl6RGRpV0w5cHVmZjFXS2o2YjhQdFZNOWdYTkFidDNaV2hkbEp6bXVfUkNMbVMxdTJESzM2QlNkVzYxS3ZJcUpuRERyT3RmakQ2MHNsaF9DTUpQQjMzUGpPekl6R3JtY1E5SWpDUDNXNVJITnczVjVFYWZnbF9ENnU1RnR1Mm91cW1NSlNYYWV5VW84dw?oc=5",
+            "data": "30/12/2026 às 20:13",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporal com raios, rajadas de vento, granizo e alagamentos nas próximas 3 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxON1VhMWRObTV5aHZQbVAzeUM5QUJZU2RYcmp4YU1VcEs5S2pGdHdSVEcxMV9BeWxjRFhuWUF3ZWFpdWFQUHBrNm9Ca3lURk4xLWV5MWZjYThTUGM4V2pSNmtwNlBweEFXc1hobnc0RGhWeWRiSVZBQlJCanY2bXU4TEg2SUx2U25NVElMNEV5Q3BlLUMxQ0ZPYjVJSmFhWTVlUmMxZWxnRUdVTTBtNTNaMQ?oc=5",
-            "data": "30/12/2026 às 00:13",
+            "titulo": "Arquivo de Alerta - Página 163 de 587 - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OZ2NmUXEzd2dZek5Cb1lQWmJ0Q19lYmVlbE8tSDB3cUZfclFFRUpYUFoyUld5V0lHcy02TUNKVDdXSE1vdnlJWUZkcHpNVGctcTU0NHo1alhxbHJzT1lrdXE3T2c1TVE?oc=5",
+            "data": "30/12/2026 às 19:58",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         },
         {
-            "titulo": "Temporais isolados com raios, rajadas de vento, granizo e alagamentos pontuais nas próximas 5 horas - Defesa Civil - SC",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRU9QeExqWWtQMFVWNmtyekxDdGlHajV2LXdsQ0phYWtvMnYzTl8xYVZkZGs2N1dZVkE1WUVaaFhYM2JQcnlURktTeVVWS3RCQUJ1d0ZJRzdCQThwRjVfUXZCQ2pFa3pQT01SZ2tXQ2RuZHh3bUJfN3phLXB6NXZrM0MxYXFDWThYOU1mMXNTWTRQM01XWUJBMWZfMEh5Q2U0NzRkdndYRUtaZXVLc0EyTXZsMGVfSjZIMkJYd2xfSTdFcUhDSFExZTlWNA?oc=5",
-            "data": "30/12/2026 às 00:04",
+            "titulo": "Temporal com raios, rajadas de vento e granizo na próxima hora - Defesa Civil - SC",
+            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNN0tYd3R1emxZQjM2QXB4VXRrZWdRemJZX0pOMXRON3U2eWlrQklabkd0b0FOTmFxa292VlFpX0VXdVFiZml0OC1xTmo5XzNRSDZvMjY5VmdLYUVrWl9TcllqR211WTNBaFo0YmVsNzhfSUNSbUcza3RoMjZaODdJR3BxS1U2NlZsX0hod3ZUTjRSNGZ6c3JaQ3pB?oc=5",
+            "data": "30/12/2026 às 19:27",
             "fonte": "Defesa Civil de Santa Catarina (oficial)"
         }
     ]

@@ -289,7 +289,11 @@ def coletar():
                  "floram -", "fundação municipal do meio ambiente",
                  "pega jacaré", "troca beijos", "crescimento econômico",
                  "contas em dia", "funchal",
-                 "parque de santa catarina"]) or "funchal" in fonte.lower():
+                 "parque de santa catarina",
+                 # Fora de tema vistos na auditoria de 31/12/2026:
+                 "tomba", "sai da pista", "valeta", "defeito no freio",
+                 "apreendido pela prf", "brasília lidera",
+                 "brasilia lidera"]) or "funchal" in fonte.lower():
                 continue  # Funchal/Portugal: "Santa Catarina" fora de SC
             palavras_titulo = set(re.findall(r"[a-zà-ÿ]{4,}", titulo_baixo))
             # 0.5 (era 0.6): em 30/12/2026 a mesma história de Cabeçudas
